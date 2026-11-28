@@ -17,7 +17,8 @@ class JsonPlaceDataSource(
         val files = listOf(
             "files/places/ma_cities.json",
             "files/places/ma_monuments.json",
-            "files/places/ma_nature.json"
+            "files/places/ma_nature.json",
+            "files/places/ma_hotels.json"
         )
 
         return files

@@ -673,7 +673,7 @@
       ],
       "placeImages": [],
       "latitude": 34.064723295403375,
-      "longitude":  -4.97333999685769,
+      "longitude": -4.97333999685769,
       "zoom": 17.0
     },
     "content": {
@@ -716,7 +716,7 @@
       ],
       "placeImages": [],
       "latitude": 33.256673984323996,
-      "longitude":  -8.50267478983588,
+      "longitude": -8.50267478983588,
       "zoom": 15.5
     },
     "content": {
@@ -1137,7 +1137,7 @@
         }
       ],
       "placeImages": [],
-      "latitude":33.881612951039536,
+      "latitude": 33.881612951039536,
       "longitude": -5.560315325570115,
       "zoom": 15.5
     },
@@ -1652,7 +1652,7 @@
       ],
       "placeImages": [],
       "latitude": 30.425943955590053,
-      "longitude":  -9.606065337106202,
+      "longitude": -9.606065337106202,
       "zoom": 17.0
     },
     "content": {
@@ -1900,6 +1900,88 @@
       "openingHours": null,
       "descriptions": [
         "<h3>Ogród portugalskiego miasta</h3><p>Jardin d'Olhao, nazywany również Ogrodem Portugalii, jest jednym z miejsc przypominających o związkach Agadiru z Portugalią. Nazwa pochodzi od portugalskiego miasta Olhão w Algarve. Ogród został zaprojektowany jako przestrzeń symbolizująca współczesne relacje obu miast.</p><p>Jego znaczenie jest szczególnie interesujące w kontekście historii Agadiru. Portugalska obecność rozpoczęła się tutaj na początku XVI wieku, kiedy powstała Santa Cruz do Cabo de Gué. Portugalczycy przez kilkadziesiąt lat kontrolowali strategiczny punkt nad zatoką, zanim zostali wyparci przez Saadytów w 1541 roku.</p><h3>Pamięć o historii</h3><p>Ogród nie jest pozostałością portugalskiej kolonii ani autentycznym zabytkiem z XVI wieku. Jest współczesnym miejscem pamięci, które nawiązuje do dawnej portugalskiej obecności oraz do relacji Agadiru z Olhão.</p><p>W ogrodzie znajduje się również przestrzeń poświęcona pamięci o Agadirze. Dzięki temu można połączyć opowieść o dawnych kontaktach portugalsko-marokańskich z pamięcią o trzęsieniu ziemi z 1960 roku.</p><h3>Zielona przestrzeń w centrum miasta</h3><p>W architekturze ogrodu wykorzystano motywy inspirowane kulturą Amazigh regionu Souss-Massa. Zielone alejki, przejścia, elementy wodne i charakterystyczna zabudowa tworzą spokojną przestrzeń w centrum współczesnego Agadiru.</p><p>W zestawieniu z Agadir Oufella ogród tworzy interesującą parę: Oufella pokazuje autentyczne pozostałości dawnej historii miasta, natomiast Jardin d'Olhao pokazuje, jak współczesny Agadir pielęgnuje pamięć o tej historii.</p>"
+      ],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== AIT BEN HADDOU ==========",
+    "place": {
+      "placeId": 4051,
+      "placeType": "MONUMENT",
+      "parentPlaceId": null,
+      "wikidataId": "Q309436",
+      "wikimediaImages": [
+        {
+          "pageId": 152670629
+        },
+        {
+          "pageId": 152670629
+        }
+      ],
+      "placeImages": [],
+      "latitude": 31.04573666773307,
+      "longitude": -7.129556860170793,
+      "zoom": 15.0
+    },
+    "content": {
+      "id": "ait_ben_haddou",
+      "name": "Ait Ben Haddou",
+      "translation": "Fort plemiena Haddou",
+      "snippet": "Ufortyfikowany ksar z ziemnej zabudowy w dolinie Ounila, wpisany na Listę UNESCO w 1987 roku.",
+      "weather": "Ouarzazate, MA",
+      "openingHours": null,
+      "descriptions": [
+        "<h3>Ksar Aït Ben Haddou</h3><p>Z daleka Aït Ben Haddou wygląda jak część wzgórza, która nabrała kształtu miasta: zwarte domy, blanki i wieże wyrastają z ziemi w odcieniach ochry. To ksar — ufortyfikowana osada, w której domy i wspólne przestrzenie tworzyły jeden obronny zespół. W przeciwieństwie do pojedynczej kasby, zwykle siedziby lokalnego przywódcy lub dużego rodu, ksar był przede wszystkim miejscem życia całej wspólnoty.</p><p>Osada leży w dolinie rzeki Ounila, około 30 km na północny zachód od Ouarzazate, u południowych podnóży Atlasu Wysokiego. Jej położenie miało znaczenie nie tylko obronne. Dolina Ounila łączyła południowe regiony Maroka z Marrakeszem przez przełęcz Tizi n’Telouet. Szlak ten był częścią sieci dróg karawanowych prowadzących między dawnym Sudanem — nazwą odnoszoną w tym kontekście do obszarów Afryki na południe od Sahary — a miastami Maroka. Aït Ben Haddou było jednym z punktów na tej trasie, choć trudno wyobrażać je sobie jako wielki targ karawanowy: jego znaczenie wynikało z położenia w szerszym układzie osad, dolin i przełęczy.</p><p>Tablica podaje, że najstarszym obiektem miał być ighrem Iqadarne, zbiorowy spichlerz na szczycie wzgórza, znany z ustnego przekazu. Nie zachowały się jednak pisane dokumenty pozwalające potwierdzić tę opowieść. Sama nazwa ighrem bywa używana na określenie ufortyfikowanej osady, a spichlerze wspólnotowe służyły do przechowywania zapasów i cennych dóbr. Wiek zachowanych zabudowań także wymaga ostrożności: tablica datuje rozwój obecnej osady prawdopodobnie na początek XVIII wieku, natomiast UNESCO stwierdza, że najstarsze konstrukcje nie wydają się wcześniejsze niż XVII stulecie. To niekoniecznie sprzeczność — dzisiejszy układ i kolejne fazy zabudowy mogą być późniejsze niż początki budowania w tym miejscu.</p>",
+        "<p>Architektura jest zarazem praktyczna i efektowna. Domy przylegają do siebie na zboczu, a ciasne przejścia, mury i wieże tworzą zwartą strukturę, którą łatwiej było bronić i utrzymywać niż rozproszoną zabudowę. Budowano głównie z ziemi — ubijanej lub formowanej w cegły — oraz z drewna. Materiały te dobrze wpisują się w krajobraz i pomagają utrzymać komfort w gorącym, suchym klimacie, ale wymagają regularnych napraw. Deszcz i erozja stopniowo rozmywają powierzchnie, dlatego ochrona takiego miejsca polega nie tylko na zachowaniu jego sylwetki, lecz także na ciągłym podtrzymywaniu tradycyjnych technik budowlanych.</p><p>Ksar nie był wyłącznie skupiskiem prywatnych domów. Tablica wymienia meczet, plac przeznaczony na święta i tradycyjne tańce oraz klepiska do młócenia zboża poza murami. UNESCO uzupełnia ten obraz o karawanseraj, miejsca pochówku muzułmanów i Żydów oraz sanktuarium Sidi Alego lub Amera. Te wspólne przestrzenie przypominają, że osada była organizmem społecznym: religia, przechowywanie żywności, handel, świętowanie i codzienna współpraca miały swoje konkretne miejsca.</p><p>Ważnym momentem w historii regionu była wyprawa sułtana Hassana I na południe w latach 1893–1894. Jak opisuje tablica, podczas jego drogi przez okolice Ouarzazate i Telouet zaczęła rosnąć potęga rodu Glaoui. Rodzinne sojusze małżeńskie połączyły Glaoui z wpływowym rodem związanym z ksarem. Warto czytać tę historię jako część większej polityki: władza sułtańska próbowała umacniać wpływy w regionach, w których lokalni przywódcy mieli własne sieci lojalności i kontroli nad szlakami. Tablica wiąże wydarzenia bezpośrednio z Aït Ben Haddou, ale szczegóły dotyczące kolejnych sojuszy pochodzą przede wszystkim z lokalnej tradycji i wymagają ostrożności.</p>",
+        "<p>Po uzyskaniu przez Maroko niepodległości w 1956 roku tradycyjny układ życia zaczął się zmieniać. Tablica opisuje rozpad części dawnych struktur społeczno-gospodarczych i rozwój nowej osady, Issiwid, po zachodniej stronie rzeki El Maleh. Przenosiny do nowocześniejszych domów oznaczały wygodniejszy dostęp do usług, ale również stopniowe opuszczanie historycznego ksaru. UNESCO zwraca uwagę, że brak stałego użytkowania i regularnych napraw zwiększa podatność ziemnych budynków na zniszczenie. Zarazem część domów wciąż jest zamieszkana, a tradycyjne materiały nadal odgrywają rolę w ich konserwacji.</p><p>Aït Ben Haddou wpisano na Listę światowego dziedzictwa UNESCO w 1987 roku, pod kryteriami IV i V. Pierwsze dotyczy tego, że ksar jest znakomitym przykładem południowomarokańskiej architektury ziemnej; drugie — znaczenia tradycyjnego sposobu życia, który staje się kruchy pod wpływem przemian społecznych i gospodarczych. UNESCO podaje powierzchnię samego obiektu jako 3,03 ha. Tablica informuje także o uznaniu go za dziedzictwo narodowe Maroka w 2004 roku.</p><p>Współczesny Aït Ben Haddou ma jeszcze jedną, dobrze znaną warstwę: kino. Od lat 60. XX wieku ksar i okolice pojawiały się w międzynarodowych produkcjach; tablica wymienia między innymi Lawrence’a z Arabii (1961), Gladiatora (2000) i Królestwo niebieskie (2005). Filmowy rozgłos pomógł przyciągnąć turystów, ale łatwo przez niego przeoczyć, że nie oglądamy dekoracji zbudowanej dla kamer. To żywy krajobraz dziedzictwa, którego urok zależy od zachowania kruchych, naprawianych warstwa po warstwie konstrukcji.</p>"
+      ],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== ATLAS STUDIOS ==========",
+    "place": {
+      "placeId": 4052,
+      "placeType": "MUSEUM",
+      "parentPlaceId": 4114,
+      "wikidataId": null,
+      "wikimediaImages": [
+        {
+          "pageId": 141565125
+        },
+        {
+          "pageId": 141565160
+        },
+        {
+          "pageId": 4088250
+        }
+      ],
+      "placeImages": [],
+      "latitude": 30.941768947513975,
+      "longitude": -6.966942683901826,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "atlas_studios",
+      "name": "Studio filmowe Atlas",
+      "translation": null,
+      "snippet": "Największe studio fimowe w Afryce",
+      "weather": "Ouarzazate, MA",
+      "openingHours": null,
+      "descriptions": [
+        "<h3>Atlas Studios w Ouarzazate</h3><p>W Ouarzazate filmowy świat nie kończy się na ekranie. Kilka kilometrów od miasta leżą Atlas Studios — działający kompleks, w którym buduje się scenografie, pracują ekipy filmowe i można zwiedzać wybrane plany. Egipskie świątynie, pałacowe fasady i fragmenty dawnych miast wyglądają, jakby przywędrowały tu z różnych stron świata. W rzeczywistości opowiadają przede wszystkim współczesną historię kina w Maroku.</p><p>Studio założono w 1983 roku z inicjatywy marokańskiego przedsiębiorcy Mohameda Belghmiego. Powstała stała baza dla produkcji: z planami zdjęciowymi, warsztatami, biurami i zapleczem dla ekip. Na terenie kompleksu działa też Oscar Hotel, zbudowany z myślą o filmowcach. Ouarzazate zyskało więc nie tylko miejsce, w którym można było stawiać dekoracje, ale i infrastrukturę pozwalającą obsługiwać duże międzynarodowe ekipy.</p><p>Filmowcy przyjeżdżali jednak do regionu wcześniej niż do studia. Lawrence z Arabii z 1962 roku korzystał z marokańskich plenerów, w tym z okolic Ouarzazate i Aït Ben Haddou — Atlas Studios jeszcze wtedy nie istniało. To rozróżnienie przydaje się przy filmowych tropach: określenie „kręcono w Ouarzazate” może oznaczać samo studio, pobliskie kasby i miejscowości, pustynne plenery albo kilka lokalizacji w różnych częściach Maroka.</p><h4>Filmy związane z Atlas Studios i Ouarzazate</h4><p>Poniższe tytuły należą do najbardziej rozpoznawalnych produkcji kojarzonych ze studiem lub filmowym regionem Ouarzazate. Nie we wszystkich przypadkach oznacza to, że całość zdjęć powstała na terenie Atlas Studios — plany, plenery i zabytkowe lokalizacje często się uzupełniały.</p><ul><li>Klejnot Nilu (1985) — jedna z pierwszych dużych produkcji związanych ze studiem. Wspomnienia o tym filmie często pojawiają się przy początkach międzynarodowej kariery Atlas Studios.</li><li>W obliczu śmierci (The Living Daylights, 1987) — film o Jamesie Bondzie z Timothy Daltonem. Produkcję kręcono w Maroku; jej zdjęcia w regionie Ouarzazate odbyły się przed premierą, w 1986 roku.</li><li>Kundun (1997) — film Martina Scorsesego o Dalajlamie. Z myślą o produkcji zbudowano tybetańską scenografię; jej plany są dobrym przykładem tego, jak okolice Ouarzazate mogły na ekranie stać się miejscem odległym od Maroka.</li><li>Mumia (1999) — przygodowa opowieść osadzona w świecie starożytnego Egiptu, wykorzystująca marokańskie plenery i filmowe zaplecze regionu.</li><li>Gladiator (2000) — część zdjęć realizowano w południowym Maroku. W filmowym obrazie regionu spotykają się scenografie, plener i rozpoznawalny krajobraz okolic Ouarzazate.</li><li>Asterix i Obelix: Misja Kleopatra (2002) — komedia historyczna z monumentalnymi dekoracjami egipskiego świata.</li><li>Królestwo niebieskie (2005) — widowisko Ridleya Scotta, które korzystało z planów i lokalizacji związanych z Ouarzazate.</li><li>Ben-Hur (2016) — jeden z tytułów wymienianych przez marokańską organizację turystyczną wśród produkcji związanych z Atlas Studios.</li><li>Gra o tron — serial korzystał z marokańskich lokalizacji, w tym z Aït Ben Haddou. To prawdziwy ksar, a nie dekoracja Atlas Studios; nie każda scena z Maroka powstała w samym studiu.</li></ul>",
+        "<p>Lista filmów bywa różna w zależności od źródła, bo jedne wymieniają produkcje nakręcone w kompleksie, a inne te realizowane w całym regionie. Marokańska organizacja turystyczna łączy Atlas Studios m.in. z Gladiatorem, Kundun, Asteriksem i Obeliksem: Misją Kleopatrą, Królestwem niebieskim i Ben-Hurem. Operator studia podaje, że od jego powstania zrealizowano tu ponad 200 filmów i seriali; to informacja ze strony samego studia, a nie niezależnie zweryfikowany kompletny rejestr.</p><p>Rozpoznawalne tytuły są dobrym wstępem do zwiedzania, ale równie ciekawe jest samo działanie scenografii. Kamera wybiera jeden kąt i zamienia fragment dekoracji w przekonujące miasto, świątynię lub pałac. Poza kadrem mogą kończyć się ściany, zmieniać materiały, a tuż obok może stać plan przedstawiający zupełnie inną epokę. Perspektywa, światło i ruch kamery dopełniają to, czego konstrukcja nie musi pokazywać. Na ekranie powstaje kompletny świat, choć na miejscu widać jego warsztatowe zaplecze.</p><p>Właśnie tu przydaje się krajobraz Ouarzazate. W niedużej odległości od studia znajdują się suche płaskowyże, góry, doliny, oazy i pustynne tereny. Dzięki temu dekoracje można łączyć z prawdziwymi plenerami, a jeden region może zagrać kilka odmiennych miejsc. Wizyta w studiu pozwala zobaczyć, jak kino składa obraz z elementów: tego, co zbudowano, tego, co zastano w krajobrazie, i tego, co kamera wybrała z całej sceny.</p><p>Rozwój produkcji filmowej przyniósł mieszkańcom pracę jako statystom, tłumaczom, kaskaderom, rzemieślnikom, budowniczym dekoracji i osobom obsługującym ekipy. Film splótł się również z turystyką: odwiedzający przyjeżdżają oglądać plany, a produkcje korzystają z hoteli, transportu i lokalnych usług. Nie oznaczało to jednak stałego zatrudnienia dla wszystkich. Ekipy przyjeżdżają zależnie od projektów, a praca przy filmach często przeplata się z innymi zajęciami. W Ouarzazate kino jest więc ważną częścią gospodarki, ale także branżą, której aktywność zmienia się w czasie.</p><p>Ouarzazate bywa nazywane „Ouarzawood” i „afrykańską stolicą kina”. To określenia podkreślające filmową reputację miasta, a nie formalne tytuły. Atlas Studios jest przy tym tylko częścią lokalnego zaplecza: w Ouarzazate działają również inne studia, a o atrakcyjności regionu decydują także ekipy, warsztaty, hotele i pobliskie plenery. Źródła różnią się nawet w podawanej powierzchni Atlas Studios — firmowa prezentacja mówi o 20 hektarach, a właściciel grupy o 10 — dlatego tę wielkość lepiej traktować ostrożnie.</p><p>Atlas Studios najlepiej oglądać jednocześnie jako atrakcję i jako miejsce pracy. Dekoracje nie są zabytkami, które przypadkiem przypominają dawne cywilizacje — to narzędzia opowiadania historii, tworzone i wykorzystywane przez marokańskie oraz międzynarodowe ekipy. Ich znaczenie tkwi w spotkaniu lokalnych umiejętności, południowomarokańskiego krajobrazu i wyobraźni światowego kina.</p><p>Studio pozostaje działającym kompleksem, więc dostępność poszczególnych planów może zależeć od trwających zdjęć, a scenografie z czasem się zmieniają. Przed wizytą warto sprawdzić aktualne informacje u operatora.</p>"
       ],
       "fallback": {
         "population": null,

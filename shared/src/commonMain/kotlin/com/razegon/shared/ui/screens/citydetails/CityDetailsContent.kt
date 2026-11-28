@@ -1,11 +1,14 @@
 package com.razegon.shared.ui.screens.citydetails
 
+import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyRow
@@ -31,8 +34,6 @@ import com.razegon.shared.ui.components.PlaceListItem
 import com.razegon.shared.ui.components.WikidataInfoSection
 import com.razegon.shared.ui.components.createPages
 import com.razegon.shared.ui.screens.map.CityMapSection
-
-// Shared city details UI with a separate pager and child places list/map area.
 
 @Composable
 fun CityDetailsContent(
@@ -61,27 +62,84 @@ fun CityDetailsContent(
         pageCount = { pages.size }
     )
 
-    Column(
+    BoxWithConstraints(
         modifier = Modifier.fillMaxSize()
     ) {
+        val normalPanelHeight = (maxHeight - 12.dp) * 0.5f
+        val pagerHeight by animateDpAsState(
+            targetValue = if (pagerState.currentPage == 0 && !isMapFullscreen) {
+                normalPanelHeight
+            } else {
+                maxHeight
+            }
+        )
 
-        // Scrollable details and Wikidata section
-        DetailsPager(
-            placeData = placeData,
-            pages = pages,
-            wikimediaImages = wikimediaImages,
-            imageLoader = imageLoader,
-            pagerState = pagerState,
-            modifier = Modifier
-                .fillMaxWidth()
-                .weight(1f)
-        ) {
-            wikidataInfo?.let { info ->
-                WikidataInfoSection(info = info)
+        if (isMapFullscreen) {
+            CityMapSection(
+                placeData = placeData,
+                children = children,
+                modifier = Modifier.fillMaxSize(),
+                onPlaceClick = onPlaceClick,
+                onExpandClick = onCloseFullscreen,
+                isFullscreen = true,
+                selectedPlaceId = selectedPlaceId,
+                onPlaceSelected = onPlaceSelected,
+                wikimediaImages = wikimediaImages,
+                imageLoader = imageLoader
+            )
+        } else {
+            DetailsPager(
+                placeData = placeData,
+                pages = pages,
+                wikimediaImages = wikimediaImages,
+                imageLoader = imageLoader,
+                pagerState = pagerState,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(pagerHeight)
+            ) {
+                wikidataInfo?.let { info ->
+                    WikidataInfoSection(info = info)
+                }
+            }
+
+            if (pagerState.currentPage == 0) {
+                CityBottomPanel(
+                    placeData = placeData,
+                    children = children,
+                    showMap = showMap,
+                    onShowMapChange = { showMap = it },
+                    selectedPlaceId = selectedPlaceId,
+                    onPlaceSelected = onPlaceSelected,
+                    wikimediaImages = wikimediaImages,
+                    imageLoader = imageLoader,
+                    onPlaceClick = onPlaceClick,
+                    onOpenFullscreen = onOpenFullscreen,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(normalPanelHeight)
+                        .align(Alignment.BottomCenter)
+                )
             }
         }
+    }
+}
 
-        // Map / list switch
+@Composable
+private fun CityBottomPanel(
+    placeData: PlaceData,
+    children: List<PlaceData>,
+    showMap: Boolean,
+    onShowMapChange: (Boolean) -> Unit,
+    selectedPlaceId: Int?,
+    onPlaceSelected: (Int?) -> Unit,
+    wikimediaImages: Map<Int, WikimediaImage>,
+    imageLoader: ImageLoader,
+    onPlaceClick: (PlaceData) -> Unit,
+    onOpenFullscreen: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Column(modifier = modifier) {
         Row(
             modifier = Modifier
                 .fillMaxWidth()
@@ -93,60 +151,51 @@ fun CityDetailsContent(
 
             Switch(
                 checked = showMap,
-                onCheckedChange = { showMap = it },
+                onCheckedChange = onShowMapChange,
                 modifier = Modifier.scale(0.75f)
             )
         }
 
-        // Map or children list
         Box(
             modifier = Modifier
                 .fillMaxWidth()
                 .weight(1f)
         ) {
-            if (isMapFullscreen || pagerState.currentPage == 0) {
-                if (showMap) {
-                    CityMapSection(
-                        placeData = placeData,
-                        children = children,
-                        modifier = Modifier.fillMaxSize(),
-                        onPlaceClick = onPlaceClick,
-                        onExpandClick = {
-                            if (isMapFullscreen) {
-                                onCloseFullscreen()
-                            } else {
-                                onOpenFullscreen()
-                            }
-                        },
-                        isFullscreen = isMapFullscreen,
-                        selectedPlaceId = selectedPlaceId,
-                        onPlaceSelected = onPlaceSelected,
-                        wikimediaImages = wikimediaImages,
-                        imageLoader = imageLoader
-                    )
-                } else if (!isMapFullscreen) {
-                    LazyRow(
-                        modifier = Modifier.fillMaxSize(),
-                        horizontalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
-                        items(children) { child ->
-                            val imageUrl = child.place.wikimediaImages
-                                .firstOrNull()
-                                ?.let { imageRef ->
-                                    wikimediaImages[imageRef.pageId]?.let { image ->
-                                        image.thumbnailUrl ?: image.url
-                                    }
-                                } ?: child.place.placeImages.firstOrNull()
+            if (showMap) {
+                CityMapSection(
+                    placeData = placeData,
+                    children = children,
+                    modifier = Modifier.fillMaxSize(),
+                    onPlaceClick = onPlaceClick,
+                    onExpandClick = onOpenFullscreen,
+                    isFullscreen = false,
+                    selectedPlaceId = selectedPlaceId,
+                    onPlaceSelected = onPlaceSelected,
+                    wikimediaImages = wikimediaImages,
+                    imageLoader = imageLoader
+                )
+            } else {
+                LazyRow(
+                    modifier = Modifier.fillMaxSize(),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    items(children) { child ->
+                        val imageUrl = child.place.wikimediaImages
+                            .firstOrNull()
+                            ?.let { imageRef ->
+                                wikimediaImages[imageRef.pageId]?.let { image ->
+                                    image.thumbnailUrl ?: image.url
+                                }
+                            } ?: child.place.placeImages.firstOrNull()
 
-                            PlaceListItem(
-                                placeData = child,
-                                imageLoader = imageLoader,
-                                imageUrl = imageUrl,
-                                modifier = Modifier.width(180.dp),
-                                imageHeight = 140.dp,
-                                onClick = onPlaceClick
-                            )
-                        }
+                        PlaceListItem(
+                            placeData = child,
+                            imageLoader = imageLoader,
+                            imageUrl = imageUrl,
+                            modifier = Modifier.width(180.dp),
+                            imageHeight = 140.dp,
+                            onClick = onPlaceClick
+                        )
                     }
                 }
             }
