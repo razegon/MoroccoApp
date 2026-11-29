@@ -53,7 +53,7 @@ import kotlin.time.Duration.Companion.seconds
 
 
 private const val MAP_STYLE_URL =
-    "https://tiles.openfreemap.org/styles/bright"
+    "https://tiles.openfreemap.org/styles/liberty"
 
 @Composable
 fun PlaceMapSection(

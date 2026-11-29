@@ -36,6 +36,10 @@ import org.maplibre.compose.layers.CircleLayer
 import org.maplibre.compose.layers.SymbolLayer
 import org.maplibre.compose.sources.GeoJsonSource
 import org.maplibre.compose.util.MaplibreComposable
+import androidx.compose.runtime.rememberCoroutineScope
+import kotlinx.coroutines.launch
+import org.maplibre.compose.camera.CameraUpdate
+import org.maplibre.compose.map.LocalMapState
 
 @Composable
 @MaplibreComposable
@@ -44,12 +48,13 @@ fun MapMarker(
     places: List<PlaceData>,
     onPlaceClick: (PlaceData) -> Unit
 ) {
+    val mapState = LocalMapState.current
+    val coroutineScope = rememberCoroutineScope()
 
     CircleLayer(
         id = "city-place-clusters",
         source = source,
         filter = has("point_count"),
-
         radius = interpolate(
             linear(),
             feature["point_count"].cast(),
@@ -59,21 +64,50 @@ fun MapMarker(
             20 to const(32.dp),
             50 to const(38.dp)
         ),
-
         color = const(Color(0xFF176B87)),
         opacity = const(0.5f),
 
         strokeWidth = const(1.dp),
         strokeColor = const(Color.DarkGray),
-        strokeOpacity = const(0.9f)
+        strokeOpacity = const(0.9f),
+        onClick = { features ->
+            val cluster = features.firstOrNull()
+            val clickPosition = this.position
+            val currentMapState = mapState
+            val sourceHandle = currentMapState?.style?.sources?.get(source)
+
+            if (
+                cluster != null &&
+                clickPosition != null &&
+                currentMapState != null &&
+                sourceHandle != null &&
+                sourceHandle.isCluster(cluster)
+            ) {
+                coroutineScope.launch {
+                    val expansionZoom =
+                        sourceHandle.getClusterExpansionZoom(cluster)
+
+                    if (expansionZoom != null) {
+                        currentMapState.animateCamera(
+                            CameraUpdate(
+                                center = clickPosition,
+                                zoom = expansionZoom
+                            )
+                        )
+                    }
+                }
+            }
+
+            ClickResult.Consume
+        }
     )
 
     SymbolLayer(
         id = "city-place-cluster-count",
         source = source,
         filter = has("point_count"),
-        textField = feature["123"].convertToString().cast(),
-        textFont = const(listOf("Open Sans Regular")),
+        textField = feature["point_count"].convertToString().cast(),
+        textFont = const(listOf("Noto Sans Regular")),
         textColor = const(Color.White),
         textSize = const(13.sp),
         textAllowOverlap = const(true)

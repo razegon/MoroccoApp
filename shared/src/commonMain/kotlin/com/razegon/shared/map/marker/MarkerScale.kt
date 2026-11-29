@@ -14,10 +14,10 @@ object MarkerScale {
             linear(),
             zoom(),
             8 to const(0.65f),
-            10 to const(0.75f),
-            12 to const(0.9f),
-            14 to const(1.1f),
-            16 to const(1.35f),
-            18 to const(1.6f)
+            10 to const(0.8f),
+            12 to const(1.0f),
+            14 to const(1.2f),
+            16 to const(1.45f),
+            18 to const(1.7f)
         )
 }

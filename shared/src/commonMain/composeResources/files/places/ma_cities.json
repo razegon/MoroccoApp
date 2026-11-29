@@ -21,9 +21,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 31.62823,
-      "longitude": -7.98882,
-      "zoom": 13.0
+      "latitude": 31.642460,
+      "longitude": -7.993583,
+      "zoom": 12.0
     },
     "content": {
       "id": "marrakesh",
@@ -67,9 +67,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 34.018078,
-      "longitude": -6.854858,
-      "zoom": 13.0
+      "latitude": 34.02356683536428,
+      "longitude": -6.819273641936748,
+      "zoom": 12.0
     },
     "content": {
       "id": "rabat",
@@ -113,9 +113,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 34.02092,
-      "longitude": -5.0079,
-      "zoom": 13.0
+      "latitude": 34.05634322886395,
+      "longitude": -4.9984252665148095,
+      "zoom": 12.0
     },
     "content": {
       "id": "fes",
@@ -160,9 +160,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 33.87199,
-      "longitude": -5.53926,
-      "zoom": 13.0
+      "latitude": 33.89207491959339,
+      "longitude": -5.566124646222339,
+      "zoom": 12.0
     },
     "content": {
       "id": "meknes",
@@ -210,9 +210,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 33.59606,
-      "longitude": -7.57482,
-      "zoom": 13.0
+      "latitude": 33.58186531966986,
+      "longitude": -7.619724092203129,
+      "zoom": 11.5
     },
     "content": {
       "id": "casablanca",
@@ -256,9 +256,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 33.24650,
-      "longitude": -8.50771,
-      "zoom": 13.0
+      "latitude": 33.252436792966996,
+      "longitude": -8.504887268796134,
+      "zoom": 12.0
     },
     "content": {
       "id": "el_jadida",
@@ -302,9 +302,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 31.52060,
-      "longitude": -9.76382,
-      "zoom": 13.0
+      "latitude": 31.4986775570411,
+      "longitude": -9.769744279877667,
+      "zoom": 12.0
     },
     "content": {
       "id": "essaouira",
@@ -353,7 +353,7 @@
       "placeImages": [],
       "latitude": 30.43541,
       "longitude": -9.62756,
-      "zoom": 13.0
+      "zoom": 11.0
     },
     "content": {
       "id": "agadir",

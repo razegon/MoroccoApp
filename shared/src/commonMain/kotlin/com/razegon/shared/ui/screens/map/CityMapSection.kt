@@ -32,9 +32,12 @@ import org.maplibre.spatialk.geojson.Position
 import com.razegon.shared.ui.components.map.CityPlacePreviewCard
 import org.maplibre.compose.interaction.ClickResult
 import org.maplibre.compose.interaction.MapInteractions
+import com.razegon.shared.domain.model.MapArea
+import org.maplibre.compose.map.CameraConstraints
+import org.maplibre.spatialk.geojson.BoundingBox
 
 private const val CITY_MAP_STYLE_URL =
-    "https://tiles.openfreemap.org/styles/bright"
+    "https://tiles.openfreemap.org/styles/liberty"
 
 
 
@@ -85,6 +88,36 @@ fun CityMapSection(
         return
     }
 
+    val latitudes = mappedChildren.mapNotNull { it.place.latitude }
+    val longitudes = mappedChildren.mapNotNull { it.place.longitude }
+
+    val padding = 0.02
+
+    val mapArea = if (latitudes.isNotEmpty() && longitudes.isNotEmpty()) {
+        val south = latitudes.min() - padding
+        val north = latitudes.max() + padding
+        val west = longitudes.min() - padding
+        val east = longitudes.max() + padding
+
+        MapArea(
+            south = south.coerceAtLeast(-90.0),
+            west = west.coerceAtLeast(-180.0),
+            north = north.coerceAtMost(90.0),
+            east = east.coerceAtMost(180.0),
+            minZoom = 11.0,
+            maxZoom = 18.0
+        )
+    } else {
+        MapArea(
+            south = centerLatitude - 0.05,
+            west = centerLongitude - 0.05,
+            north = centerLatitude + 0.05,
+            east = centerLongitude + 0.05,
+            minZoom = 11.0,
+            maxZoom = 18.0
+        )
+    }
+
     // GeoJSON uses [longitude, latitude] coordinate order.
     val geoJson = buildString {
         append("""{"type":"FeatureCollection","features":[""")
@@ -128,6 +161,18 @@ fun CityMapSection(
 
     }
 
+    val cameraConstraints = CameraConstraints {
+        boundingBox = BoundingBox(
+            west = mapArea.west,
+            south = mapArea.south,
+            east = mapArea.east,
+            north = mapArea.north
+        )
+
+        minZoom = mapArea.minZoom
+        maxZoom = mapArea.maxZoom
+    } ?: CameraConstraints.Standard
+
     Box(
         modifier = modifier
             .clip(RoundedCornerShape(16.dp))
@@ -136,6 +181,7 @@ fun CityMapSection(
         MaplibreMap(
             state = mapState,
             modifier = Modifier.fillMaxSize(),
+            cameraConstraints = cameraConstraints,
             interactions = MapInteractions {
                 callbacks {
                     click {
