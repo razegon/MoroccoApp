@@ -1,5 +1,81 @@
 # MoroccoApp -- Architecture
 
+## Aktualizacja 3 grudnia 2026 — GPS na mapach, dystans POI i dane Maroka
+
+### Zakres aktualizacji
+
+Ta aktualizacja dokumentuje stan kodu z archiwum projektu przygotowanego po dwóch commitach funkcjonalnych oraz dwie drobne poprawki wykonane bezpośrednio po utworzeniu ZIP-a:
+- ograniczenie aktywności lokalizacji w `CityDetailsContent` do sytuacji, gdy mapa jest widoczna albo otwarta w trybie pełnoekranowym;
+- korektę progu formatowania dystansu w `CityPlacePreviewCard`, tak aby po zaokrągleniu wartość 1000 m była prezentowana jako `1,0 km`.
+
+Użytkownik potwierdził poprawne wykonanie `:shared:compileKotlinMetadata` oraz `:app:assembleDebug` po tych zmianach. Potwierdził również na urządzeniu, że karta POI pokazuje odległość od aktualnej pozycji GPS. Nie oznacza to jeszcze testów iOS.
+
+### Architektura lokalizacji
+
+`MapUserLocationLayer` jest wspólnym komponentem opartym na MapLibre `LocationIndicatorLayer`. Otrzymuje `LocationState`, prezentuje pozycję użytkownika i obszar dokładności GPS. Kolor obszaru dokładności jest dobierany przez `getGpsAccuracyColor()`. Kliknięcie wskaźnika przekazuje zdarzenie do sekcji mapy, która może jednorazowo wycentrować kamerę na ostatniej znanej pozycji.
+
+`MapLocationTrackingEffect` wydziela reakcję kamery na zmianę pozycji. Efekt wywołuje `onLocationUpdate` tylko wtedy, gdy `isTracking == true` i dostępna jest pozycja. W `PlaceMapSection` i `CityMapSection` ręczne rozpoczęcie przesuwania mapy wyłącza śledzenie. Samo otrzymanie pozycji GPS nie włącza automatycznego podążania kamerą.
+
+Stan lokalizacji jest tworzony przez właściciela ekranu i przekazywany do sekcji mapy:
+- `CityDetailsContent` przekazuje ten sam `LocationState` do osadzonej i pełnoekranowej prezentacji mapy miasta;
+- `FullscreenCityMapScreen` tworzy własny stan dla osobnej trasy pełnoekranowej;
+- `PlaceDetailsContent` zarządza stanem lokalizacji dla mapy miejsca;
+- osobne kompozycje ekranów mogą mieć własne instancje `LocationState`.
+
+W `CityDetailsContent` lokalizacja jest aktywna, gdy mapa miasta jest widoczna na pierwszej stronie szczegółów lub gdy mapa jest otwarta na pełnym ekranie. Po ukryciu mapy i przejściu na inną stronę GPS nie powinien być aktywnie odpytywany. Powrót z ustawień systemowych powoduje odtworzenie dostawcy lokalizacji przez zmianę `locationProviderVersion`.
+
+**Ważne ograniczenie aktualnego stanu:** w `PlaceDetailsContent` przekazany do `PlaceMapSection` stan lokalizacji jest tworzony z `enabled = isMapFullscreen`. Oznacza to, że GPS w kontekście mapy pojedynczego miejsca jest aktywny w trybie pełnoekranowym, a nie w osadzonej mapie. Nie należy opisywać tego jako potwierdzonego działania GPS we wszystkich czterech wariantach mapy. Jeśli wymaganiem pozostaje aktywna lokalizacja również na osadzonej mapie miejsca, należy osobno zmienić warunek aktywacji i zweryfikować zużycie baterii.
+
+### Kontrolki lokalizacji
+
+Warstwa pozycji użytkownika może być wyświetlana niezależnie od kontrolek śledzenia. `LocationAccuracyIndicator` i `MapTrackingButton` są prezentowane w pełnoekranowych wariantach map. `MapLocationButton` obsługuje uprawnienia, żądanie dostępu do lokalizacji i przejście do ustawień systemowych. Po powrocie z ustawień stan dostawcy jest odświeżany.
+
+Rozdzielone są cztery zachowania:
+1. odczyt pozycji GPS;
+2. prezentacja pozycji i dokładności na mapie;
+3. jednorazowe centrowanie po kliknięciu wskaźnika;
+4. ciągłe śledzenie po jawnym włączeniu przez użytkownika.
+
+### Dystans od użytkownika do POI
+
+`CityPlacePreviewCard` otrzymuje opcjonalny parametr `userLocation: Position?`. `CityMapSection` przekazuje do niego ostatnią pozycję z `locationState`. Dystans jest obliczany dla aktualnie wybranego POI, jeśli dostępne są współrzędne użytkownika i miejsca.
+
+Obliczenie wykorzystuje wzór Haversine i średni promień Ziemi. Wynik jest odległością po powierzchni modelu kulistej Ziemi, w linii prostej — nie długością trasy drogowej ani pieszej. Funkcja waliduje zakres i skończoność współrzędnych oraz ogranicza pośrednią wartość wzoru do przedziału `[0, 1]`, aby zabezpieczyć obliczenia zmiennoprzecinkowe.
+
+Format:
+- poniżej 1000 m po zaokrągleniu: pełne metry;
+- od 1000 m po zaokrągleniu: kilometry z jednym miejscem po przecinku i przecinkiem dziesiętnym.
+
+Odległość jest przeliczana ponownie, gdy zmienia się `userLocation`. Nie wymaga routingu, internetu ani zewnętrznego API.
+
+### Aktualizacja danych geograficznych Maroka
+
+Osobny zakres zmian objął:
+- `ma_cities.json`;
+- `ma_monuments.json`;
+- `ma_nature.json`;
+- `MapConfig.kt`.
+
+Zmiany danych zostały rozdzielone od implementacji lokalizacji i dystansu w osobnym commicie.
+
+### Weryfikacja i granice potwierdzenia
+
+- Potwierdzono build `:shared:compileKotlinMetadata`.
+- Potwierdzono build `:app:assembleDebug`.
+- Użytkownik potwierdził wyświetlanie dystansu od aktualnej pozycji GPS na urządzeniu.
+- Nie potwierdzono testów na iOS.
+- Nie potwierdzono routingu pieszego ani drogowego — obecna funkcja pokazuje wyłącznie dystans Haversine.
+- Zachowanie GPS na osadzonej mapie miejsca wymaga decyzji, jeśli ma być zgodne z wymaganiem lokalizacji we wszystkich wariantach mapy.
+
+### Stan Git
+
+Zmiany funkcjonalne zostały rozdzielone na dwa commity:
+- `Add user location and POI distance to maps`;
+- `Update Morocco places data and map configuration`.
+
+Dostępny materiał nie zawiera hashy tych commitów ani końcowego `git status` po drugim commicie. Nie należy zatem wpisywać hashy ani deklarować push/merge jako wykonanych. Aktualizacja dokumentacji jest przygotowywana osobno przed końcowym commitem, push i integracją z `main`.
+
+---
 
 ## Aktualizacja 11 listopada 2026 — architektura modułu map
 

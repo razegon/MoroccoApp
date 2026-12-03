@@ -1,5 +1,60 @@
 # MoroccoApp -- Roadmap
 
+## Aktualizacja 3 grudnia 2026 — lokalizacja na mapach i dystans POI
+
+### Zrealizowane w tej iteracji
+
+- [x] Wspólna warstwa pozycji użytkownika `MapUserLocationLayer`.
+- [x] Wspólny efekt śledzenia `MapLocationTrackingEffect`.
+- [x] Prezentacja pozycji użytkownika i obszaru dokładności GPS w sekcjach map.
+- [x] Jednorazowe centrowanie mapy po kliknięciu wskaźnika lokalizacji.
+- [x] Jawne włączanie śledzenia przez `MapTrackingButton`.
+- [x] Wyłączanie śledzenia po ręcznym rozpoczęciu przesuwania mapy.
+- [x] Kontrolki dokładności i śledzenia w pełnoekranowych mapach.
+- [x] Obsługa uprawnień i przejścia do ustawień systemowych przez `MapLocationButton`.
+- [x] Odświeżanie dostawcy lokalizacji po powrocie z ustawień.
+- [x] Ograniczenie aktywności GPS w `CityDetailsContent` do widocznej mapy lub trybu pełnoekranowego.
+- [x] Przekazywanie pozycji GPS do `CityPlacePreviewCard`.
+- [x] Dystans Haversine od użytkownika do wybranego POI.
+- [x] Formatowanie dystansu: metry poniżej progu 1000 m po zaokrągleniu, następnie kilometry z jednym miejscem po przecinku.
+- [x] Walidacja współrzędnych przed obliczeniem dystansu.
+- [x] Aktualizacja danych `ma_cities.json`, `ma_monuments.json`, `ma_nature.json` i `MapConfig.kt`.
+- [x] Build `:shared:compileKotlinMetadata`.
+- [x] Build `:app:assembleDebug`.
+- [x] Ręczne potwierdzenie wyświetlania dystansu od aktualnej pozycji GPS.
+
+### Ograniczenie do sprawdzenia
+
+W aktualnym `PlaceDetailsContent` lokalizacja jest włączana przez `enabled = isMapFullscreen`. Oznacza to, że osadzona mapa pojedynczego miejsca nie pobiera aktywnie pozycji GPS. Jeśli docelowym wymaganiem jest lokalizacja również w tej prezentacji, trzeba zmienić warunek aktywacji i wykonać test. Nie oznaczać tego wariantu jako ukończonego przed weryfikacją.
+
+### Pozostałe zadania i testy
+
+- [ ] Zweryfikować GPS i uprawnienia na iOS; nie ma potwierdzenia testu na urządzeniu/symulatorze iOS.
+- [ ] Sprawdzić aktywację i dezaktywację GPS po przełączaniu stron pagera i ukrywaniu mapy na wszystkich ekranach szczegółów.
+- [ ] Potwierdzić zachowanie po utracie sygnału GPS i po powrocie z ustawień systemowych.
+- [ ] Zdecydować, czy GPS ma działać także na osadzonej mapie pojedynczego miejsca.
+- [ ] Zweryfikować clustering i interakcje klastrów w aktualnym UI.
+- [ ] Zweryfikować mapy przy braku sieci i strategię cache/offline.
+- [ ] Zweryfikować pełny UX City Details na urządzeniu.
+- [ ] Routing pieszy i drogowy pozostaje poza zakresem tej iteracji; obecny dystans jest wyłącznie odległością w linii prostej.
+
+### Stan Git i następny krok
+
+Zmiany funkcjonalne zostały rozdzielone na dwa commity:
+1. `Add user location and POI distance to maps`
+2. `Update Morocco places data and map configuration`
+
+Dokumentacja jest aktualizowana osobno. Hashy dwóch commitów funkcjonalnych i końcowego stanu synchronizacji nie ma w dostarczonym materiale. Push na `origin/feature/kmp-maps` i integracja z `main` pozostają do wykonania oraz potwierdzenia.
+
+Po zapisaniu tych dokumentów należy:
+1. przejrzeć `git diff` dokumentacji;
+2. wykonać build kontrolny, jeśli zmiany obejmą tylko Markdown, nie jest on technicznie wymagany;
+3. utworzyć końcowy commit dokumentacyjny;
+4. sprawdzić `git status` i `git log`;
+5. wypchnąć branch;
+6. po weryfikacji historii i stanu `main` wykonać integrację przez GitHub.
+
+---
 
 ## Aktualizacja 11 listopada 2026 — status modułu map
 

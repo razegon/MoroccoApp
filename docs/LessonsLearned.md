@@ -1,5 +1,66 @@
 # Lessons Learned
 
+## Aktualizacja 3 grudnia 2026 — GPS, śledzenie kamery i dystans POI
+
+### Rozdziel odczyt GPS od śledzenia kamery
+
+Samo otrzymywanie pozycji użytkownika nie powinno automatycznie przesuwać kamery. W MoroccoApp rozdzielone są:
+- pobieranie pozycji przez `LocationState`;
+- prezentacja pozycji i dokładności przez `MapUserLocationLayer`;
+- jednorazowe centrowanie po kliknięciu wskaźnika;
+- ciągłe śledzenie przez `MapLocationTrackingEffect`, aktywowane przyciskiem.
+
+Dzięki temu użytkownik może widzieć swoją pozycję na mapie, ale swobodnie eksplorować inne obszary. Ręczne rozpoczęcie przesuwania mapy wyłącza śledzenie.
+
+### Współdziel komponenty, ale zachowaj właściciela stanu
+
+`MapUserLocationLayer` i `MapLocationTrackingEffect` są wspólne dla `PlaceMapSection` i `CityMapSection`. Sam `LocationState` powinien jednak należeć do ekranu lub kompozycji, która zarządza cyklem życia lokalizacji, a następnie być przekazywany do sekcji mapy.
+
+Nie twórz niezależnego dostawcy lokalizacji w każdej warstwie mapy, jeśli kilka sekcji w ramach jednej kompozycji ma korzystać z tego samego stanu. Oddzielne trasy pełnoekranowe mogą mieć własny stan, ponieważ są osobnymi kompozycjami.
+
+### Aktywuj GPS tylko wtedy, gdy jest potrzebny
+
+Lokalizacja może niepotrzebnie zużywać baterię, jeśli jest aktywna podczas ukrycia mapy. W `CityDetailsContent` dostawca jest aktywowany tylko wtedy, gdy mapa jest widoczna na pierwszej stronie pagera lub działa pełny ekran. Warunek aktywacji powinien odzwierciedlać rzeczywistą widoczność funkcji, a nie wyłącznie fakt, że ekran szczegółów istnieje.
+
+Sprawdź analogiczny warunek dla pozostałych ekranów. W aktualnym `PlaceDetailsContent` stan lokalizacji ma `enabled = isMapFullscreen`, więc osadzona mapa miejsca nie pobiera aktywnie GPS. Nie należy dokumentować jej jako wariantu z aktywnym GPS, dopóki warunek nie zostanie zmieniony i przetestowany.
+
+### Haversine to dystans, nie trasa
+
+Wzór Haversine oblicza odległość między współrzędnymi geograficznymi po powierzchni modelu kulistej Ziemi. Jest szybki, działa lokalnie i nie wymaga API routingu.
+
+Nie uwzględnia:
+- przebiegu ulic;
+- chodników i ścieżek;
+- przeszkód terenowych;
+- kierunków ruchu ani dostępności przejść.
+
+Dlatego etykieta w karcie powinna jasno komunikować, że jest to dystans w linii prostej. Do rzeczywistej trasy potrzebny jest osobny silnik routingu i dane sieci drogowej/pieszej.
+
+### Waliduj współrzędne przed obliczeniem
+
+Przed użyciem Haversine należy sprawdzić, czy współrzędne są skończone i mieszczą się w zakresach:
+- szerokość geograficzna: od -90° do 90°;
+- długość geograficzna: od -180° do 180°.
+
+Ograniczenie pośredniej wartości `a` do `[0, 1]` chroni obliczenia przed błędami zmiennoprzecinkowymi przy pierwiastkowaniu.
+
+### Aktualizuj dystans ze stanem GPS, nie przez osobny timer
+
+Jeżeli `userLocation` jest parametrem composable i pochodzi z obserwowanego `LocationState`, zmiana pozycji wywołuje rekompozycję i przeliczenie dystansu. Nie potrzeba dodatkowego timera ani osobnego mechanizmu odświeżania.
+
+### Używaj targetState w AnimatedContent
+
+W `AnimatedContent` zawartość powinna być budowana z obiektu przekazanego w lambdzie (`selected`), czyli aktualnego `targetState`. Ponowne odczytywanie zewnętrznego `placeData` wewnątrz animacji może prowadzić do niespójności pomiędzy stanem animowanym a wyświetlaną treścią.
+
+### Zaokrąglaj przed wyborem jednostki
+
+Przy formatowaniu odległości najpierw zaokrąglij wynik do pełnych metrów, a dopiero potem wybierz jednostkę. W przeciwnym razie wartość np. 999,6 m może zostać wyświetlona jako `1000 m`, mimo że próg kilometrowy został przekroczony po zaokrągleniu. Wspólne formatowanie można wykonać arytmetyką całkowitą, bez zależności od locale.
+
+### Weryfikuj platformy osobno
+
+Poprawny build `commonMain` i Androida potwierdza kompilację tych konfiguracji, ale nie dowodzi poprawnego działania na iOS. Dla lokalizacji trzeba osobno sprawdzić uprawnienia, powrót z ustawień, dostępność dostawcy i zachowanie mapy na każdej platformie.
+
+---
 
 ## Aktualizacja 11 listopada 2026 — mapy, GPS, markery i podgląd POI
 

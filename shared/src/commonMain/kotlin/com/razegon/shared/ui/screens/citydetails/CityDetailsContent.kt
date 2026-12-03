@@ -87,7 +87,8 @@ fun CityDetailsContent(
     val locationState = key(locationProviderVersion) {
         rememberLocationState(
             provider = rememberDefaultLocationProvider(),
-            enabled = true
+            enabled = isMapFullscreen ||
+                    (pagerState.currentPage == 0 && showMap)
         )
     }
 

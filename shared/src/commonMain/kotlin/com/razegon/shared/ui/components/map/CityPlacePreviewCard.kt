@@ -258,10 +258,13 @@ private fun calculateDistanceMeters(
  * Uses integer arithmetic for predictable formatting in commonMain.
  */
 private fun formatDistance(distanceMeters: Double): String {
-    return if (distanceMeters >= 1000.0) {
+    // Round the distance before checking the display unit.
+    val roundedMeters = distanceMeters.roundToInt()
+
+    return if (roundedMeters >= 1000.0) {
 
         // Calculate kilometers in tenths to avoid locale-dependent formatting.
-        val tenthsOfKilometer = (distanceMeters / 100.0).roundToInt()
+        val tenthsOfKilometer = (roundedMeters / 100.0).roundToInt()
 
         val wholeKilometers = tenthsOfKilometer / 10
         val decimalPart = tenthsOfKilometer % 10
@@ -270,6 +273,6 @@ private fun formatDistance(distanceMeters: Double): String {
     } else {
 
         // Display rounded distance in whole meters.
-        "${distanceMeters.roundToInt()} m"
+        "$roundedMeters m"
     }
 }

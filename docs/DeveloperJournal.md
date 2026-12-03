@@ -1,5 +1,69 @@
 # MoroccoApp -- Developer Journal
 
+## Aktualizacja 3 grudnia 2026 — lokalizacja użytkownika, dystans POI i dane Maroka
+
+### Implementacja lokalizacji na mapach
+
+Dodano dwa współdzielone komponenty w `commonMain`:
+- `MapUserLocationLayer` — opakowuje MapLibre `LocationIndicatorLayer`, prezentuje pozycję użytkownika i promień dokładności, dobiera kolor przez `getGpsAccuracyColor()` i obsługuje kliknięcie wskaźnika;
+- `MapLocationTrackingEffect` — reaguje na zmianę pozycji i aktualizuje kamerę tylko wtedy, gdy śledzenie jest jawnie aktywne.
+
+`PlaceMapSection` i `CityMapSection` korzystają z tych komponentów. Ręczne rozpoczęcie przesuwania mapy wyłącza śledzenie. Sam dostęp do GPS nie powoduje automatycznego podążania kamery.
+
+W mapach pełnoekranowych dostępne są kontrolki dokładności i śledzenia. `MapLocationButton` obsługuje uprawnienia, żądanie lokalizacji oraz przejście do ustawień systemowych. Po powrocie z ustawień stan dostawcy lokalizacji jest odświeżany przez zmianę `locationProviderVersion`.
+
+`CityDetailsContent` przekazuje wspólny `LocationState` do osadzonej i pełnoekranowej mapy miasta. Po późniejszej optymalizacji lokalizacja jest aktywna, gdy mapa jest widoczna na pierwszej stronie szczegółów albo gdy działa tryb pełnoekranowy. Nie powinna działać, gdy mapa jest ukryta lub użytkownik ogląda inną stronę pagera.
+
+`FullscreenCityMapScreen` tworzy własny stan lokalizacji, ponieważ jest osobną trasą pełnoekranową.
+
+Uwaga dotycząca mapy pojedynczego miejsca: w aktualnym archiwum `PlaceDetailsContent` tworzy stan z `enabled = isMapFullscreen`. Zatem GPS jest aktywny w pełnoekranowej mapie miejsca; nie należy zakładać, że działa również w osadzonej mapie miejsca.
+
+### Dystans od użytkownika do wybranego POI
+
+`CityPlacePreviewCard` otrzymał parametr `userLocation: Position?`. `CityMapSection` przekazuje ostatnią pozycję GPS do karty. Karta oblicza dystans do aktualnie wybranego POI, o ile obie lokalizacje mają poprawne współrzędne.
+
+Zastosowano wzór Haversine:
+- obliczenie odbywa się lokalnie w `commonMain`;
+- wynik jest odległością w linii prostej po powierzchni Ziemi;
+- nie jest to trasa piesza ani drogowa;
+- wynik jest aktualizowany po zmianie pozycji GPS.
+
+Formatowanie zostało doprecyzowane po pierwszym buildzie: najpierw dystans jest zaokrąglany do pełnych metrów, a następnie wybierana jest jednostka. Wartość od 1000 m po zaokrągleniu jest pokazywana w kilometrach z jednym miejscem po przecinku, np. `1,0 km`; mniejsze wartości są pokazywane w metrach.
+
+`AnimatedContent` w karcie korzysta z `selected` przekazanego przez `targetState`, zamiast ponownie odczytywać zewnętrzne `placeData`. Dzięki temu zawartość karty odpowiada elementowi aktualnie animowanemu.
+
+### Ograniczenie aktywności GPS w City Details
+
+Po aktualizacji kodu ograniczono działanie dostawcy lokalizacji w `CityDetailsContent` do sytuacji, gdy mapa jest widoczna lub otwarta na pełnym ekranie. Usunięto także zduplikowane importy `rememberDefaultLocationProvider` i `rememberLocationState`.
+
+### Aktualizacja danych Maroka
+
+W osobnym zakresie zmieniono:
+- `ma_cities.json`;
+- `ma_monuments.json`;
+- `ma_nature.json`;
+- `MapConfig.kt`.
+
+Zmiany danych zostały umieszczone w oddzielnym commicie od zmian GPS i karty POI.
+
+### Commity funkcjonalne
+
+Zmiany zostały rozdzielone na dwa commity:
+1. `Add user location and POI distance to maps`
+2. `Update Morocco places data and map configuration`
+
+Hashy commitów nie zapisano w przekazanym materiale. Nie ma też potwierdzenia push ani merge do `main`; te operacje pozostają kolejnym etapem po aktualizacji dokumentacji.
+
+### Weryfikacja
+
+Użytkownik potwierdził:
+- `:shared:compileKotlinMetadata` — build OK;
+- `:app:assembleDebug` — build OK;
+- rzeczywiste wyświetlanie dystansu od aktualnej pozycji GPS do wybranego POI.
+
+Nie oznacza to potwierdzenia działania na iOS. Testy wieloplatformowe i zachowanie na iOS pozostają otwarte.
+
+---
 
 ## Aktualizacja 11 listopada 2026 — rozwój modułu map
 
