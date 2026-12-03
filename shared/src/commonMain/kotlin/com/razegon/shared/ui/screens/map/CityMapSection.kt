@@ -33,19 +33,31 @@ import com.razegon.shared.ui.components.map.CityPlacePreviewCard
 import org.maplibre.compose.interaction.ClickResult
 import org.maplibre.compose.interaction.MapInteractions
 import com.razegon.shared.domain.model.MapArea
+import com.razegon.shared.ui.components.map.location.MapUserLocationLayer
+import org.maplibre.compose.location.LocationState
 import org.maplibre.compose.map.CameraConstraints
 import org.maplibre.spatialk.geojson.BoundingBox
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import com.razegon.shared.ui.components.map.LocationAccuracyIndicator
+import com.razegon.shared.ui.components.map.MapTrackingButton
+import com.razegon.shared.ui.components.map.location.MapLocationTrackingEffect
+import kotlinx.coroutines.launch
+import org.maplibre.compose.camera.CameraUpdate
+import org.maplibre.spatialk.units.International.Meters
 
 private const val CITY_MAP_STYLE_URL =
     "https://tiles.openfreemap.org/styles/liberty"
 
-
-
 /**
- * Displays child places on a city map.
+ * Displays child places and the user's location on a city map.
  *
- * This component is responsible only for browsing city attractions.
- * It does not request location permissions or track the user's position.
+ * This component does not request location permissions
+ * or automatically follow the user's position with the camera.
  */
 @Composable
 fun CityMapSection(
@@ -58,7 +70,8 @@ fun CityMapSection(
     selectedPlaceId: Int?,
     onPlaceSelected: (Int?) -> Unit,
     wikimediaImages: Map<Int, WikimediaImage>,
-    imageLoader: ImageLoader
+    imageLoader: ImageLoader,
+    locationState: LocationState? = null
 ) {
     // Ignore places without valid coordinates.
     val mappedChildren = children.filter { child ->
@@ -87,6 +100,16 @@ fun CityMapSection(
     if (centerLatitude == null || centerLongitude == null) {
         return
     }
+
+    val isTracking = remember {
+        mutableStateOf(false)
+    }
+
+    val clickedLocation = remember {
+        mutableStateOf<Position?>(null)
+    }
+
+    val coroutineScope = rememberCoroutineScope()
 
     val latitudes = mappedChildren.mapNotNull { it.place.latitude }
     val longitudes = mappedChildren.mapNotNull { it.place.longitude }
@@ -159,6 +182,40 @@ fun CityMapSection(
             }
         )
 
+        locationState?.let { state ->
+            MapUserLocationLayer(
+                locationState = state,
+                onUserLocationClick = {
+                    clickedLocation.value = state.lastLocation?.position
+                }
+            )
+        }
+    }
+
+    MapLocationTrackingEffect(
+        location = locationState?.lastLocation?.position,
+        isTracking = isTracking.value,
+        onLocationUpdate = { position ->
+            mapState.animateCamera(
+                update = CameraUpdate(
+                    center = position
+                )
+            )
+        }
+    )
+
+    LaunchedEffect(clickedLocation.value) {
+        val targetLocation = clickedLocation.value
+
+        if (targetLocation != null) {
+            mapState.animateCamera(
+                update = CameraUpdate(
+                    center = targetLocation
+                )
+            )
+
+            clickedLocation.value = null
+        }
     }
 
     val cameraConstraints = CameraConstraints {
@@ -183,6 +240,14 @@ fun CityMapSection(
             modifier = Modifier.fillMaxSize(),
             cameraConstraints = cameraConstraints,
             interactions = MapInteractions {
+                camera {
+                    pan {
+                        onStart {
+                            isTracking.value = false
+                        }
+                    }
+                }
+
                 callbacks {
                     click {
                         onUnhandled {
@@ -195,6 +260,42 @@ fun CityMapSection(
         ) {
 
             include(MapOverlay.None)
+
+            if (isFullscreen && locationState != null) {
+                Row(
+                    modifier = Modifier
+                        .align(Alignment.BottomStart)
+                        .padding(start = 8.dp, bottom = 8.dp),
+                    horizontalArrangement = Arrangement.spacedBy(6.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    locationState.lastLocation?.horizontalAccuracy?.let { accuracy ->
+                        LocationAccuracyIndicator(
+                            horizontalAccuracy = accuracy.toDouble(Meters)
+                        )
+                    }
+
+                    MapTrackingButton(
+                        isTracking = isTracking.value,
+                        onClick = {
+                            val currentPosition =
+                                locationState.lastLocation?.position
+
+                            if (currentPosition != null) {
+                                isTracking.value = true
+
+                                coroutineScope.launch {
+                                    mapState.animateCamera(
+                                        update = CameraUpdate(
+                                            center = currentPosition
+                                        )
+                                    )
+                                }
+                            }
+                        }
+                    )
+                }
+            }
 
             Surface(
                 onClick = onExpandClick,
@@ -221,6 +322,7 @@ fun CityMapSection(
             },
             wikimediaImages = wikimediaImages,
             imageLoader = imageLoader,
+            userLocation = locationState?.lastLocation?.position,
             isFullscreen = isFullscreen,
             onDetailsClick = onPlaceClick,
             modifier = Modifier

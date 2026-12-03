@@ -14,10 +14,15 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.pager.rememberPagerState
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -25,15 +30,24 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import coil3.ImageLoader
 import com.razegon.shared.domain.model.PlaceData
 import com.razegon.shared.domain.model.WikidataInfo
 import com.razegon.shared.domain.model.WikimediaImage
+import com.razegon.shared.openAppSettings
 import com.razegon.shared.ui.components.DetailsPager
 import com.razegon.shared.ui.components.PlaceListItem
 import com.razegon.shared.ui.components.WikidataInfoSection
 import com.razegon.shared.ui.components.createPages
+import com.razegon.shared.ui.components.map.MapLocationButton
 import com.razegon.shared.ui.screens.map.CityMapSection
+import kotlinx.coroutines.awaitCancellation
+import org.maplibre.compose.location.LocationState
+import org.maplibre.compose.location.rememberDefaultLocationProvider
+import org.maplibre.compose.location.rememberLocationState
 
 @Composable
 fun CityDetailsContent(
@@ -62,6 +76,46 @@ fun CityDetailsContent(
         pageCount = { pages.size }
     )
 
+    var openedAppSettings by remember {
+        mutableStateOf(false)
+    }
+
+    var locationProviderVersion by remember {
+        mutableIntStateOf(0)
+    }
+
+    val locationState = key(locationProviderVersion) {
+        rememberLocationState(
+            provider = rememberDefaultLocationProvider(),
+            enabled = true
+        )
+    }
+
+    val lifecycleOwner = LocalLifecycleOwner.current
+
+    LaunchedEffect(lifecycleOwner) {
+        val observer = LifecycleEventObserver { _, event ->
+            if (event == Lifecycle.Event.ON_RESUME && openedAppSettings) {
+                openedAppSettings = false
+                locationProviderVersion++
+            }
+        }
+
+        lifecycleOwner.lifecycle.addObserver(observer)
+
+        try {
+            awaitCancellation()
+        } finally {
+            lifecycleOwner.lifecycle.removeObserver(observer)
+        }
+    }
+
+    val snackbarHostState = remember {
+        SnackbarHostState()
+    }
+
+    val openAppSettings = openAppSettings()
+
     BoxWithConstraints(
         modifier = Modifier.fillMaxSize()
     ) {
@@ -85,7 +139,8 @@ fun CityDetailsContent(
                 selectedPlaceId = selectedPlaceId,
                 onPlaceSelected = onPlaceSelected,
                 wikimediaImages = wikimediaImages,
-                imageLoader = imageLoader
+                imageLoader = imageLoader,
+                locationState = locationState
             )
         } else {
             DetailsPager(
@@ -113,6 +168,7 @@ fun CityDetailsContent(
                     onPlaceSelected = onPlaceSelected,
                     wikimediaImages = wikimediaImages,
                     imageLoader = imageLoader,
+                    locationState = locationState,
                     onPlaceClick = onPlaceClick,
                     onOpenFullscreen = onOpenFullscreen,
                     modifier = Modifier
@@ -123,6 +179,24 @@ fun CityDetailsContent(
             }
         }
     }
+
+    if (isMapFullscreen) {
+        MapLocationButton(
+            permission = locationState.permission,
+            snackbarHostState = snackbarHostState,
+            onRequestPermission = {
+                locationState.requestPermission()
+            },
+            onOpenSettings = {
+                openedAppSettings = true
+                openAppSettings()
+            }
+        )
+    }
+
+    SnackbarHost(
+        hostState = snackbarHostState
+    )
 }
 
 @Composable
@@ -135,6 +209,7 @@ private fun CityBottomPanel(
     onPlaceSelected: (Int?) -> Unit,
     wikimediaImages: Map<Int, WikimediaImage>,
     imageLoader: ImageLoader,
+    locationState: LocationState,
     onPlaceClick: (PlaceData) -> Unit,
     onOpenFullscreen: () -> Unit,
     modifier: Modifier = Modifier
@@ -172,7 +247,8 @@ private fun CityBottomPanel(
                     selectedPlaceId = selectedPlaceId,
                     onPlaceSelected = onPlaceSelected,
                     wikimediaImages = wikimediaImages,
-                    imageLoader = imageLoader
+                    imageLoader = imageLoader,
+                    locationState = locationState
                 )
             } else {
                 LazyRow(

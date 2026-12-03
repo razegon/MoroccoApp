@@ -1,6 +1,5 @@
 package com.razegon.shared.ui.screens.map
 
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -21,35 +20,33 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.Shape
-import androidx.compose.ui.text.style.LineHeightStyle
 import androidx.compose.ui.unit.dp
 import com.razegon.shared.domain.config.MapConfig
 import com.razegon.shared.domain.config.MapConfig.GIBRALTAR_STRAIT_ID
+import com.razegon.shared.domain.config.MapConfig.NOOR_OUARZAZATE_ID
+import com.razegon.shared.ui.components.map.FullscreenIcon
+import com.razegon.shared.ui.components.map.LocationAccuracyIndicator
+import com.razegon.shared.ui.components.map.MapTrackingButton
+import com.razegon.shared.ui.components.map.location.MapUserLocationLayer
 import kotlinx.coroutines.launch
 import org.maplibre.compose.camera.CameraPosition
 import org.maplibre.compose.camera.CameraUpdate
-import org.maplibre.compose.interaction.ClickResult
 import org.maplibre.compose.interaction.MapInteractions
-import org.maplibre.compose.layers.LocationIndicatorLayer
 import org.maplibre.compose.location.LocationState
 import org.maplibre.compose.map.CameraConstraints
 import org.maplibre.compose.map.LocalMapState
 import org.maplibre.compose.map.MaplibreMap
 import org.maplibre.compose.map.rememberMapState
+import org.maplibre.compose.overlay.DisappearingCompassButton
+import org.maplibre.compose.overlay.DisappearingScaleBar
 import org.maplibre.compose.overlay.MapOverlay
 import org.maplibre.compose.overlay.include
 import org.maplibre.compose.style.BaseStyle
 import org.maplibre.spatialk.geojson.BoundingBox
 import org.maplibre.spatialk.geojson.Position
 import org.maplibre.spatialk.units.International.Meters
-import com.razegon.shared.ui.components.map.FullscreenIcon
-import com.razegon.shared.ui.components.map.LocationAccuracyIndicator
-import com.razegon.shared.ui.components.map.MapTrackingButton
-import com.razegon.shared.ui.components.map.getGpsAccuracyColor
-import org.maplibre.compose.overlay.DisappearingCompassButton
-import org.maplibre.compose.overlay.DisappearingScaleBar
 import kotlin.time.Duration.Companion.seconds
+import com.razegon.shared.ui.components.map.location.MapLocationTrackingEffect
 
 
 private const val MAP_STYLE_URL =
@@ -70,7 +67,7 @@ fun PlaceMapSection(
     val mapArea = MapConfig.areaAround(
         latitude = latitude,
         longitude = longitude,
-        minZoom = if (placeId == GIBRALTAR_STRAIT_ID) 8.0 else 15.0
+        minZoom = if (placeId == GIBRALTAR_STRAIT_ID || placeId == NOOR_OUARZAZATE_ID) 8.0 else 15.0
     )
 
     val clickedLocation = remember {
@@ -93,43 +90,27 @@ fun PlaceMapSection(
     ) {
         checkNotNull(LocalMapState.current)
 
-        if (isFullscreen) {
-            locationState?.let { state ->
-                val accuracyMeters = state.lastLocation
-                    ?.horizontalAccuracy
-                    ?.toDouble(Meters)
-
-                val accuracyColor = getGpsAccuracyColor(accuracyMeters)
-
-                LocationIndicatorLayer(
-                    id = "user-location",
-                    locationState = state,
-                    accuracyRadiusColor = accuracyColor.copy(alpha = 0.15f),
-                    accuracyRadiusBorderColor = accuracyColor,
-                    hitPadding = 30.dp,
-                    onClick = {
-                        clickedLocation.value = state.lastLocation?.position
-                        ClickResult.Consume
-                    }
-                )
-            }
-        }
-    }
-
-    LaunchedEffect(
-        isTracking.value,
-        locationState?.lastLocation?.position
-    ) {
-        val currentPosition = locationState?.lastLocation?.position
-
-        if (isTracking.value && currentPosition != null) {
-            mapState.animateCamera(
-                update = CameraUpdate(
-                    center = currentPosition
-                )
+        locationState?.let { state ->
+            MapUserLocationLayer(
+                locationState = state,
+                onUserLocationClick = {
+                    clickedLocation.value = state.lastLocation?.position
+                }
             )
         }
     }
+
+    MapLocationTrackingEffect(
+        location = locationState?.lastLocation?.position,
+        isTracking = isTracking.value,
+        onLocationUpdate = { position ->
+            mapState.animateCamera(
+                update = CameraUpdate(
+                    center = position
+                )
+            )
+        }
+    )
 
     LaunchedEffect(clickedLocation.value) {
         val targetLocation = clickedLocation.value
