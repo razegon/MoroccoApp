@@ -1,0 +1,988 @@
+[
+  {
+    "_comment": "========== OMEGA ==========",
+    "place": {
+      "placeId": 4300,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4107,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 30.398843,
+      "longitude": -9.591746,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_omega_agadir",
+      "name": "Hotel Omega",
+      "translation": "",
+      "snippet": null,
+      "weather": "Agadir, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== EL BORJS ==========",
+    "place": {
+      "placeId": 4301,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4107,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 30.397097,
+      "longitude": -9.594038,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_el_borjs_agadir",
+      "name": "Hotel El Borjs",
+      "translation": "",
+      "snippet": null,
+      "weather": "Agadir, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== ANEZI TOWER ==========",
+    "place": {
+      "placeId": 4302,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4107,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 30.416744,
+      "longitude": -9.601186,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_anezi_tower_agadir",
+      "name": "Hotel Anezi Tower",
+      "translation": "",
+      "snippet": null,
+      "weather": "Agadir, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== ODYSSEE PARK ==========",
+    "place": {
+      "placeId": 4303,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4107,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 30.418761,
+      "longitude": -9.601789,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_odyssee_park_agadir",
+      "name": "Hotel Odyssee Park",
+      "translation": "",
+      "snippet": null,
+      "weather": "Agadir, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== OASIS ==========",
+    "place": {
+      "placeId": 4304,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4107,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 30.422869,
+      "longitude": -9.606781,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_oasis_agadir",
+      "name": "Hotel Oasis",
+      "translation": "",
+      "snippet": null,
+      "weather": "Agadir, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== MIA URBAN ==========",
+    "place": {
+      "placeId": 4305,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4107,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 30.405997,
+      "longitude": -953405,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_mia_urban_agadir",
+      "name": "Hotel Mia Urban",
+      "translation": "",
+      "snippet": null,
+      "weather": "Agadir, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== GOMASSINE ==========",
+    "place": {
+      "placeId": 4306,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4100,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 31.636643,
+      "longitude": -8.012798,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_gomassine_marrakech",
+      "name": " Hotel Gomassine",
+      "translation": "",
+      "snippet": null,
+      "weather": "Marrakech, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== LES AMBASSADEURS ==========",
+    "place": {
+      "placeId": 4307,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4100,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 31.6382,
+      "longitude": -8.017709,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_les_ambassadeurs",
+      "name": "Appart Hotel Les Ambassadeurs",
+      "translation": "",
+      "snippet": null,
+      "weather": "Marrakech, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== OUDAYA ==========",
+    "place": {
+      "placeId": 4308,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4100,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 31.635919,
+      "longitude": -8.015909,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_oudaya_marrakech",
+      "name": "Hotel Oudaya",
+      "translation": "",
+      "snippet": null,
+      "weather": "Marrakech, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== AMALOU ==========",
+    "place": {
+      "placeId": 4309,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4100,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 31.635684,
+      "longitude": -8.017124,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_amalou_marrakech",
+      "name": "Hotel Amalou",
+      "translation": "",
+      "snippet": null,
+      "weather": "Marrakech, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== IBIS PALMERAIE MARRAKECH ==========",
+    "place": {
+      "placeId": 4310,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4100,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 31.678561,
+      "longitude": -7.999043,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_ibis_palmeraie_marrakech",
+      "name": "Hotel Ibis Palmeraie Marrakech",
+      "translation": "",
+      "snippet": null,
+      "weather": "Marrakech, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== RIAD ENNAKHIL ==========",
+    "place": {
+      "placeId": 4311,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4100,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 31.683461,
+      "longitude": -7.993789,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_riad_ennakhil_marrakech",
+      "name": "Hotel Riad Ennakhil",
+      "translation": "",
+      "snippet": null,
+      "weather": "Marrakech, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== LA PERLE DU MOGADOR ==========",
+    "place": {
+      "placeId": 4312,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4106,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 31.49545,
+      "longitude": -9.756759,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_la_perle_du_mogador_essaouira",
+      "name": "Hotel La Perle du Mogador",
+      "translation": "",
+      "snippet": null,
+      "weather": "Essaouira, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== ESSAOUIRA ATLAS & SPA ==========",
+    "place": {
+      "placeId": 4313,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4106,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 31.500991,
+      "longitude": -9.76255,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_atlas_essaouira",
+      "name": "Hotel Atlas Essaouita",
+      "translation": "",
+      "snippet": null,
+      "weather": "Essaouira, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== DES ILES ==========",
+    "place": {
+      "placeId": 4314,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4106,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 31.51109,
+      "longitude": -9.76829,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_des_iles",
+      "name": "Hotel Des Iles",
+      "translation": "",
+      "snippet": null,
+      "weather": "Essaouira, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== MOVENPICK ==========",
+    "place": {
+      "placeId": 4315,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4106,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 33.583533,
+      "longitude": -7.623561,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_movenpick_casablanca",
+      "name": "Hotel Movenpick Casablanca",
+      "translation": "",
+      "snippet": null,
+      "weather": "Casablanca, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== IBIS CASABLANCA CITY CENTER ==========",
+    "place": {
+      "placeId": 4316,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4104,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 33.598483,
+      "longitude": -7.613406,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_ibic_city_center_casablanca",
+      "name": "",
+      "translation": "",
+      "snippet": null,
+      "weather": "Casablanca, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== IMPERIAL CASABLANCA ==========",
+    "place": {
+      "placeId": 4317,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4104,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 33.593771,
+      "longitude": -7.606078,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_imperial_casablanca",
+      "name": "Hotel Imperial Casablanca",
+      "translation": "",
+      "snippet": null,
+      "weather": "Casablanca, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== CAMPANILE CASABLANCA CENTRE VILLE ==========",
+    "place": {
+      "placeId": 4318,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4104,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 33.593349,
+      "longitude": -7.59951,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_campanile_centre_ville_casablanca",
+      "name": "Hotel Campanille Centre Ville",
+      "translation": "",
+      "snippet": null,
+      "weather": "Casablanca, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== AL KHAIMA ==========",
+    "place": {
+      "placeId": 4319,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4109,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 35.474877,
+      "longitude": -6.025501,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_al_hkaima_asilah",
+      "name": "Hotel Al Khaima",
+      "translation": "",
+      "snippet": null,
+      "weather": "Asilah, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== LA PALOMA ==========",
+    "place": {
+      "placeId": 4320,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4111,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 35.565224,
+      "longitude": -5.412289,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_la_paloma_tatouan",
+      "name": "Hotel La Paloma",
+      "translation": "",
+      "snippet": null,
+      "weather": "Tetouan, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== MOUNIA ==========",
+    "place": {
+      "placeId": 4321,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4102,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 34.036308,
+      "longitude": -4.996785,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_mounia_fes",
+      "name": "Hotel Mounia",
+      "translation": "",
+      "snippet": null,
+      "weather": "Fes, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== ARENA ==========",
+    "place": {
+      "placeId": 4321,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4102,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 34.047178,
+      "longitude": -5.037686,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_arena_fes",
+      "name": "Hotel Arena",
+      "translation": "",
+      "snippet": null,
+      "weather": "Fes, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== L'ESCALE ==========",
+    "place": {
+      "placeId": 4322,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4102,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 34.038059,
+      "longitude": -5.005049,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_lescale_fes",
+      "name": "Hotel l'Escale Fes",
+      "translation": "",
+      "snippet": null,
+      "weather": "Fes, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== KASBAH AIT BENHADOU ==========",
+    "place": {
+      "placeId": 4323,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4114,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 31.043162,
+      "longitude": -7.129402,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_kasbah_ait_benhadou",
+      "name": "Hotel Kasbah Ait Benhadou",
+      "translation": "",
+      "snippet": null,
+      "weather": "Ouarzazate, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== ROSE VALLEY, OUARZAZATE ==========",
+    "place": {
+      "placeId": 4324,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4114,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 30.925026,
+      "longitude": -6.929907,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_rose_valley_ouarzazate",
+      "name": "Hotel Rpse Valley",
+      "translation": "",
+      "snippet": null,
+      "weather": "Ouarzazate, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== LA PERLE DU SUD, OUARZAZATE ==========",
+    "place": {
+      "placeId": 4325,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4114,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 30.92027,
+      "longitude": -6.91972,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_la_perle_du_sud_ouarzazate",
+      "name": "Hotel La Perle du Sud",
+      "translation": "",
+      "snippet": null,
+      "weather": "Ouarzazate, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== IBIS, OUARZAZATE ==========",
+    "place": {
+      "placeId": 4326,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4114,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 30.919764,
+      "longitude": -6.90389,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_ibis_ouarzazate",
+      "name": "Hotel Ibis Ouarzazate",
+      "translation": "",
+      "snippet": null,
+      "weather": "Ouarzazate, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== OURIDA, ZAGORA ==========",
+    "place": {
+      "placeId": 4327,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4115,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 30.352984,
+      "longitude": -5.840201,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_ourida_zagora",
+      "name": "Hotel Ourida",
+      "translation": "",
+      "snippet": null,
+      "weather": "Zagora, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== LA PERLE DU DRAA, ZAGORA ==========",
+    "place": {
+      "placeId": 4328,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4115,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 30.30621,
+      "longitude": -5.813019,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_la_perle_du_draa_zagora",
+      "name": "La Perle du Draa",
+      "translation": "",
+      "snippet": null,
+      "weather": "Zagora, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== PALAIS ASMAA, ZAGORA ==========",
+    "place": {
+      "placeId": 4329,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4115,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 30.32011,
+      "longitude": -5.827543,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_palais_asmaa_zagora",
+      "name": "Hotel Palais Asmaa",
+      "translation": "",
+      "snippet": null,
+      "weather": "Zagora, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== PALMS CLUB, ARFOUR ==========",
+    "place": {
+      "placeId": 4330,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4116,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 31.409682,
+      "longitude": -4.248996,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_palms_club_arfoud",
+      "name": "Hotel Palms Club",
+      "translation": "",
+      "snippet": null,
+      "weather": "Arfoud, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== BELERE, ARFOUD ==========",
+    "place": {
+      "placeId": 4331,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4116,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 31.416994,
+      "longitude": -4245869,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_belere_arfoud",
+      "name": "Hotel Belere",
+      "translation": "",
+      "snippet": null,
+      "weather": "Arfoud, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== KASBAH TIZIMI ==========",
+    "place": {
+      "placeId": 4332,
+      "placeType": "HOTEL",
+      "parentPlaceId": 4116,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 31.416994,
+      "longitude": -4.245869,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "h_kasbah_tizimi_arfoud",
+      "name": "Hotel Kasbah Tizimi",
+      "translation": "",
+      "snippet": null,
+      "weather": "Arfoud, MA",
+      "openingHours": null,
+      "descriptions": [],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  }
+]

@@ -1,12 +1,16 @@
 package com.razegon.moroccoapp.ui
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.razegon.moroccoapp.MyApp
 import com.razegon.moroccoapp.ui.screens.arcade.ArcadeScreen
 import com.razegon.moroccoapp.ui.screens.city.CitiesScreen
 import com.razegon.moroccoapp.ui.screens.citydetails.CityDetailsScreen
+import com.razegon.shared.ui.screens.map.FullscreenCityMapScreen
 import com.razegon.moroccoapp.ui.screens.placedetails.PlaceDetailsScreen
 import com.razegon.moroccoapp.ui.screens.places.PlacesScreen
 import com.razegon.moroccoapp.ui.screens.quiz.QuizScreen
@@ -17,10 +21,14 @@ import com.razegon.moroccoapp.viewmodel.ArcadeAndroidViewModel
 import com.razegon.moroccoapp.viewmodel.ArcadeResultAndroidViewModel
 import com.razegon.moroccoapp.viewmodel.ArcadeResultViewModelFactory
 import com.razegon.moroccoapp.viewmodel.ArcadeViewModelFactory
+import com.razegon.moroccoapp.viewmodel.CityMapAndroidViewModel
+import com.razegon.moroccoapp.viewmodel.CityMapViewModelFactory
 import com.razegon.moroccoapp.viewmodel.QuizAndroidViewModel
 import com.razegon.moroccoapp.viewmodel.QuizResultAndroidViewModel
 import com.razegon.moroccoapp.viewmodel.QuizResultViewModelFactory
 import com.razegon.moroccoapp.viewmodel.QuizViewModelFactory
+import com.razegon.moroccoapp.viewmodel.WikimediaAndroidViewModel
+import com.razegon.moroccoapp.viewmodel.WikimediaViewModelFactory
 import com.razegon.shared.domain.model.PlaceData
 import com.razegon.shared.domain.model.QuizDifficulty
 import com.razegon.shared.ui.MoroccoApp
@@ -67,20 +75,74 @@ fun AndroidMoroccoApp() {
                 onPlaceClick = onPlaceClick
             )
         },
-        cityDetailsScreen = { placeId: Int, onPlaceClick: (PlaceData) -> Unit ->
+
+        cityDetailsScreen = { placeId, selectedPlaceId, onPlaceSelected, onPlaceClick, onOpenCityMap ->
             CityDetailsScreen(
                 placeId = placeId,
-                onPlaceClick = onPlaceClick
+                selectedPlaceId = selectedPlaceId,
+                onPlaceSelected = onPlaceSelected,
+                onPlaceClick = onPlaceClick,
+                onOpenCityMap = onOpenCityMap
             )
         },
+
+        cityMapScreen = { cityId, selectedPlaceId, onPlaceSelected, onPlaceClick, onBackClick ->
+
+            val cityMapViewModel: CityMapAndroidViewModel = viewModel(
+                key = "cityMap_$cityId",
+                factory = CityMapViewModelFactory(
+                    cityId = cityId,
+                    appContainer = appContainer
+                )
+            )
+
+            val wikimediaViewModel: WikimediaAndroidViewModel = viewModel(
+                key = "wikimediaCityMap_$cityId",
+                factory = WikimediaViewModelFactory(
+                    appContainer.wikimediaRepository
+                )
+            )
+
+            val uiState by cityMapViewModel.uiState.collectAsState()
+            val wikimediaImages by wikimediaViewModel.images.collectAsState()
+
+            LaunchedEffect(uiState.placeData, uiState.children) {
+                uiState.placeData?.place?.wikimediaImages?.forEach { imageRef ->
+                    imageRef?.let {
+                        wikimediaViewModel.getImage(it.pageId)
+                    }
+                }
+
+                uiState.children.forEach { child ->
+                    child.place.wikimediaImages
+                        .firstOrNull()
+                        ?.let { imageRef ->
+                            wikimediaViewModel.getImage(imageRef.pageId)
+                        }
+                }
+            }
+
+            FullscreenCityMapScreen(
+                uiState = uiState,
+                onPlaceClick = onPlaceClick,
+                onBackClick = onBackClick,
+                selectedPlaceId = selectedPlaceId,
+                onPlaceSelected = onPlaceSelected,
+                wikimediaImages = wikimediaImages,
+                imageLoader = app.wikimediaImageLoader
+            )
+        },
+
         placesScreen = { onPlaceClick: (PlaceData) -> Unit ->
             PlacesScreen(
                 onPlaceClick = onPlaceClick
             )
         },
-        placeDetailsScreen = { placeId: Int ->
+
+        placeDetailsScreen = { placeId: Int, onOpenMap: (Double, Double, Float) -> Unit ->
             PlaceDetailsScreen(
-                placeId = placeId
+                placeId = placeId,
+                onOpenMap = onOpenMap,
             )
         },
 
@@ -91,6 +153,7 @@ fun AndroidMoroccoApp() {
                 onExitClick = onExitClick
             )
         },
+
         quizSummaryScreen = {
                 onRestartClick: () -> Unit,
                 onRankingClick: () -> Unit,
@@ -103,6 +166,7 @@ fun AndroidMoroccoApp() {
                 onHomeClick = onHomeClick
             )
         },
+
         quizRankingScreen = { onBackClick: () -> Unit ->
             QuizRankingScreen(
                 resultViewModel = quizResultViewModel,
@@ -122,6 +186,7 @@ fun AndroidMoroccoApp() {
                 onExitClick = onExitClick
             )
         },
+
         arcadeRankingScreen = { onBackClick: () -> Unit ->
             ArcadeRankingScreen(
                 resultViewModel = arcadeResultViewModel,

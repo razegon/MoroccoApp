@@ -1,8 +1,40 @@
 [
   {
+    "_comment": "========== GPS TEST POINT WARSAW ==========",
+    "place": {
+      "placeId": 99001,
+      "placeType": "MONUMENT",
+      "parentPlaceId": null,
+      "wikidataId": null,
+      "wikimediaImages": [],
+      "placeImages": [],
+      "latitude": 52.20521010760696,
+      "longitude": 21.012269770733454,
+      "zoom": 17.0
+    },
+    "content": {
+      "id": "gps_test_point_warsaw",
+      "name": "GPS Test Point – Warszawa",
+      "translation": "Punkt testowy GPS – Warszawa",
+      "snippet": "Tymczasowy punkt służący do testowania lokalizacji GPS i wykrywania obecności użytkownika w granicach mapy.",
+      "weather": "Warsaw, PL",
+      "openingHours": null,
+      "descriptions": [
+        "<h3>Punkt testowy GPS</h3><p>To tymczasowy obiekt utworzony na potrzeby testowania mechanizmu lokalizacji w aplikacji MoroccoApp.</p><p>Jego współrzędne geograficzne służą do sprawdzania, czy użytkownik znajduje się w granicach aktualnie wyświetlanego obszaru mapy.</p><h3>Testowanie lokalizacji</h3><p>Podczas testów można zmieniać współrzędne punktu, aby symulować różne sytuacje: użytkownik znajduje się wewnątrz obszaru, poza jego granicami lub w pobliżu granicy.</p><p>Obiekt nie reprezentuje rzeczywistej atrakcji turystycznej i powinien zostać usunięty po zakończeniu testów GPS.</p>"
+      ],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== VOLUBILIS ==========",
     "place": {
       "placeId": 4000,
-      "placeType": "MONUMENT",
+      "placeType": "ARCHAEOLOGICAL_SITE",
       "parentPlaceId": null,
       "wikidataId": null,
       "wikimediaImages": [
@@ -30,10 +62,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 34.07196,
-      "longitude": -5.85721,
-      "zoom": 18.0,
-      "showMapButton": false
+      "latitude": 34.0734,
+      "longitude": -5.5551,
+      "zoom": 15.0
     },
     "content": {
       "id": "volubilis",
@@ -60,6 +91,7 @@
     }
   },
   {
+    "_comment": "========== BAHIA PALACE ==========",
     "place": {
       "placeId": 4001,
       "placeType": "MONUMENT",
@@ -80,10 +112,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 31.621858,
-      "longitude": -7.981985,
-      "zoom": 18.0,
-      "showMapButton": false
+      "latitude": 31.62154,
+      "longitude": -7.98267,
+      "zoom": 16.0
     },
     "content": {
       "id": "bahia_palace",
@@ -106,9 +137,10 @@
     }
   },
   {
+    "_comment": "========== JARDIN SECRET ==========",
     "place": {
       "placeId": 4002,
-      "placeType": "MONUMENT",
+      "placeType": "GARDEN",
       "parentPlaceId": 4100,
       "wikidataId": null,
       "wikimediaImages": [
@@ -126,10 +158,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 31.63086,
-      "longitude": -7.98968,
-      "zoom": 18.0,
-      "showMapButton": false
+      "latitude": 31.63083,
+      "longitude": -7.98992,
+      "zoom": 18.0
     },
     "content": {
       "id": "jardin_secret",
@@ -152,6 +183,7 @@
     }
   },
   {
+    "_comment": "========== QUBBA ALMORAVID ==========",
     "place": {
       "placeId": 4003,
       "placeType": "MONUMENT",
@@ -173,9 +205,8 @@
       ],
       "placeImages": [],
       "latitude": 31.63158,
-      "longitude": -7.98718,
-      "zoom": 18.0,
-      "showMapButton": false
+      "longitude": -7.98719,
+      "zoom": 19.0
     },
     "content": {
       "id": "qubba",
@@ -198,9 +229,10 @@
     }
   },
   {
+    "_comment": "========== HASSAN TOWER ==========",
     "place": {
       "placeId": 4004,
-      "placeType": "MONUMENT",
+      "placeType": "RELIGIOUS_SITE",
       "parentPlaceId": 4101,
       "wikidataId": null,
       "wikimediaImages": [
@@ -214,8 +246,7 @@
       "placeImages": [],
       "latitude": 34.02393,
       "longitude": -6.82278,
-      "zoom": 18.0,
-      "showMapButton": false
+      "zoom": 18.0
     },
     "content": {
       "id": "hassan_tower",
@@ -236,9 +267,10 @@
     }
   },
   {
+    "_comment": "========== MAUSOLEUM MOHAMMED V ==========",
     "place": {
       "placeId": 4005,
-      "placeType": "MONUMENT",
+      "placeType": "RELIGIOUS_SITE",
       "parentPlaceId": 4101,
       "wikidataId": null,
       "wikimediaImages": [
@@ -250,10 +282,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 34.02393,
-      "longitude": -6.82278,
-      "zoom": 18.0,
-      "showMapButton": false
+      "latitude": 34.02275,
+      "longitude": -6.82140,
+      "zoom": 18.0
     },
     "content": {
       "id": "mausoleum_muhammed_v",
@@ -274,9 +305,10 @@
     }
   },
   {
+    "_comment": "========== HASSAN II MOSQUE ==========",
     "place": {
       "placeId": 4006,
-      "placeType": "MONUMENT",
+      "placeType": "RELIGIOUS_SITE",
       "parentPlaceId": 4104,
       "wikidataId": null,
       "wikimediaImages": [
@@ -298,10 +330,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 33.6060597,
-      "longitude": -7.6307139,
-      "zoom": 18.0,
-      "showMapButton": false
+      "latitude": 33.60703,
+      "longitude": -7.63235,
+      "zoom": 16.0
     },
     "content": {
       "id": "hassan_II_mosque",
@@ -326,9 +357,10 @@
     }
   },
   {
+    "_comment": "========== MEDERSA BEN YOUSSEF ==========",
     "place": {
       "placeId": 4007,
-      "placeType": "MONUMENT",
+      "placeType": "RELIGIOUS_SITE",
       "parentPlaceId": 4100,
       "wikidataId": null,
       "wikimediaImages": [
@@ -343,20 +375,19 @@
         }
       ],
       "placeImages": [],
-      "latitude": 31.63205,
-      "longitude": -7.9888,
-      "zoom": 18.0,
-      "showMapButton": false
+      "latitude": 31.63202,
+      "longitude": -7.98628,
+      "zoom": 18.0
     },
     "content": {
       "id": "medersa_ben_youssef",
       "name": "Medersa Ben Youssef",
       "translation": "szkoła religijna",
-      "snippet": "XIV wiek n.e.",
+      "snippet": "XVI wiek n.e.",
       "weather": "Marrakesh, MA",
       "openingHours": "PN–ND 9:00 – 20:00",
       "descriptions": [
-        "\n        <p>Medresa Ben Youssefa t(ransliterowane również jako Bin Yusuf lub Ibn Yusuf Madrasa) to islamska medresa (uczelnia) w Marrakeszu w Maroku. Nazwa medresy pochodzi od sąsiadującego meczetu Ben Youssefa. Jej budowa została zlecona w latach 1564–65 n.e. przez sułtana Saadytów Abdallaha al-Ghaliba. Funkcjonująca obecnie jako obiekt historyczny, medresa Ben Youssefa była największą islamską uczelnią w Maghrebie w okresie jej świetności i jest powszechnie uznawana za szczyt architektury Saadytów i Maroka .</p>\n        <h4>Historia</h4>\n        <p>\\t\\tMedresa została nazwana na cześć sąsiadującego z nią Meczetu Ben Youssefa, który pierwotnie był głównym meczetem miasta, założonym przez sułtana Almorawidów Alego ibn Jusufa (panującego w latach 1106–1142 n.e.).</p>\n        <p>\\t\\tWedług źródeł historycznych, zwłaszcza al-Ifrani, pierwsza madrasa w tym miejscu została założona w czasach dynastii Marynidów przez sułtana Abu al-Hasana (pan. 1331–1348). Dynastia ta, znana z utrwalania sztuki i literatury, rządziła z Fezu w XIII–XV wieku i była odpowiedzialna za budowę wielu madras w całym Maroku. Historycznie madrasy w Maghrebie służyły do kształcenia ulama (uczonych islamskich) w Malakickim prawie islamskim, sądownictwa (fiqh) i wariantach odczytań (qira\\'at) Koranu.</p>\n        <p>\\t\\tDynastia Saadytów, która cieszyła się statusem szarifów (potomków Mahometa), była mniej zależna od budowy medres, aby utrzymać swoją legitymację i wsparcie ulamów niż ich poprzednicy z dynastii Marynidów. Niemniej jednak wznieśli wiele nowych pomników, w tym medresy, w swojej stolicy Marrakeszu</p>\n        <p>\\t\\tMedresa Ben Youssefa została zbudowana przez sułtana Saadytów Abdallaha al-Ghaliba (pan. 1557–1574 n.e.), jednego z głównych budowniczych swoich czasów. Jej budowa prawdopodobnie rozpoczęła się wkrótce po objęciu przez niego władzy. Została ukończona w latach 1564–1565 n.e. (972 roku Hidżry). Jak odnotowuje inskrypcja, zgodnie ze stylem ustanowionym w okresie wcześniejszej dynastii Marynidów. Po ukończeniu była największą medresą w Maghrebie . Podobno mogła pomieścić ponad 800 uczniów.</p>\n        <p>\\t\\tZamknięty w 1960 roku budynek został odnowiony i ponownie otwarty dla publiczności jako obiekt historyczny w 1982 roku. [ 12 ] Medresa Ben Youssefa przyciąga obecnie tysiące turystów każdego roku i pozostaje jednym z najważniejszych obiektów historycznych w Marrakeszu. [ 13 ] Został ponownie zamknięty z powodu renowacji w listopadzie 2018 roku i ponownie otwarty dla publiczności w kwietniu 2022 roku.</p>\n    ",
+        "\n        <p>Medresa Ben Youssefa transliterowane również jako Bin Yusuf lub Ibn Yusuf Madrasa) to islamska medresa (uczelnia) w Marrakeszu w Maroku. Nazwa medresy pochodzi od sąsiadującego meczetu Ben Youssefa. Jej budowa została zlecona w latach 1564–65 n.e. przez sułtana Saadytów Abdallaha al-Ghaliba. Funkcjonująca obecnie jako obiekt historyczny, medresa Ben Youssefa była największą islamską uczelnią w Maghrebie w okresie jej świetności i jest powszechnie uznawana za szczyt architektury Saadytów i Maroka .</p>\n        <h4>Historia</h4>\n        <p>\\t\\tMedresa została nazwana na cześć sąsiadującego z nią Meczetu Ben Youssefa, który pierwotnie był głównym meczetem miasta, założonym przez sułtana Almorawidów Alego ibn Jusufa (panującego w latach 1106–1142 n.e.).</p>\n        <p>\\t\\tWedług źródeł historycznych, zwłaszcza al-Ifrani, pierwsza madrasa w tym miejscu została założona w czasach dynastii Marynidów przez sułtana Abu al-Hasana (pan. 1331–1348). Dynastia ta, znana z utrwalania sztuki i literatury, rządziła z Fezu w XIII–XV wieku i była odpowiedzialna za budowę wielu madras w całym Maroku. Historycznie madrasy w Maghrebie służyły do kształcenia ulama (uczonych islamskich) w Malakickim prawie islamskim, sądownictwa (fiqh) i wariantach odczytań (qira\\'at) Koranu.</p>\n        <p>\\t\\tDynastia Saadytów, która cieszyła się statusem szarifów (potomków Mahometa), była mniej zależna od budowy medres, aby utrzymać swoją legitymację i wsparcie ulamów niż ich poprzednicy z dynastii Marynidów. Niemniej jednak wznieśli wiele nowych pomników, w tym medresy, w swojej stolicy Marrakeszu</p>\n        <p>\\t\\tMedresa Ben Youssefa została zbudowana przez sułtana Saadytów Abdallaha al-Ghaliba (pan. 1557–1574 n.e.), jednego z głównych budowniczych swoich czasów. Jej budowa prawdopodobnie rozpoczęła się wkrótce po objęciu przez niego władzy. Została ukończona w latach 1564–1565 n.e. (972 roku Hidżry). Jak odnotowuje inskrypcja, zgodnie ze stylem ustanowionym w okresie wcześniejszej dynastii Marynidów. Po ukończeniu była największą medresą w Maghrebie . Podobno mogła pomieścić ponad 800 uczniów.</p>\n        <p>\\t\\tZamknięty w 1960 roku budynek został odnowiony i ponownie otwarty dla publiczności jako obiekt historyczny w 1982 roku. [ 12 ] Medresa Ben Youssefa przyciąga obecnie tysiące turystów każdego roku i pozostaje jednym z najważniejszych obiektów historycznych w Marrakeszu. [ 13 ] Został ponownie zamknięty z powodu renowacji w listopadzie 2018 roku i ponownie otwarty dla publiczności w kwietniu 2022 roku.</p>\n    ",
         "\n        <h4>Architektura</h4>\n        <p>\\t\\tPlan medresy zajmuje niemal kwadratową przestrzeń o wymiarach około 40 na 43 metry. Do budynku wchodzi się przez pojedyncze wejście od ulicy, przed którym znajduje się kwadratowe sklepienie rzeźbione muqarnas. Od wejścia wąski korytarz prowadzi do przedsionka, który z jednej strony daje dostęp do centralnego dziedzińca. Ten proces wejścia, jak w wielu budynkach islamskich, jest starannie zaprojektowany, aby inspirować objawienie i zdziwienie w nieoczekiwanym otwarciu przestrzeni na główny dziedziniec. Układ budynku koncentruje się wokół głównego dziedzińca, który jest otoczony wschodnią i zachodnią galerią oraz bursami na górnym i dolnym poziomie. Podobnie jak w wielu budynkach islamskich, dziedziniec sam w sobie jest skupiony wokół dużego, płytkiego basenu o wymiarach około 3 na 7 metrów. Na południowo - wschodnim krańcu dziedzińca znajduje się kolejna duża komnata, która służyła jako sala modlitewna, wyposażona w mihrab (niszę wskazującą kierunek modlitwy) o wyjątkowo bogatej dekoracji stiukowej.</p>\n        <p>\\t\\tPodobnie jak w klasycznych medresach Marynidów zbudowanych w tym stuleciu, układ medresy Ben Youssefa zawiera cele studenckie skupione wokół pierwszego i drugiego poziomu centralnego dziedzińca. Komnata przedsionka medresy zapewnia dostęp do dwóch drugorzędnych korytarzy, które okrążają dziedziniec, zapewniając dostęp do sypialni na parterze, podczas gdy dwie klatki schodowe z przedsionka zapewniają dostęp do podobnych korytarzy na pierwszym piętrze. Pokoje studenckie są dodatkowo rozmieszczone wokół serii sześciu małych dziedzińców (trzy w skrzydle północno - wschodnim, trzy w skrzydle południowo - zachodnim), które otwierają się na oba piętra z tych korytarzy. Medresa składała się ze 130 pokoi studenckich i mogła pomieścić do 800 uczniów, co czyniło ją największą medresą w Maroku.</p>\n        <p>\\t\\tNa parterze wschodni korytarz z przedsionka prowadzi również do komnaty ablucyjnej w północno - wschodnim narożniku budynku. Komnata ma kwadratowy plan z czterema marmurowymi kolumnami podtrzymującymi cztery łuki pod centralną kopułą muqarnas (podobną do tej przed wejściem do medresy). Środek komnaty zajmuje kwadratowy zbiornik na wodę, a wokół obwodu komnaty dostępny jest szereg pomieszczeń latrynowych. Co znamienne, to właśnie w tej komnacie Jean Gallotti (inspektor historii sztuki pracujący dla francuskiego Protektoratu) po raz pierwszy zauważył w 1921 roku marmurową misę z Kordoby z XI wieku.</p>\n        <p>\\t\\tOrnamentyka medresy Ben Youssefa wywodzi się ściśle z wcześniejszej architektury marokańskiej i andaluzyjskiej, która wykorzystuje baseny, ogrody, fontanny i powierzchnie pokryte zelliż (mozaiką) oraz misternie rzeźbionym stiukiem i drewnem. W szczególności, układ dekoracyjny podąża za tradycjami architektonicznymi ustanowionymi we wcześniejszych medresach Marynidów: płytki zelliż są stosowane wzdłuż dolnych ścian, fryzy kaligraficzne są obecne na wysokości oczu, a środkowe i górne obszary ścian są pokryte dekoracją stiukową, zanim przejdą w elementy drewniane, w tym bogato rzeźbione okapy. Łuki galerii na parterze na dziedzińcu mają również konsole stiukowe podtrzymujące rzeźbione drewniane nadproża, które łączą odległości między każdym filarem. Główny centralny dziedziniec medresy komunikuje silne wrażenia wizualne dla odwiedzających i studentów za pośrednictwem tych ozdobnych elementów i ich symetrycznego układu. Na dziedziniec ten wchodzi się z przedsionka przez drewnianą przegrodę (maszarabijja) pod monumentalnym łukiem, który sam jest ozdobiony rzeźbionym stiukiem. Chociaż cele studenckie otaczające dziedziniec mają mało lub wcale nie mają wewnętrznych elementów dekoracyjnych, małe, drugorzędne dziedzińce, które zapewniają do nich dostęp, noszą pewne dekoracje stiukowe i drewniane. Motywy rzeźbione w drewnie i stiuku obejmują tradycyjne elementy, takie jak arabeski, sebka (lub ciemny wa ktaf). Są również inskrypcje kaligraficzne i muqarnasy, a także bardziej charakterystyczne motywy z epoki Saadytów, takie jak szyszki sosnowe.</p>\n        <p>\\t\\tWejście do medresy od strony ulicy jest osłonięte misternym sklepieniem muqarnasów (stalaktytowym lub przypominającym plaster miodu) przed wejściem, podczas gdy kolejna kopuła muqarnasów znajduje się w komnacie ablucyjnej. Drzwi medresy są pokryte brązem tworzącym przeplatający się geometryczny wzór i wzbogacone płytko rzeźbionymi motywami arabeskowymi. Nadproże z drewna cedrowego nad drzwiami jest rzeźbione arabskim napisem na arabeskowym tle. Napis wymienia i wychwala sułtana Abdallaha jako budowniczego medresy. Liczne inne napisy znajdują się również w całym budynku na różnych powierzchniach, często składających się z wersetów Koranu. Duży napis kuficki wokół łuku mihrabu obejmuje basmalę i tasliyya, po których następuje werset 36 i początek wersetu 37 z sury an-Nur.</p>\n        <h4>Andaluzyjski basen ablucyjny</h4>\n        <p>\\t\\tW medresie można dziś oglądać misternie rzeźbioną marmurową misę z czasów kalifatu Kordobańskiego (w dzisiejszej Hiszpanii). Wykonano ją w Madinat al-Zahra w latach 1002–1007, aby służyła jako misa do ablucji i poświęcono ją Abd al-Malikowi, synowi al-Mansura. Wcześniej, przez stulecia, przechowywano ją w medresie Ben Youssefa, a historycy po raz pierwszy zwrócili na nią uwagę w 1923 roku. Uczona Mariam Rosser-Owen zasugerowała, że misę pierwotnie sprowadził do Marrakeszu Ali Ibn Joussuf, który w XII wieku włączył do Meczetu Ben Youssefa szereg marmurowych elementów pochodzących ze zrujnowanych pałaców Kordoby. Basen zostałby następnie ponownie wykorzystany w medresie Ben Youssefa, którą zbudowano w tym samym miejscu znacznie później, po tym jak meczet popadł w zaniedbanie. W XX wieku basen został przeniesiony w celu przeprowadzenia badań i do niedawna przechowywany był w Muzeum Dar Si Said. Po niedawnej renowacji medresy i reorganizacji Muzeum Dar Si Said basen został ponownie przeniesiony i obecnie jest eksponowany w sali modlitewnej medresy.</p>\n    "
       ],
       "fallback": {
@@ -368,6 +399,7 @@
     }
   },
   {
+    "_comment": "========== DAR EL BACHA ==========",
     "place": {
       "placeId": 4008,
       "placeType": "MONUMENT",
@@ -383,10 +415,9 @@
         null
       ],
       "placeImages": [],
-      "latitude": 31.6314376,
-      "longitude": -7.9970531,
-      "zoom": 18.0,
-      "showMapButton": false
+      "latitude": 31.63130,
+      "longitude": -7.99255,
+      "zoom": 17.0
     },
     "content": {
       "id": "dar_el_bacha",
@@ -408,9 +439,10 @@
     }
   },
   {
+    "_comment": "========== JEMAA EL FNAA ==========",
     "place": {
       "placeId": 4009,
-      "placeType": "MONUMENT",
+      "placeType": "MARKET",
       "parentPlaceId": 4100,
       "wikidataId": null,
       "wikimediaImages": [
@@ -430,8 +462,7 @@
       "placeImages": [],
       "latitude": 31.62578,
       "longitude": -7.9892,
-      "zoom": 18.0,
-      "showMapButton": false
+      "zoom": 17.0
     },
     "content": {
       "id": "jemaa_el_fnaa",
@@ -454,9 +485,10 @@
     }
   },
   {
+    "_comment": "========== MAUSOLEUM MOULAY ISMAIL ==========",
     "place": {
       "placeId": 4010,
-      "placeType": "MONUMENT",
+      "placeType": "RELIGIOUS_SITE",
       "parentPlaceId": 4103,
       "wikidataId": null,
       "wikimediaImages": [
@@ -471,10 +503,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 33.8907148,
-      "longitude": -5.5663948,
-      "zoom": 18.0,
-      "showMapButton": true
+      "latitude": 33.89099,
+      "longitude": -5.56289,
+      "zoom": 18.0
     },
     "content": {
       "id": "mausoleum_moulay_ismail",
@@ -496,6 +527,7 @@
     }
   },
   {
+    "_comment": "========== KASBAH OUDAYAS ==========",
     "place": {
       "placeId": 4012,
       "placeType": "MONUMENT",
@@ -513,10 +545,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 34.0311698,
-      "longitude": -6.8368932,
-      "zoom": 18.0,
-      "showMapButton": false
+      "latitude": 34.031468802698576,
+      "longitude": -6.83599700336644,
+      "zoom": 15.0
     },
     "content": {
       "id": "kasbah_oudayas",
@@ -538,6 +569,7 @@
     }
   },
   {
+    "_comment": "========== MELLAH FES ==========",
     "place": {
       "placeId": 4013,
       "placeType": "MONUMENT",
@@ -560,8 +592,7 @@
       "placeImages": [],
       "latitude": 34.0520091,
       "longitude": -4.9918905,
-      "zoom": 18.0,
-      "showMapButton": false
+      "zoom": 15.0
     },
     "content": {
       "id": "mellah_fes",
@@ -584,6 +615,7 @@
     }
   },
   {
+    "_comment": "========== CHOUARA TENNERY ==========",
     "place": {
       "placeId": 4014,
       "placeType": "MONUMENT",
@@ -598,10 +630,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 34.0659713,
-      "longitude": -4.9712981,
-      "zoom": 18.0,
-      "showMapButton": false
+      "latitude": 34.066103406683396,
+      "longitude": -4.970922664027198,
+      "zoom": 17.0
     },
     "content": {
       "id": "chouara_tennery",
@@ -622,9 +653,10 @@
     }
   },
   {
+    "_comment": "========== AL-QARAWIYYIN ==========",
     "place": {
       "placeId": 4015,
-      "placeType": "MONUMENT",
+      "placeType": "RELIGIOUS_SITE",
       "parentPlaceId": 4102,
       "wikidataId": null,
       "wikimediaImages": [
@@ -640,10 +672,9 @@
         null
       ],
       "placeImages": [],
-      "latitude": 34.0640168,
-      "longitude": -4.9748402,
-      "zoom": 18.0,
-      "showMapButton": false
+      "latitude": 34.064723295403375,
+      "longitude": -4.97333999685769,
+      "zoom": 17.0
     },
     "content": {
       "id": "qarawiyyin",
@@ -666,6 +697,7 @@
     }
   },
   {
+    "_comment": "========== MAZAGAN ==========",
     "place": {
       "placeId": 4016,
       "placeType": "MONUMENT",
@@ -683,10 +715,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 33.256732,
-      "longitude": -8.502583,
-      "zoom": 18.0,
-      "showMapButton": false
+      "latitude": 33.256673984323996,
+      "longitude": -8.50267478983588,
+      "zoom": 15.5
     },
     "content": {
       "id": "mazagan",
@@ -713,39 +744,57 @@
       "placeId": 4017,
       "placeType": "MONUMENT",
       "parentPlaceId": 4101,
-      "wikidataId": null,
+      "wikidataId": "Q2314811",
       "wikimediaImages": [
         {
           "pageId": 116979658
         },
         {
+          "pageId": 96959075
+        },
+        {
           "pageId": 153804380
+        },
+        {
+          "pageId": 56865634
+        },
+        {
+          "pageId": 201898228
+        },
+        {
+          "pageId": 62342080
         }
       ],
       "placeImages": [],
-      "latitude": 34.00667,
-      "longitude": -6.82028,
-      "zoom": 17.0,
+      "latitude": 34.0067,
+      "longitude": -6.8203,
+      "zoom": 15.0,
       "showMapButton": true
     },
     "content": {
       "id": "chellah",
       "name": "Chellah",
-      "translation": "Chellah – Sala Colonia i nekropolia merynidów",
-      "snippet": "Ruiny starożytnego miasta Sala Colonia i średniowiecznej nekropolii merynidów.",
-      "weather": null,
-      "openingHours": null,
+      "translation": "Starożytna Sala i nekropolia marynidzka",
+      "snippet": "Mauretańskie miasto, rzymska kolonia i królewska nekropolia z XIII–XIV wieku",
+      "weather": "Rabat, MA",
+      "openingHours": "Zima (1 października – 31 marca): 09:00–18:00. Lato (1 kwietnia – 30 września): 09:00–20:00. Ramadan: 09:00–16:00. Godziny należy potwierdzić przed wizytą.",
       "descriptions": [
-        "<h3>Sala Colonia – starożytne miasto</h3><p>Chellah zajmuje miejsce starożytnej osady, która w czasach rzymskich funkcjonowała jako <b>Sala Colonia</b>. Na terenie stanowiska zachowały się pozostałości rzymskiego miasta, między innymi fragmenty ulic, budowli publicznych i elementów dawnej infrastruktury. Ruiny pokazują, że obszar dzisiejszego Rabatu był ważnym ośrodkiem już wiele wieków przed powstaniem średniowiecznego miasta.</p><h3>Nekropolia Merynidów</h3><p>W XIII i XIV wieku teren dawnej Sala Colonia został wykorzystany przez <b>Merynidów jako królewska nekropolia</b>. Powstał tu zespół grobowców, meczetów i innych budowli związanych z nekropolią. Zachowane ruiny tworzą niezwykłe połączenie pozostałości antycznego miasta z architekturą średniowiecznego Maroka.</p><h3>Brama, ogrody i ruiny Chellah</h3><p>Do kompleksu prowadzi monumentalna <b>brama Chellah</b>, będąca jednym z najbardziej charakterystycznych zabytków tego miejsca. Za murami znajdują się ruiny nekropolii, pozostałości zabudowy, ogrody oraz minaret dawnego meczetu. Wśród ruin żyją liczne <b>bociany</b>, które stały się jednym z symboli Chellah. Całość tworzy jeden z najbardziej niezwykłych zespołów archeologicznych Rabatu.</p>"
+        "<h4>Chellah – miejsce, w którym spotykają się epoki</h4><p>Chellah należy do najbardziej niezwykłych zabytków Rabatu, ponieważ nie opowiada historii jednej cywilizacji, lecz kilku następujących po sobie światów. Na wzgórzu górującym nad doliną rzeki Bouregreg znajdują się pozostałości starożytnego miasta, które rozwijało się w czasach królestwa Mauretanii, a następnie zostało włączone w rzymski system prowincjonalny jako Sala Colonia. Kilkaset lat później to samo miejsce wybrali na swoją nekropolię władcy dynastii Marynidów. W rezultacie ruiny rzymskich świątyń i budowli publicznych sąsiadują tu z islamskimi mauzoleami, meczetem, medresą i łaźniami.</p><p>Całość otaczają potężne, średniowieczne mury, a wewnątrz zabytkowego zespołu przyroda stopniowo odzyskała przestrzeń. Drzewa, dzikie rośliny, stawy i bocianie gniazda tworzą krajobraz, w którym archeologia nie jest oddzielona od natury. Chellah jest więc jednocześnie stanowiskiem archeologicznym, nekropolią, ogrodem i miejscem pamięci religijnej.</p><p>W 1920 roku kompleks uznano za zabytek historyczny Maroka. Od 2012 roku jest jednym z elementów wpisanego na Listę Światowego Dziedzictwa UNESCO zespołu „Rabat – nowoczesna stolica i historyczne miasto: wspólne dziedzictwo”.</p><h4>Początki – Fenicjanie, Mauretania i świat śródziemnomorski</h4><p>Historia Chellah sięga starożytności. Oficjalne materiały stanowiska wskazują na możliwą obecność Fenicjan już w VII–VI wieku p.n.e. Byli oni żeglarzami i kupcami, którzy zakładali faktorie handlowe na wybrzeżach Morza Śródziemnego i Atlantyku. Położenie przy ujściu Bouregreg, w pobliżu ważnych szlaków morskich i lądowych, czyniło to miejsce atrakcyjnym punktem wymiany handlowej.</p><p>Trzeba jednak zachować ostrożność: obecność fenicka w Chellah pozostaje hipotezą. Nie znaleziono dotąd jednoznacznego zespołu zabytków, który bezspornie potwierdzałby istnienie stałej osady fenickiej. Bardziej uchwytne archeologicznie są ślady osadnictwa z czasów królestwa Mauretanii, które rozwijało się na obszarze dzisiejszego północnego Maroka i zachodniej Algierii.</p><p>Nie była to Mauretania w dzisiejszym sensie geograficznym ani państwo położone na terenie współczesnej Islamskiej Republiki Mauretańskiej. Starożytne królestwo Mauretanii obejmowało północno-zachodnią część Afryki. Jego mieszkańcy, określani w źródłach greckich i rzymskich jako Maurowie, tworzyli zróżnicowane społeczności berberyjskie, utrzymujące kontakty z Kartaginą i światem śródziemnomorskim.</p><h4>Królestwo Mauretanii – Juba II i Ptolemeusz</h4><p>W okresie przedrzymskim osada w miejscu dzisiejszego Chellah była częścią rozwijającego się świata mauretańskiego. Szczególne znaczenie dla historii regionu miało panowanie Juby II, władcy osadzonego na tronie przez Rzym, który rządził Mauretanią od 25 roku p.n.e. do 23 roku n.e. Juba II był postacią wyjątkową: otrzymał staranne wykształcenie w Rzymie, interesował się literaturą, geografią i nauką, a jego dwór utrzymywał kontakty z kulturą grecko-rzymską.</p><p>Po nim władzę objął jego syn Ptolemeusz, panujący do 40 roku n.e. Królestwo zachowało wówczas formalną odrębność, ale jego polityka i gospodarka były silnie związane z Rzymem. W 40 roku n.e. cesarz Kaligula doprowadził do zamordowania Ptolemeusza, a wkrótce potem Mauretania została przekształcona w prowincje rzymskie.</p><p>Ten okres jest ważny, ponieważ pokazuje, że rzymska obecność w północnej Afryce nie rozpoczęła się od pustej przestrzeni. Rzym przejął obszar o istniejących tradycjach miejskich, lokalnych elitach i rozwiniętych kontaktach handlowych. Sala była częścią tego wcześniejszego świata, zanim stała się rzymskim ośrodkiem miejskim.</p>",
+        "<h4>Sala Colonia – miasto na krańcu rzymskiego świata</h4><p>Pod panowaniem rzymskim miasto otrzymało nazwę Sala Colonia i stało się częścią prowincji Mauretania Tingitana, obejmującej północną część dzisiejszego Maroka. Rzymska administracja, wojsko i system gospodarczy połączyły je z siecią miast rozciągającą się od wybrzeża Atlantyku po obszary Morza Śródziemnego.</p><p>Sala nie była odpowiednikiem wielkich metropolii imperium, takich jak Rzym czy Kartagina, ale pełniła istotną funkcję regionalnego centrum miejskiego. Jej znaczenie wynikało z położenia nad rzeką i w pobliżu oceanu. Bouregreg zapewniała dostęp do zaplecza lądowego, a wybrzeże umożliwiało kontakty morskie. W mieście rozwijały się handel, rzemiosło, administracja i życie religijne.</p><p>Układ urbanistyczny nawiązywał do rzymskich zasad planowania miast. Wykorzystywano regularne ciągi komunikacyjne, przestrzenie publiczne i wyodrębnione strefy funkcjonalne. Dzisiejsze ruiny pozwalają rozpoznać fragmenty dawnego centrum, choć trzeba pamiętać, że oglądamy jedynie część miasta, którego zabudowa była znacznie rozleglejsza.</p><h4>Rzymskie centrum publiczne – forum, kapitol i bazylika</h4><p>Najważniejszym obszarem starożytnej Sali był zespół budowli publicznych. Jego sercem było forum – centralny plac miasta, na którym koncentrowało się życie obywatelskie, handlowe i administracyjne. Forum w świecie rzymskim nie było po prostu targowiskiem. Stanowiło reprezentacyjną przestrzeń wspólnoty miejskiej, otoczoną budynkami związanymi z władzą, religią i wymiarem sprawiedliwości.</p><p>W Chellah rozpoznano pozostałości kapitolu, czyli świątyni związanej z kultem najważniejszych rzymskich bóstw państwowych: Jowisza, Junony i Minerwy. Obok znajdowały się inne świątynie, w tym obiekty określane jako mauretańskie, przypominające o lokalnych tradycjach religijnych sprzed pełnej romanizacji miasta.</p><p>Ważną rolę pełniła bazylika sądowa. W rzymskim mieście była to duża, zadaszona budowla, w której odbywały się rozprawy, spotkania i czynności administracyjne. W pobliżu znajdowała się kuria, miejsce obrad lokalnej rady miejskiej. Razem obiekty te tworzyły przestrzeń, w której widoczna była organizacja życia publicznego według wzorców rzymskich.</p><p>Podczas zwiedzania warto zwrócić uwagę, że ruiny nie są przypadkowym zbiorem murów. Ich rozmieszczenie odzwierciedla hierarchię miasta: religia państwowa, administracja, sądownictwo i handel skupiały się w centralnej części ośrodka.</p><h4>Łuk triumfalny, ulice i dzielnica handlowo-rzemieślnicza</h4><p>Jednym z charakterystycznych elementów rzymskiej Sali był łuk triumfalny. W świecie rzymskim takie budowle upamiętniały zwycięstwa, cesarzy lub ważne wydarzenia polityczne. Były również manifestacją obecności imperium i jego porządku. Nawet jeśli zachowane pozostałości nie pozwalają odtworzyć całej pierwotnej formy, sam fakt istnienia takiego monumentu świadczy o reprezentacyjnym charakterze miasta.</p><p>W planie stanowiska zaznaczono również sklepy i galerie oraz dzielnicę rzemieślniczą. To ważne przypomnienie, że Sala nie składała się wyłącznie ze świątyń i budynków administracyjnych. Była żywym organizmem miejskim, w którym pracowali kupcy, rzemieślnicy i usługodawcy. W warsztatach powstawały przedmioty codziennego użytku, a sklepy i galerie służyły wymianie towarów.</p><p>Warto zwrócić uwagę na główną oś komunikacyjną miasta, określaną w rzymskiej tradycji urbanistycznej jako decumanus maximus. Takie ulice porządkowały przestrzeń, łączyły ważne części miasta i wyznaczały rytm codziennego życia. W Chellah pozostałości układu komunikacyjnego pozwalają zrozumieć, jak starożytna zabudowa została wpisana w naturalne ukształtowanie wzgórza.</p><h4>Nimfeum i fontanny – woda w rzymskim mieście</h4><p>Nimfeum było monumentalną fontanną lub zespołem fontann poświęconych nimfom, czyli bóstwom związanym z wodami i naturą. W rzymskich miastach takie obiekty miały zarówno funkcję użytkową, jak i reprezentacyjną. Stanowiły miejsca poboru wody, dekorowały przestrzeń publiczną i podkreślały techniczne możliwości miejskiej infrastruktury.</p><p>W Chellah pozostałości nimfeum przypominają, jak ważna była woda dla funkcjonowania miasta. Jej dostarczanie, gromadzenie i dystrybucja wymagały odpowiednich rozwiązań technicznych. Fontanny i zbiorniki były częścią większego systemu, który obejmował także łaźnie, domy i przestrzenie publiczne.</p><p>Nie należy jednak utożsamiać każdego zachowanego zbiornika z rzymskim nimfeum. Na terenie kompleksu znajdują się również późniejsze obiekty wodne, związane z nekropolią marynidzką i lokalnymi tradycjami religijnymi. To dobry przykład, jak podobne elementy krajobrazu mogą pełnić zupełnie inne funkcje w kolejnych epokach.</p><h4>Łaźnie rzymskie – higiena, wypoczynek i życie społeczne</h4><p>Wśród odkrytych budowli znajdują się termy, czyli publiczne łaźnie. W świecie rzymskim nie były one wyłącznie miejscem kąpieli. Stanowiły ważne centrum życia społecznego, w którym mieszkańcy spotykali się, rozmawiali, odpoczywali i korzystali z różnych form aktywności.</p><p>Typowy kompleks termalny obejmował pomieszczenia o różnej temperaturze: frigidarium, czyli salę zimnych kąpieli, tepidarium – pomieszczenie ciepłe, oraz caldarium, przeznaczone do gorących kąpieli. W wielu rzymskich łaźniach stosowano system hypocaustum, czyli ogrzewanie podłogowe. Gorące powietrze z pieca przepływało pod podniesioną posadzką, a niekiedy także w kanałach w ścianach.</p><p>Nie wszystkie elementy typowego układu muszą być dziś czytelne w ruinach Chellah. Warto jednak opowiadać o termach jako o świadectwie transferu rzymskiej kultury miejskiej do północnej Afryki. Pokazują one, że Sala była wyposażona w infrastrukturę charakterystyczną dla miast imperium.</p><h4>Schyłek miasta antycznego</h4><p>W późnej starożytności znaczenie Sali stopniowo malało. Zmieniały się szlaki handlowe, sytuacja polityczna i organizacja rzymskiej obecności w północnej Afryce. Wraz z osłabieniem władzy cesarskiej i przemianami gospodarczymi część dawnych ośrodków miejskich traciła swoją wcześniejszą funkcję.</p><p>Nie oznacza to, że miasto zniknęło z dnia na dzień. Przekształcenia były stopniowe: niektóre budynki przestawały być użytkowane, inne zmieniały przeznaczenie, a część materiału budowlanego wykorzystywano ponownie. W średniowieczu teren dawnej Sali miał już zupełnie inne znaczenie niż w czasach rzymskich.</p><p>Warto podkreślić tę ciągłość i zmianę jednocześnie. Chellah nie jest miejscem, w którym jedna cywilizacja po prostu zastąpiła drugą. To przestrzeń, w której starsze struktury były wykorzystywane, adaptowane i włączane w nowe systemy religijne oraz społeczne.</p>",
+        "<h4>Marynidzi – nowa dynastia i wybór miejsca na nekropolię</h4><p>W XIII wieku na znaczeniu zyskała dynastia Marynidów, berberyjska dynastia, która przejęła władzę w Maroku po Almohadach. Marynidzi panowali w latach 1269–1465 i uczynili z Fezu jeden z najważniejszych ośrodków politycznych i kulturalnych kraju. Ich władza opierała się na połączeniu siły militarnej, legitymizacji religijnej i rozbudowanego mecenatu architektonicznego.</p><p>Około 1284–1285 roku sułtan Abu Jusuf Jakub zdecydował o utworzeniu w Chellah królewskiej nekropolii. Miejsce miało szczególny charakter: znajdowało się poza głównym centrum miejskim, na wzgórzu z widokiem na dolinę Bouregreg, a jednocześnie posiadało już długą historię i pozostałości dawnego miasta. Wybór takiego miejsca pozwalał połączyć pamięć o przeszłości z nową, dynastyczną funkcją.</p><p>Nekropolia nie była zwykłym cmentarzem. Stała się zespołem religijnym i reprezentacyjnym, w którym pochówek członków dynastii łączył się z modlitwą, medytacją i opieką nad pielgrzymami. W ten sposób Chellah otrzymała nową tożsamość – święte miejsce marynidzkiej władzy.</p><h4>Abu al-Hasan i monumentalne mury z 1339 roku</h4><p>Największą rozbudowę nekropolii przeprowadzono za panowania sułtana Abu al-Hasana, który rządził w latach 1331–1351. W 1339 roku kompleks otoczono dodatkowym obwodem murów, nadając mu formę ufortyfikowanego założenia. Mur o nieregularnym, zbliżonym do pięcioboku przebiegu dostosowano do naturalnego ukształtowania wzgórza.</p><p>Wielkie mury pełniły funkcję ochronną, ale miały także znaczenie symboliczne. Oddzielały przestrzeń nekropolii od zwykłego świata i podkreślały jej rangę. Monumentalna brama wejściowa, flankowana potężnymi bastionami, była zapowiedzią wyjątkowego charakteru miejsca. Przejście przez nią oznaczało wejście do przestrzeni związanej z dynastią, religią i pamięcią o zmarłych.</p><p>Abu al-Hasan należał do najważniejszych władców marynidzkich. Jego ambicje polityczne obejmowały nie tylko Maroko, lecz także próby rozszerzenia wpływów na obszary Maghrebu. Chellah była więc również materialnym świadectwem potęgi dynastii w okresie jej największego rozmachu.</p><h4>Brama marynidzka – reprezentacyjne wejście do nekropolii</h4><p>Monumentalna brama Chellah jest jednym z najbardziej rozpoznawalnych elementów całego zespołu. Jej architektura łączy funkcję obronną z dekoracyjną. Masywne wieże i krenelaż przypominają o militarnym charakterze murów, natomiast starannie opracowane przejście i detale kamieniarskie nadają budowli reprezentacyjny charakter.</p><p>Brama prowadziła do przestrzeni, która była jednocześnie miejscem pochówku, modlitwy i kontemplacji. W architekturze islamu przejście przez bramę mogło mieć znaczenie symboliczne: oddzielało przestrzeń codzienną od przestrzeni o szczególnym statusie. W Chellah wrażenie to wzmacnia kontrast między surową potęgą zewnętrznych murów a bardziej kameralnym i dekoracyjnym charakterem wnętrza.</p><p>Warto spojrzeć na bramę nie tylko jak na efektowny zabytek fotograficzny, lecz także jako na manifestację władzy. Jej skala i forma komunikowały, że wchodzi się do miejsca należącego do dynastii, której władza obejmowała całe Maroko.</p><h4>Meczet Abu Jusufa Jakuba – najstarsze centrum religijne nekropolii</h4><p>W obrębie kompleksu znajduje się meczet związany z fundacją Abu Jusufa Jakuba. Oficjalna dokumentacja stanowiska podaje, że budowla powstała w 1284 roku. Jej plan ma kształt prostokąta o wymiarach około 9,95 na 18,90 metra. Wnętrze modlitewne dzieliło się na trzy nawy równoległe do ściany qibli, czyli ściany wskazującej kierunek Mekki.</p><p>W sali modlitwy zastosowano ceglane filary i ostrołukowe łuki podkowiaste. Mihrab – nisza wskazująca kierunek modlitwy – znajduje się w środkowej części ściany qibli. Badania i prace konserwatorskie ujawniły pod obecnym mihrabem ślady wcześniejszej, starszej niszy, co pokazuje, że budowla była modyfikowana.</p><p>Minaret jest niewielką, kwadratową wieżą. Nie osiąga monumentalnych rozmiarów charakterystycznych dla wielkich meczetów, ponieważ służył lokalnemu zespołowi religijnemu. Jego proporcje i dekoracja dobrze wpisują się w kameralny charakter nekropolii.</p>",
+        "<h4>Mauzoleum Abu al-Hasana – królewska pamięć i kunszt artystyczny</h4><p>Jednym z najważniejszych zabytków nekropolii jest mauzoleum związane z sułtanem Abu al-Hasanem. Jego grobowiec był nie tylko miejscem pochówku władcy, ale również manifestacją jego prestiżu i religijnej legitymizacji. Architektura i dekoracja miały podkreślać wyjątkową rangę osoby spoczywającej w tym miejscu.</p><p>Wnętrze i elewacje zdobiły elementy typowe dla wyrafinowanej sztuki marynidzkiej: geometryczne kompozycje, inskrypcje arabskie, motywy roślinne, nisze i dekoracje ceramiczne. Kamienne powierzchnie opracowano z dużą precyzją. W dekoracji pojawiały się również pasy inskrypcyjne, w tym pismo kufickie i kursywne, które łączyło funkcję ozdobną z przekazem religijnym.</p><p>Abu al-Hasan zmarł w 1351 roku w pobliżu Marrakeszu, po klęsce politycznej i militarnej. Inskrypcja nagrobna informowała, że początkowo pochowano go w Marrakeszu, a następnie jego szczątki przeniesiono do Chellah. To ważny szczegół: nekropolia nie była wyłącznie miejscem pierwotnych pochówków, ale również przestrzenią, do której sprowadzano szczątki władców, aby zapewnić im miejsce w dynastii i jej pamięci.</p><h4>Mauzoleum Shems D'ha – grobowce kobiet i członków dynastii</h4><p>W zespole nekropolii znajdują się także grobowce i mauzolea związane z kobietami z kręgu dynastii. Jednym z nich jest mauzoleum określane jako Shems D'ha. Takie obiekty przypominają, że pamięć dynastyczna nie ograniczała się wyłącznie do sułtanów. Obejmowała również ich małżonki i osoby należące do najbliższego otoczenia dworu.</p><p>W średniowiecznych nekropoliach muzułmańskich forma nagrobka, inskrypcja i lokalizacja pochówku mogły wyrażać pozycję społeczną zmarłego. Bogatsze mauzolea otrzymywały dekorację architektoniczną i inskrypcyjną, podczas gdy zwykłe groby mogły być znacznie skromniejsze. Zróżnicowanie zachowanych obiektów w Chellah pokazuje hierarchię pamięci i statusu.</p><p>Podczas zwiedzania warto zwrócić uwagę na różnice między dekorowanymi budowlami grobowymi a prostymi, nieoznaczonymi pochówkami. To dwa sposoby upamiętniania zmarłych, które współistniały w obrębie jednego kompleksu.</p><h4>Medresa – nauka i religia w cieniu nekropolii</h4><p>Medresa była szkołą religijną, w której studiowano przede wszystkim nauki związane z islamem: Koran, prawo religijne, tradycję prorocką, język arabski i teologię. W świecie marynidzkim medresy odgrywały istotną rolę w kształceniu uczonych i urzędników, a także w umacnianiu prestiżu władzy poprzez patronat nad nauką.</p><p>W Chellah medresa stanowiła część kompleksu religijno-funeralnego. Jej obecność pokazuje, że nekropolia nie była wyłącznie miejscem pochówku. Funkcjonowała jako przestrzeń modlitwy, nauczania i duchowego wycofania. Budynki tego typu łączyły dziedziniec, pomieszczenia mieszkalne lub studyjne oraz przestrzeń modlitewną.</p><p>Warto zwrócić uwagę na dekorację architektoniczną. Marynidzi rozwinęli jeden z najbardziej wyrafinowanych stylów sztuki islamskiej w Maroku. Wykorzystywali rzeźbiony stiuk, drewno, ceramiczny zellige, inskrypcje i ornamentykę geometryczną. Elementy te nie były jedynie ozdobą: tworzyły uporządkowany język symboliczny, w którym geometria, rytm i kaligrafia odwoływały się do harmonii boskiego stworzenia.</p><h4>Zellige – geometria, kolor i symbolika</h4><p>Jednym z najbardziej charakterystycznych elementów dekoracji marynidzkiej jest zellige, czyli mozaika wykonywana z małych, ręcznie ciętych fragmentów glazurowanej ceramiki. Poszczególne elementy układano w precyzyjne wzory geometryczne, gwiazdy, wieloboki i kompozycje roślinne. Technika wymagała dużej precyzji, ponieważ każdy fragment musiał zostać odpowiednio przycięty i dopasowany do całości.</p><p>W architekturze Chellah zellige pojawia się między innymi w dekoracji minaretu i elementach kompleksu medresy. Kolorowe płytki kontrastują z bardziej surowymi powierzchniami murów. W tradycji sztuki islamskiej geometria miała szczególne znaczenie: pozwalała tworzyć nieskończone układy, które można interpretować jako obraz porządku, harmonii i nieskończoności.</p><p>Warto wyjaśnić zwiedzającym, że zellige nie jest po prostu malowaną płytką. To mozaika złożona z wielu osobno przygotowanych elementów, których kształt i kolor tworzą wspólną kompozycję. Jej wykonanie wymagało współpracy wyspecjalizowanych rzemieślników i było jednym z najbardziej cenionych osiągnięć tradycyjnego rzemiosła marokańskiego.</p><h4>Łaźnie marynidzkie – rytuał oczyszczenia</h4><p>W obrębie kompleksu znajdują się również łaźnie z okresu marynidzkiego. Ich obecność wiązała się z praktyką rytualnego oczyszczenia, ale także z codziennymi potrzebami osób przebywających w nekropolii. W kulturze islamu czystość fizyczna ma wymiar religijny, a obmycia stanowią ważny element przygotowania do modlitwy.</p><p>Łaźnie były częścią większego założenia, które łączyło funkcje religijne, mieszkalne i pielgrzymkowe. W obrębie kompleksów tego rodzaju znajdowały się przestrzenie przeznaczone do odpoczynku, modlitwy i pobytu osób odwiedzających groby. Nie należy więc traktować łaźni jako odizolowanego obiektu – były elementem infrastruktury obsługującej święte miejsce.</p><p>Warto porównać je z termami rzymskimi znajdującymi się w innej części Chellah. W obu przypadkach mamy do czynienia z budowlami związanymi z wodą i kąpielą, ale ich kontekst kulturowy oraz funkcje społeczne były odmienne. To ciekawy przykład tego, jak podobne potrzeby człowieka były realizowane w różnych cywilizacjach.</p><h4>Staw węgorzy – między przyrodą a legendą</h4><p>Jednym z najbardziej znanych miejsc Chellah jest niewielki staw, tradycyjnie kojarzony z węgorzami. Zbiornik ten stał się częścią lokalnej wyobraźni religijnej i ludowej. Związane z nim opowieści przypisywały węgorzom szczególne znaczenie, a odwiedzający pozostawiali w wodzie drobne ofiary, między innymi jajka.</p><p>Warto jednak odróżnić legendę od historii. Nie ma podstaw, aby wszystkie opowieści związane ze stawem traktować jako opis dawnych praktyk marynidzkich. Znaczna część tradycji ludowych rozwijała się w późniejszych stuleciach, kiedy Chellah stała się miejscem odwiedzanym przez pielgrzymów i osoby szukające pomocy świętych.</p><p>Staw jest dobrym punktem do opowiedzenia o przenikaniu się religii oficjalnej, lokalnych wierzeń i kultu świętych. W Maroku marabuci – osoby uznawane za święte lub szczególnie pobożne – odgrywali ważną rolę w życiu lokalnych społeczności. Miejsca ich pochówku stawały się ośrodkami pielgrzymek i praktyk religijności ludowej.</p><h4>Marabuci i święci – Chellah po upadku Marynidów</h4><p>Po osłabieniu i upadku dynastii Marynidów Chellah stopniowo utraciła znaczenie jako królewska nekropolia. Nie oznaczało to jednak całkowitego zapomnienia. Miejsce zachowało religijną aurę i stało się przestrzenią kultu lokalnych świętych, uczonych i pobożnych osób. W kolejnych stuleciach na wzgórzu i w jego otoczeniu powstawały groby marabutów.</p><p>Marabut to określenie używane w Maghrebie wobec świętego, pobożnego człowieka lub miejsca jego pochówku. W lokalnej religijności grobowce marabutów mogły stać się celem pielgrzymek, modlitw i próśb o wstawiennictwo. W Chellah pamięć o dawnych władcach marynidzkich zaczęła współistnieć z kultem lokalnych świętych.</p><p>Ta przemiana jest bardzo ważna dla zrozumienia miejsca. Chellah nie była jedynie opuszczonym stanowiskiem archeologicznym, które czekało na odkrycie przez nowoczesnych badaczy. Przez długi czas pozostawała przestrzenią żywej pamięci religijnej, choć jej funkcje i znaczenie uległy zmianie.</p>",
+        "<h4>Trzęsienie ziemi w 1755 roku i opuszczenie kompleksu</h4><p>W 1755 roku potężne trzęsienie ziemi, związane z katastrofą lizbońską, spowodowało poważne zniszczenia także na wybrzeżu Maroka. Wstrząsy i ich następstwa dotknęły również Chellah. Część zabudowy uległa uszkodzeniu, a kompleks stopniowo tracił wcześniejszą funkcję.</p><p>Po zniszczeniach teren w coraz większym stopniu przejmowała przyroda. Roślinność zarastała dawne przestrzenie miejskie i religijne, a ruiny zaczęły tworzyć krajobraz, który dziś jest jednym z najbardziej charakterystycznych elementów Chellah. Nie należy jednak sprowadzać całego procesu opuszczania miejsca wyłącznie do jednego trzęsienia ziemi. Znaczenie miały również wcześniejsze przemiany polityczne, religijne i społeczne.</p><p>Właśnie ta kombinacja zniszczenia i naturalnej regeneracji sprawiła, że Chellah zyskała dzisiejszy charakter. W przeciwieństwie do wielu stanowisk archeologicznych, gdzie ruiny są wyeksponowane na otwartej przestrzeni, tutaj zabytki pozostają zanurzone w gęstym ogrodzie.</p><h4>Bociany – naturalny symbol Chellah</h4><p>Jednym z najbardziej rozpoznawalnych elementów współczesnego krajobrazu Chellah są bociany białe. Ptaki budują gniazda na murach, wieżach i pozostałościach dawnych budowli. Ich obecność nadaje miejscu wyjątkowy charakter, a sylwetki bocianów często pojawiają się na fotografiach przedstawiających nekropolię.</p><p>Ruiny zapewniają ptakom wysokie i stosunkowo bezpieczne miejsca do zakładania gniazd. Wysokie mury i wieże przypominają naturalne punkty obserwacyjne, a otaczająca dolina Bouregreg zapewnia dostęp do terenów żerowania. Chellah jest więc nie tylko dziedzictwem archeologicznym, lecz także ważnym fragmentem lokalnego ekosystemu.</p><p>Warto zwrócić uwagę na symboliczny kontrast: na minarecie, który niegdyś wzywał wiernych do modlitwy, dziś gniazdują bociany. Dawna architektura religijna stała się częścią naturalnego środowiska, a przyroda wpisała się w historię miejsca równie mocno jak kolejne dynastie.</p><h4>Odkrycia archeologiczne i współczesne badania</h4><p>Nowoczesne badania Chellah rozpoczęły się na większą skalę w okresie protektoratu francuskiego. Pierwsze oficjalne wykopaliska prowadzono w latach 1917–1918, a kolejne kampanie odbywały się w następnych dekadach. Archeolodzy odsłaniali kolejne fragmenty forum, budowli publicznych, dzielnic rzemieślniczych i kompleksu termalnego.</p><p>W drugiej połowie XX wieku badania prowadzone przez Jeana Boube pozwoliły lepiej rozpoznać strukturę starożytnego miasta. Prace obejmowały między innymi nimfeum, forum, termy, kapitol, sklepy i galerie. Współczesne badania nie ograniczają się jednak do odsłaniania murów. Wykorzystują również dokumentację architektoniczną, analizę materiałów, inskrypcji i relacji przestrzennych między kolejnymi fazami zabudowy.</p><p>W 2023 roku badania prowadzone przez marokański Narodowy Instytut Archeologii i Dziedzictwa (INSAP) przyniosły nowe odkrycia na obszarze położonym na wschód i południowy wschód od murów marynidzkich. Archeolodzy starali się określić granice miasta mauretańsko-rzymskiego, rozpoznać jego system obronny i zlokalizować dawny port. Odkrycia te pokazują, że historia Sali wciąż nie została w pełni poznana.</p><h4>Chellah a UNESCO – dziedzictwo wielu cywilizacji</h4><p>W 2012 roku Chellah została wpisana na Listę Światowego Dziedzictwa UNESCO jako część zespołu „Rabat – nowoczesna stolica i historyczne miasto: wspólne dziedzictwo”. Wpis obejmuje nie tylko stanowisko archeologiczne, lecz także inne obszary Rabatu, między innymi medynę, kasbę Udaja, mury i bramy almohadzkie oraz wybrane elementy nowoczesnego miasta.</p><p>Wartość Chellah polega przede wszystkim na wyjątkowym nawarstwieniu historii. W jednym miejscu można prześledzić rozwój miasta mauretańskiego, rzymskiego ośrodka miejskiego i średniowiecznej nekropolii islamskiej. To materialny zapis kontaktów między Afryką Północną a światem śródziemnomorskim, a także przemian politycznych i religijnych Maghrebu.</p><p>UNESCO docenia również krajobraz kulturowy tego miejsca. Ruiny, ogrody, mury, grobowce i siedliska ptaków tworzą spójną przestrzeń, w której dziedzictwo materialne współistnieje z przyrodą i pamięcią lokalnych społeczności.</p><h4>Jak zwiedzać Chellah – trasa przez kolejne epoki</h4><p>Plan zwiedzania prezentowany na tablicy informacyjnej prowadzi przez 29 punktów. Trasa rozpoczyna się przy głównej bramie, a następnie przechodzi przez obszar wykopalisk i punkty widokowe. W górnej części stanowiska znajdują się pozostałości starożytnego miasta: dzielnica rzemieślnicza, kapitol, świątynie mauretańskie, forum, termy, sklepy i galerie, łuk triumfalny, bazylika sądowa z kurią oraz nimfeum.</p><p>Dalsza część trasy prowadzi w dół, do kompleksu marynidzkiego. Można tam zobaczyć meczet Abu Jusufa Jakuba, mauzoleum Abu al-Hasana, mauzoleum Shems D'ha, medresę i łaźnie marynidzkie. Warto przyjrzeć się również wieżom i bramom, które pokazują obronny oraz reprezentacyjny charakter nekropolii.</p><p>Końcowa część spaceru prowadzi w stronę stawu węgorzy, wzgórza marabutów i ogrodów. To właśnie tutaj najlepiej widać, jak przyroda zintegrowała się z ruinami. Warto poświęcić chwilę na obserwację bocianów i roślinności oraz spojrzeć na kompleks nie tylko jako na zbiór zabytków, ale jako na cały krajobraz historyczny.</p><p>Najlepszą metodą zwiedzania jest zachowanie chronologii: najpierw starożytne miasto, następnie nekropolia marynidzka, a na końcu ogród i miejsca związane z późniejszą tradycją religijną. Dzięki temu spacer staje się opowieścią o ponad dwóch tysiącach lat historii.</p><h4>Chellah – dlaczego warto tu przyjechać?</h4><p>Chellah jest jednym z najlepszych miejsc w Maroku, aby opowiedzieć o ciągłości i przemianach cywilizacji. W niewielkiej przestrzeni spotykają się tu świat mauretański, rzymski, islamski i współczesny. Ruiny forum przypominają o rzymskim modelu miasta, minaret i medresa o potędze sztuki marynidzkiej, a groby marabutów o późniejszej religijności lokalnej.</p><p>To także miejsce, w którym łatwo pokazać, że historia nie jest prostą sekwencją dat i dynastii. Kolejne społeczności nie budowały swoich światów na pustym terenie. Korzystały z istniejącego krajobrazu, dawnych budowli i pamięci miejsca. Chellah jest materialnym dowodem takiego nakładania się epok.</p><p>Warto zakończyć zwiedzanie chwilą ciszy w ogrodzie. Bociany, drzewa, stare mury i widok na dolinę Bouregreg tworzą atmosferę zupełnie inną niż w zatłoczonych częściach Rabatu. Chellah pozwala zobaczyć stolicę Maroka od strony jej najdawniejszych korzeni – jako miejsce spotkania Afryki, Morza Śródziemnego i świata islamu.</p>"
       ],
-      "fallback": null
+      "fallback": {
+        "founded": "Starożytna osada mauretańska; możliwa wcześniejsza obecność fenicka (VII–VI w. p.n.e.). Sala Colonia rozwinęła się w okresie rzymskim. Nekropolia marynidzka powstała około 1284–1285 r., a jej mury rozbudowano w 1339 r."
+      }
     }
   },
   {
-    "_comment": "========== MOULAY IDRIS ii MAUSOLEUM ==========",
+    "_comment": "========== MOULAY IDRIS II MAUSOLEUM ==========",
     "place": {
       "placeId": 4018,
-      "placeType": "MONUMENT",
+      "placeType": "RELIGIOUS_SITE",
       "parentPlaceId": 4102,
       "wikidataId": null,
       "wikimediaImages": [
@@ -757,10 +806,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 34.0647,
-      "longitude": -4.9731,
-      "zoom": 18.0,
-      "showMapButton": true
+      "latitude": 34.064876389060096,
+      "longitude": -4.974795419046708,
+      "zoom": 18.0
     },
     "content": {
       "id": "moulay_idris_ii",
@@ -784,7 +832,7 @@
     "_comment": "========== MEDERSA BOU INANIA ==========",
     "place": {
       "placeId": 4019,
-      "placeType": "MONUMENT",
+      "placeType": "RELIGIOUS_SITE",
       "parentPlaceId": 4102,
       "wikidataId": null,
       "wikimediaImages": [
@@ -796,10 +844,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 34.0708,
-      "longitude": -4.9818,
-      "zoom": 17.0,
-      "showMapButton": true
+      "latitude": 34.06227380349169,
+      "longitude": -4.982831411853693,
+      "zoom": 18.0
     },
     "content": {
       "id": "bou_inania",
@@ -823,7 +870,7 @@
     "_comment": "========== MEDERSA CHERRATINE ==========",
     "place": {
       "placeId": 4020,
-      "placeType": "MONUMENT",
+      "placeType": "RELIGIOUS_SITE",
       "parentPlaceId": 4102,
       "wikidataId": null,
       "wikimediaImages": [
@@ -835,10 +882,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 34.0649,
-      "longitude": -4.9738,
-      "zoom": 18.0,
-      "showMapButton": true
+      "latitude": 34.06404030413036,
+      "longitude": -4.973920995901072,
+      "zoom": 18.0
     },
     "content": {
       "id": "medersa_cherratine",
@@ -876,8 +922,7 @@
       "placeImages": [],
       "latitude": 34.0709,
       "longitude": -4.9992,
-      "zoom": 17.0,
-      "showMapButton": true
+      "zoom": 17.0
     },
     "content": {
       "id": "borj_nord_sud",
@@ -901,7 +946,7 @@
     "_comment": "========== MARINIDE TOMBS ==========",
     "place": {
       "placeId": 4022,
-      "placeType": "MONUMENT",
+      "placeType": "RELIGIOUS_SITE",
       "parentPlaceId": 4102,
       "wikidataId": null,
       "wikimediaImages": [
@@ -913,10 +958,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 34.0705,
-      "longitude": -4.9869,
-      "zoom": 17.0,
-      "showMapButton": true
+      "latitude": 34.06983873500272,
+      "longitude": -4.9794903318323165,
+      "zoom": 17.0
     },
     "content": {
       "id": "groby_marynidow",
@@ -940,7 +984,7 @@
     "_comment": "========== NEJJARINE MUSEUM ==========",
     "place": {
       "placeId": 4023,
-      "placeType": "MONUMENT",
+      "placeType": "MUSEUM",
       "parentPlaceId": 4102,
       "wikidataId": null,
       "wikimediaImages": [
@@ -952,10 +996,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 34.0634,
-      "longitude": -4.9731,
-      "zoom": 18.0,
-      "showMapButton": true
+      "latitude": 34.06480046319427,
+      "longitude": -4.975880404912717,
+      "zoom": 18.0
     },
     "content": {
       "id": "muzeum_nejjarine",
@@ -999,8 +1042,7 @@
       "placeImages": [],
       "latitude": 34.0525,
       "longitude": -4.9915,
-      "zoom": 17.0,
-      "showMapButton": true
+      "zoom": 17.0
     },
     "content": {
       "id": "ceramika_zellige_fez",
@@ -1040,8 +1082,7 @@
       "placeImages": [],
       "latitude": 33.89261,
       "longitude": -5.56464,
-      "zoom": 18.0,
-      "showMapButton": true
+      "zoom": 18.0
     },
     "content": {
       "id": "bab_mansour",
@@ -1077,10 +1118,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 33.880222,
-      "longitude": -5.557917,
-      "zoom": 18.0,
-      "showMapButton": true
+      "latitude": 33.880099146439846,
+      "longitude": -5.558406548750989,
+      "zoom": 16.2
     },
     "content": {
       "id": "heri_es_souani",
@@ -1116,10 +1156,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 33.88065,
-      "longitude": -5.5572,
-      "zoom": 18.0,
-      "showMapButton": true
+      "latitude": 33.881612951039536,
+      "longitude": -5.560315325570115,
+      "zoom": 15.5
     },
     "content": {
       "id": "sahrij_es_swani",
@@ -1155,10 +1194,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 33.89113,
-      "longitude": -5.56462,
-      "zoom": 18.0,
-      "showMapButton": true
+      "latitude": 33.89118303766232,
+      "longitude": -5.564630842255237,
+      "zoom": 17.0
     },
     "content": {
       "id": "prison_kara",
@@ -1196,8 +1234,7 @@
       "placeImages": [],
       "latitude": 33.89366,
       "longitude": -5.56658,
-      "zoom": 18.0,
-      "showMapButton": true
+      "zoom": 18.0
     },
     "content": {
       "id": "dar_jamai",
@@ -1239,10 +1276,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 33.58925,
-      "longitude": -7.65405,
-      "zoom": 16.0,
-      "showMapButton": true
+      "latitude": 33.600574285396874,
+      "longitude": -7.619930952573702,
+      "zoom": 15.0
     },
     "content": {
       "id": "anfa",
@@ -1283,10 +1319,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 33.57493,
-      "longitude": -7.60185,
-      "zoom": 17.0,
-      "showMapButton": true
+      "latitude": 33.57777090236787,
+      "longitude": -7.608706718956298,
+      "zoom": 15.0
     },
     "content": {
       "id": "habous_new_medina",
@@ -1328,8 +1363,7 @@
       "placeImages": [],
       "latitude": 33.578549,
       "longitude": -7.606574,
-      "zoom": 18.0,
-      "showMapButton": true
+      "zoom": 17.0
     },
     "content": {
       "id": "mahkama_du_pacha",
@@ -1354,7 +1388,7 @@
     "_comment": "========== RICK'S CAFE ==========",
     "place": {
       "placeId": 4033,
-      "placeType": "MONUMENT",
+      "placeType": "RESTAURANT",
       "parentPlaceId": 4104,
       "wikidataId": "Q5857561",
       "wikimediaImages": [
@@ -1369,10 +1403,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 33.605033,
-      "longitude": -7.620393,
-      "zoom": 18.0,
-      "showMapButton": true
+      "latitude": 33.605053830517065,
+      "longitude": -7.620249379882006,
+      "zoom": 18.0
     },
     "content": {
       "id": "ricks_cafe",
@@ -1409,10 +1442,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 33.256733,
-      "longitude": -8.502738,
-      "zoom": 18.0,
-      "showMapButton": true
+      "latitude": 33.25666391337356,
+      "longitude": -8.502647200293474,
+      "zoom": 18.0
     },
     "content": {
       "id": "portuguese_cistern",
@@ -1448,10 +1480,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 31.515374,
-      "longitude": -9.772145,
-      "zoom": 18.0,
-      "showMapButton": true
+      "latitude": 31.514523870897612,
+      "longitude": -9.772195460425408,
+      "zoom": 16.7
     },
     "content": {
       "id": "skala_de_la_kasbah",
@@ -1487,10 +1518,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 31.50973,
-      "longitude": -9.77056,
-      "zoom": 18.0,
-      "showMapButton": true
+      "latitude": 31.510152934134364,
+      "longitude": -9.773935387437286,
+      "zoom": 17.0
     },
     "content": {
       "id": "skala_du_port",
@@ -1526,10 +1556,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 31.510000,
-      "longitude": -9.770000,
-      "zoom": 18.0,
-      "showMapButton": true
+      "latitude": 31.50880698660271,
+      "longitude": -9.77446002759361,
+      "zoom": 16.0
     },
     "content": {
       "id": "essaouira_port",
@@ -1565,10 +1594,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 31.51676,
-      "longitude": -9.76593,
-      "zoom": 18.0,
-      "showMapButton": true
+      "latitude": 31.515285591027666,
+      "longitude": -9.76759115708155,
+      "zoom": 16.0
     },
     "content": {
       "id": "mellah_essaouira",
@@ -1604,10 +1632,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 30.42939,
-      "longitude": -9.62419,
-      "zoom": 15.0,
-      "showMapButton": true
+      "latitude": 30.430195073519606,
+      "longitude": -9.62448811444046,
+      "zoom": 16.0
     },
     "content": {
       "id": "agadir_oufella",
@@ -1643,10 +1670,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 30.42934,
-      "longitude": -9.62353,
-      "zoom": 15.0,
-      "showMapButton": true
+      "latitude": 30.425943955590053,
+      "longitude": -9.606065337106202,
+      "zoom": 17.0
     },
     "content": {
       "id": "teleferic_agadir",
@@ -1684,8 +1710,7 @@
       "placeImages": [],
       "latitude": 30.378794,
       "longitude": -9.572304,
-      "zoom": 16.0,
-      "showMapButton": true
+      "zoom": 16.0
     },
     "content": {
       "id": "medina_polizzi",
@@ -1709,7 +1734,7 @@
     "_comment": "========== AMAZIGH HERITAGE MUSEUM ==========",
     "place": {
       "placeId": 4046,
-      "placeType": "MONUMENT",
+      "placeType": "MUSEUM",
       "parentPlaceId": 4107,
       "wikidataId": "Q12238590",
       "wikimediaImages": [
@@ -1723,8 +1748,7 @@
       "placeImages": [],
       "latitude": 30.416190,
       "longitude": -9.597077,
-      "zoom": 17.0,
-      "showMapButton": true
+      "zoom": 17.0
     },
     "content": {
       "id": "amazigh_heritage_museum_agadir",
@@ -1760,10 +1784,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 30.42211,
-      "longitude": -9.63595,
-      "zoom": 15.0,
-      "showMapButton": true
+      "latitude": 30.425391563543,
+      "longitude": -9.641449214493777,
+      "zoom": 13.0
     },
     "content": {
       "id": "port_agadir",
@@ -1787,7 +1810,7 @@
     "_comment": "========== SOUK EL HAD ==========",
     "place": {
       "placeId": 4048,
-      "placeType": "MONUMENT",
+      "placeType": "MARKET",
       "parentPlaceId": 4107,
       "wikidataId": null,
       "wikimediaImages": [
@@ -1801,8 +1824,7 @@
       "placeImages": [],
       "latitude": 30.41278,
       "longitude": -9.57959,
-      "zoom": 16.0,
-      "showMapButton": true
+      "zoom": 16.0
     },
     "content": {
       "id": "souk_el_had_agadir",
@@ -1826,7 +1848,7 @@
     "_comment": "========== CROCOPARC ==========",
     "place": {
       "placeId": 4049,
-      "placeType": "MONUMENT",
+      "placeType": "PARK",
       "parentPlaceId": 4107,
       "wikidataId": "Q27919299",
       "wikimediaImages": [
@@ -1844,10 +1866,9 @@
         }
       ],
       "placeImages": [],
-      "latitude": 30.38833,
-      "longitude": -9.48361,
-      "zoom": 15.0,
-      "showMapButton": true
+      "latitude": 30.388952686972964,
+      "longitude": -9.484116021747415,
+      "zoom": 16.0
     },
     "content": {
       "id": "crocoparc_agadir",
@@ -1873,7 +1894,7 @@
     "_comment": "========== JARDIN D'OLHAO ==========",
     "place": {
       "placeId": 4050,
-      "placeType": "MONUMENT",
+      "placeType": "GARDEN",
       "parentPlaceId": 4107,
       "wikidataId": "Q57703822",
       "wikimediaImages": [
@@ -1887,8 +1908,7 @@
       "placeImages": [],
       "latitude": 30.424603,
       "longitude": -9.597080,
-      "zoom": 17.0,
-      "showMapButton": true
+      "zoom": 17.0
     },
     "content": {
       "id": "jardin_olhao_agadir",
@@ -1907,5 +1927,209 @@
         "founded": null
       }
     }
+  },
+  {
+    "_comment": "========== AIT BEN HADDOU ==========",
+    "place": {
+      "placeId": 4051,
+      "placeType": "MONUMENT",
+      "parentPlaceId": null,
+      "wikidataId": "Q309436",
+      "wikimediaImages": [
+        {
+          "pageId": 152670629
+        },
+        {
+          "pageId": 152670629
+        }
+      ],
+      "placeImages": [],
+      "latitude": 31.04573666773307,
+      "longitude": -7.129556860170793,
+      "zoom": 15.0
+    },
+    "content": {
+      "id": "ait_ben_haddou",
+      "name": "Ait Ben Haddou",
+      "translation": "Fort plemiena Haddou",
+      "snippet": "Ufortyfikowany ksar z ziemnej zabudowy w dolinie Ounila, wpisany na Listę UNESCO w 1987 roku.",
+      "weather": "Ouarzazate, MA",
+      "openingHours": null,
+      "descriptions": [
+        "<h3>Ksar Aït Ben Haddou</h3><p>Z daleka Aït Ben Haddou wygląda jak część wzgórza, która nabrała kształtu miasta: zwarte domy, blanki i wieże wyrastają z ziemi w odcieniach ochry. To ksar — ufortyfikowana osada, w której domy i wspólne przestrzenie tworzyły jeden obronny zespół. W przeciwieństwie do pojedynczej kasby, zwykle siedziby lokalnego przywódcy lub dużego rodu, ksar był przede wszystkim miejscem życia całej wspólnoty.</p><p>Osada leży w dolinie rzeki Ounila, około 30 km na północny zachód od Ouarzazate, u południowych podnóży Atlasu Wysokiego. Jej położenie miało znaczenie nie tylko obronne. Dolina Ounila łączyła południowe regiony Maroka z Marrakeszem przez przełęcz Tizi n’Telouet. Szlak ten był częścią sieci dróg karawanowych prowadzących między dawnym Sudanem — nazwą odnoszoną w tym kontekście do obszarów Afryki na południe od Sahary — a miastami Maroka. Aït Ben Haddou było jednym z punktów na tej trasie, choć trudno wyobrażać je sobie jako wielki targ karawanowy: jego znaczenie wynikało z położenia w szerszym układzie osad, dolin i przełęczy.</p><p>Tablica podaje, że najstarszym obiektem miał być ighrem Iqadarne, zbiorowy spichlerz na szczycie wzgórza, znany z ustnego przekazu. Nie zachowały się jednak pisane dokumenty pozwalające potwierdzić tę opowieść. Sama nazwa ighrem bywa używana na określenie ufortyfikowanej osady, a spichlerze wspólnotowe służyły do przechowywania zapasów i cennych dóbr. Wiek zachowanych zabudowań także wymaga ostrożności: tablica datuje rozwój obecnej osady prawdopodobnie na początek XVIII wieku, natomiast UNESCO stwierdza, że najstarsze konstrukcje nie wydają się wcześniejsze niż XVII stulecie. To niekoniecznie sprzeczność — dzisiejszy układ i kolejne fazy zabudowy mogą być późniejsze niż początki budowania w tym miejscu.</p>",
+        "<p>Architektura jest zarazem praktyczna i efektowna. Domy przylegają do siebie na zboczu, a ciasne przejścia, mury i wieże tworzą zwartą strukturę, którą łatwiej było bronić i utrzymywać niż rozproszoną zabudowę. Budowano głównie z ziemi — ubijanej lub formowanej w cegły — oraz z drewna. Materiały te dobrze wpisują się w krajobraz i pomagają utrzymać komfort w gorącym, suchym klimacie, ale wymagają regularnych napraw. Deszcz i erozja stopniowo rozmywają powierzchnie, dlatego ochrona takiego miejsca polega nie tylko na zachowaniu jego sylwetki, lecz także na ciągłym podtrzymywaniu tradycyjnych technik budowlanych.</p><p>Ksar nie był wyłącznie skupiskiem prywatnych domów. Tablica wymienia meczet, plac przeznaczony na święta i tradycyjne tańce oraz klepiska do młócenia zboża poza murami. UNESCO uzupełnia ten obraz o karawanseraj, miejsca pochówku muzułmanów i Żydów oraz sanktuarium Sidi Alego lub Amera. Te wspólne przestrzenie przypominają, że osada była organizmem społecznym: religia, przechowywanie żywności, handel, świętowanie i codzienna współpraca miały swoje konkretne miejsca.</p><p>Ważnym momentem w historii regionu była wyprawa sułtana Hassana I na południe w latach 1893–1894. Jak opisuje tablica, podczas jego drogi przez okolice Ouarzazate i Telouet zaczęła rosnąć potęga rodu Glaoui. Rodzinne sojusze małżeńskie połączyły Glaoui z wpływowym rodem związanym z ksarem. Warto czytać tę historię jako część większej polityki: władza sułtańska próbowała umacniać wpływy w regionach, w których lokalni przywódcy mieli własne sieci lojalności i kontroli nad szlakami. Tablica wiąże wydarzenia bezpośrednio z Aït Ben Haddou, ale szczegóły dotyczące kolejnych sojuszy pochodzą przede wszystkim z lokalnej tradycji i wymagają ostrożności.</p>",
+        "<p>Po uzyskaniu przez Maroko niepodległości w 1956 roku tradycyjny układ życia zaczął się zmieniać. Tablica opisuje rozpad części dawnych struktur społeczno-gospodarczych i rozwój nowej osady, Issiwid, po zachodniej stronie rzeki El Maleh. Przenosiny do nowocześniejszych domów oznaczały wygodniejszy dostęp do usług, ale również stopniowe opuszczanie historycznego ksaru. UNESCO zwraca uwagę, że brak stałego użytkowania i regularnych napraw zwiększa podatność ziemnych budynków na zniszczenie. Zarazem część domów wciąż jest zamieszkana, a tradycyjne materiały nadal odgrywają rolę w ich konserwacji.</p><p>Aït Ben Haddou wpisano na Listę światowego dziedzictwa UNESCO w 1987 roku, pod kryteriami IV i V. Pierwsze dotyczy tego, że ksar jest znakomitym przykładem południowomarokańskiej architektury ziemnej; drugie — znaczenia tradycyjnego sposobu życia, który staje się kruchy pod wpływem przemian społecznych i gospodarczych. UNESCO podaje powierzchnię samego obiektu jako 3,03 ha. Tablica informuje także o uznaniu go za dziedzictwo narodowe Maroka w 2004 roku.</p><p>Współczesny Aït Ben Haddou ma jeszcze jedną, dobrze znaną warstwę: kino. Od lat 60. XX wieku ksar i okolice pojawiały się w międzynarodowych produkcjach; tablica wymienia między innymi Lawrence’a z Arabii (1961), Gladiatora (2000) i Królestwo niebieskie (2005). Filmowy rozgłos pomógł przyciągnąć turystów, ale łatwo przez niego przeoczyć, że nie oglądamy dekoracji zbudowanej dla kamer. To żywy krajobraz dziedzictwa, którego urok zależy od zachowania kruchych, naprawianych warstwa po warstwie konstrukcji.</p>"
+      ],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "_comment": "========== ATLAS STUDIOS ==========",
+    "place": {
+      "placeId": 4052,
+      "placeType": "MUSEUM",
+      "parentPlaceId": 4114,
+      "wikidataId": null,
+      "wikimediaImages": [
+        {
+          "pageId": 141565125
+        },
+        {
+          "pageId": 141565160
+        },
+        {
+          "pageId": 4088250
+        }
+      ],
+      "placeImages": [],
+      "latitude": 30.941768947513975,
+      "longitude": -6.966942683901826,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "atlas_studios",
+      "name": "Studio filmowe Atlas",
+      "translation": null,
+      "snippet": "Największe studio fimowe w Afryce",
+      "weather": "Ouarzazate, MA",
+      "openingHours": null,
+      "descriptions": [
+        "<h3>Atlas Studios w Ouarzazate</h3><p>W Ouarzazate filmowy świat nie kończy się na ekranie. Kilka kilometrów od miasta leżą Atlas Studios — działający kompleks, w którym buduje się scenografie, pracują ekipy filmowe i można zwiedzać wybrane plany. Egipskie świątynie, pałacowe fasady i fragmenty dawnych miast wyglądają, jakby przywędrowały tu z różnych stron świata. W rzeczywistości opowiadają przede wszystkim współczesną historię kina w Maroku.</p><p>Studio założono w 1983 roku z inicjatywy marokańskiego przedsiębiorcy Mohameda Belghmiego. Powstała stała baza dla produkcji: z planami zdjęciowymi, warsztatami, biurami i zapleczem dla ekip. Na terenie kompleksu działa też Oscar Hotel, zbudowany z myślą o filmowcach. Ouarzazate zyskało więc nie tylko miejsce, w którym można było stawiać dekoracje, ale i infrastrukturę pozwalającą obsługiwać duże międzynarodowe ekipy.</p><p>Filmowcy przyjeżdżali jednak do regionu wcześniej niż do studia. Lawrence z Arabii z 1962 roku korzystał z marokańskich plenerów, w tym z okolic Ouarzazate i Aït Ben Haddou — Atlas Studios jeszcze wtedy nie istniało. To rozróżnienie przydaje się przy filmowych tropach: określenie „kręcono w Ouarzazate” może oznaczać samo studio, pobliskie kasby i miejscowości, pustynne plenery albo kilka lokalizacji w różnych częściach Maroka.</p><h4>Filmy związane z Atlas Studios i Ouarzazate</h4><p>Poniższe tytuły należą do najbardziej rozpoznawalnych produkcji kojarzonych ze studiem lub filmowym regionem Ouarzazate. Nie we wszystkich przypadkach oznacza to, że całość zdjęć powstała na terenie Atlas Studios — plany, plenery i zabytkowe lokalizacje często się uzupełniały.</p><ul><li>Klejnot Nilu (1985) — jedna z pierwszych dużych produkcji związanych ze studiem. Wspomnienia o tym filmie często pojawiają się przy początkach międzynarodowej kariery Atlas Studios.</li><li>W obliczu śmierci (The Living Daylights, 1987) — film o Jamesie Bondzie z Timothy Daltonem. Produkcję kręcono w Maroku; jej zdjęcia w regionie Ouarzazate odbyły się przed premierą, w 1986 roku.</li><li>Kundun (1997) — film Martina Scorsesego o Dalajlamie. Z myślą o produkcji zbudowano tybetańską scenografię; jej plany są dobrym przykładem tego, jak okolice Ouarzazate mogły na ekranie stać się miejscem odległym od Maroka.</li><li>Mumia (1999) — przygodowa opowieść osadzona w świecie starożytnego Egiptu, wykorzystująca marokańskie plenery i filmowe zaplecze regionu.</li><li>Gladiator (2000) — część zdjęć realizowano w południowym Maroku. W filmowym obrazie regionu spotykają się scenografie, plener i rozpoznawalny krajobraz okolic Ouarzazate.</li><li>Asterix i Obelix: Misja Kleopatra (2002) — komedia historyczna z monumentalnymi dekoracjami egipskiego świata.</li><li>Królestwo niebieskie (2005) — widowisko Ridleya Scotta, które korzystało z planów i lokalizacji związanych z Ouarzazate.</li><li>Ben-Hur (2016) — jeden z tytułów wymienianych przez marokańską organizację turystyczną wśród produkcji związanych z Atlas Studios.</li><li>Gra o tron — serial korzystał z marokańskich lokalizacji, w tym z Aït Ben Haddou. To prawdziwy ksar, a nie dekoracja Atlas Studios; nie każda scena z Maroka powstała w samym studiu.</li></ul>",
+        "<p>Lista filmów bywa różna w zależności od źródła, bo jedne wymieniają produkcje nakręcone w kompleksie, a inne te realizowane w całym regionie. Marokańska organizacja turystyczna łączy Atlas Studios m.in. z Gladiatorem, Kundun, Asteriksem i Obeliksem: Misją Kleopatrą, Królestwem niebieskim i Ben-Hurem. Operator studia podaje, że od jego powstania zrealizowano tu ponad 200 filmów i seriali; to informacja ze strony samego studia, a nie niezależnie zweryfikowany kompletny rejestr.</p><p>Rozpoznawalne tytuły są dobrym wstępem do zwiedzania, ale równie ciekawe jest samo działanie scenografii. Kamera wybiera jeden kąt i zamienia fragment dekoracji w przekonujące miasto, świątynię lub pałac. Poza kadrem mogą kończyć się ściany, zmieniać materiały, a tuż obok może stać plan przedstawiający zupełnie inną epokę. Perspektywa, światło i ruch kamery dopełniają to, czego konstrukcja nie musi pokazywać. Na ekranie powstaje kompletny świat, choć na miejscu widać jego warsztatowe zaplecze.</p><p>Właśnie tu przydaje się krajobraz Ouarzazate. W niedużej odległości od studia znajdują się suche płaskowyże, góry, doliny, oazy i pustynne tereny. Dzięki temu dekoracje można łączyć z prawdziwymi plenerami, a jeden region może zagrać kilka odmiennych miejsc. Wizyta w studiu pozwala zobaczyć, jak kino składa obraz z elementów: tego, co zbudowano, tego, co zastano w krajobrazie, i tego, co kamera wybrała z całej sceny.</p><p>Rozwój produkcji filmowej przyniósł mieszkańcom pracę jako statystom, tłumaczom, kaskaderom, rzemieślnikom, budowniczym dekoracji i osobom obsługującym ekipy. Film splótł się również z turystyką: odwiedzający przyjeżdżają oglądać plany, a produkcje korzystają z hoteli, transportu i lokalnych usług. Nie oznaczało to jednak stałego zatrudnienia dla wszystkich. Ekipy przyjeżdżają zależnie od projektów, a praca przy filmach często przeplata się z innymi zajęciami. W Ouarzazate kino jest więc ważną częścią gospodarki, ale także branżą, której aktywność zmienia się w czasie.</p><p>Ouarzazate bywa nazywane „Ouarzawood” i „afrykańską stolicą kina”. To określenia podkreślające filmową reputację miasta, a nie formalne tytuły. Atlas Studios jest przy tym tylko częścią lokalnego zaplecza: w Ouarzazate działają również inne studia, a o atrakcyjności regionu decydują także ekipy, warsztaty, hotele i pobliskie plenery. Źródła różnią się nawet w podawanej powierzchni Atlas Studios — firmowa prezentacja mówi o 20 hektarach, a właściciel grupy o 10 — dlatego tę wielkość lepiej traktować ostrożnie.</p><p>Atlas Studios najlepiej oglądać jednocześnie jako atrakcję i jako miejsce pracy. Dekoracje nie są zabytkami, które przypadkiem przypominają dawne cywilizacje — to narzędzia opowiadania historii, tworzone i wykorzystywane przez marokańskie oraz międzynarodowe ekipy. Ich znaczenie tkwi w spotkaniu lokalnych umiejętności, południowomarokańskiego krajobrazu i wyobraźni światowego kina.</p><p>Studio pozostaje działającym kompleksem, więc dostępność poszczególnych planów może zależeć od trwających zdjęć, a scenografie z czasem się zmieniają. Przed wizytą warto sprawdzić aktualne informacje u operatora.</p>"
+      ],
+      "fallback": {
+        "population": null,
+        "area": null,
+        "elevation": null,
+        "founded": null
+      }
+    }
+  },
+  {
+    "place": {
+      "placeId": 4053,
+      "placeType": "MONUMENT",
+      "parentPlaceId": 4100,
+      "wikimediaImages": [
+        {
+          "pageId": 71464140
+        },
+        {
+          "pageId": 146180564
+        },
+        {
+          "pageId": 73197339
+        },
+        {
+          "pageId": 146180565
+        }
+      ],
+      "latitude": 31.6238,
+      "longitude": -7.9938,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "koutoubia_mosque",
+      "name": "Meczet Koutoubia",
+      "translation": "Meczet Księgarzy",
+      "snippet": "XII wiek n.e.",
+      "weather": "Marrakesh, MA",
+      "openingHours": "Wnętrze meczetu niedostępne dla niemuzułmanów. Otaczające ogrody są dostępne dla zwiedzających.",
+      "descriptions": [
+        "<h4>Symbol Marrakeszu i świadectwo potęgi Almohadów</h4><p>Meczet Koutoubia jest jednym z najważniejszych zabytków architektury islamskiej w Maroku i najbardziej rozpoznawalnym symbolem Marrakeszu. Jego monumentalny minaret od ponad ośmiu stuleci dominuje nad panoramą miasta. Budowla powstała w XII wieku, w okresie panowania dynastii Almohadów, która przekształciła Marrakesz w stolicę rozległego imperium obejmującego znaczną część Maghrebu oraz muzułmańskiej Hiszpanii.</p><p>Almohadzi byli ruchem religijno-politycznym, który narodził się w górach Atlasu pod przywództwem Ibn Tumarta. Ich nazwa pochodzi od arabskiego al-Muwahhidun – wyznawcy jedności Boga. W 1147 roku zdobyli Marrakesz, obalając dynastię Almorawidów. Nowi władcy potrzebowali monumentalnych budowli, które podkreślałyby ich religijną legitymację i polityczną dominację. Wielki meczet stolicy stał się jednym z najważniejszych elementów tego programu.</p><p>Koutoubia nie była więc wyłącznie miejscem modlitwy. Jej skala, położenie i charakterystyczna wieża stanowiły manifestację nowej dynastii. W krajobrazie miasta pełniła funkcję zarówno religijną, jak i symboliczną – przypominała mieszkańcom i przybyszom, kto sprawuje władzę nad Marrakeszem.</p><h4>Historia budowy – od Almorawidów do Almohadów</h4><p>Budowę meczetu rozpoczęto po zdobyciu Marrakeszu przez Almohadów. Zleceniodawcą był kalif Abd al-Mumin, pierwszy wielki władca nowej dynastii, panujący w latach 1130–1163. Według tradycyjnego datowania prace nad pierwszą fazą kompleksu rozpoczęły się około 1147 roku, a ważny etap budowy przypada na lata 1150. Dokumenty historyczne przytaczane w literaturze wskazują na uroczystą inaugurację głównego meczetu w 1158 roku.</p><p>Historia budowy jest bardziej skomplikowana, niż mogłoby się wydawać. Przez długi czas przyjmowano, że wzniesiono dwa odrębne meczety: pierwszy, którego pozostałości znajdują się na północ od obecnej budowli, oraz drugi, zachowany do naszych czasów. Tradycyjnie tłumaczono tę zmianę między innymi koniecznością poprawienia orientacji świątyni względem Mekki, czyli kierunku qibla.</p><p>Badania architektoniczne opublikowane w 2022 roku przez Antonia Almagro i Alfonso Jiméneza zaproponowały inną interpretację. Autorzy sugerują, że Koutoubia była jednym meczetem budowanym w dwóch etapach, a wcześniejsza część z czasem popadła w ruinę. To ważne rozróżnienie, ponieważ pokazuje, że nawet tak dobrze znany zabytek nadal może być przedmiotem nowych odkryć i reinterpretacji.</p><p>Ostateczny kształt kompleksu wiąże się z kolejnymi władcami Almohadów, zwłaszcza kalifem Abu Jakubem Jusufem oraz jego następcą Jakubem al-Mansurem (1184–1199). To właśnie za panowania tego ostatniego ukończono monumentalny minaret, który stał się jednym z najważniejszych osiągnięć architektury dynastii.</p><h4>Koutoubia dzisiaj – zabytek żywej tradycji</h4><p>Obecnie Koutoubia pozostaje czynnym meczetem i ważnym miejscem życia religijnego Marrakeszu. Nie jest typowym muzeum ani zabytkiem udostępnionym w całości do zwiedzania. Niemuzułmańscy turyści nie mogą wchodzić do sali modlitw, mogą natomiast podziwiać budowlę z zewnątrz oraz spacerować po otaczających ją terenach zielonych.</p><p>Warto zwrócić uwagę na położenie meczetu względem medyny, placu Dżamaa al-Fina oraz dawnych dzielnic handlowych. Minaret jest jednym z najważniejszych punktów orientacyjnych miasta. Szczególnie efektownie prezentuje się w świetle późnego popołudnia, gdy kamienne elewacje przybierają ciepły, ochrowy kolor.</p><p>Koutoubia jest częścią historycznego dziedzictwa Marrakeszu, którego medyna została wpisana na Listę Światowego Dziedzictwa UNESCO w 1985 roku. Jej znaczenie wykracza jednak poza lokalną historię. To jeden z najważniejszych materialnych dokumentów epoki Almohadów i przykład architektury, która na trwałe ukształtowała krajobraz kulturowy zachodniego świata islamu.</p>",
+        "<h4>Architektura meczetu – harmonia, rytm i geometria</h4><p>Koutoubia reprezentuje dojrzały styl architektury almohadzkiej, który łączy monumentalność z oszczędnością dekoracji i wyraźnym podporządkowaniem formy funkcji religijnej. Kompleks zbudowano przede wszystkim z kamienia i cegły, a jego układ przestrzenny opiera się na rozległej sali modlitw oraz dziedzińcu.</p><p>Sala modlitw należy do typu hypostylowego, czyli wieloprzestrzennego wnętrza podzielonego rzędami podpór i arkad. W Koutoubii wyróżnia się siedemnaście naw biegnących w kierunku ściany qibla, wskazującej kierunek Mekki. Szczególne znaczenie mają nawa osiowa oraz nawa poprzeczna biegnąca wzdłuż ściany modlitewnej. Ich poszerzenie tworzy charakterystyczny układ w kształcie litery T, typowy dla ważnych meczetów zachodniego świata islamu.</p><p>Wnętrze prowadzi wzrok wiernych ku mihrabowi – ozdobnej niszy w ścianie qibla, wskazującej kierunek modlitwy. W sąsiedztwie tej strefy znajdowały się elementy podkreślające ceremonialny charakter przestrzeni, w tym maqṣura, czyli wydzielone miejsce przeznaczone dla władcy lub jego przedstawicieli. Był to architektoniczny sposób zaznaczenia szczególnej pozycji kalifa podczas piątkowych modlitw.</p><p>Dziedziniec, czyli sahn, stanowił otwartą przestrzeń poprzedzającą salę modlitw. W kompleksie znajdował się również basen związany z rytualnymi ablucjami. Całość została zaprojektowana tak, aby połączyć potrzeby dużej wspólnoty wiernych z reprezentacyjnym charakterem głównego meczetu stolicy.</p><h4>Minaret – architektoniczna wizytówka Maroka</h4><p>Najbardziej rozpoznawalnym elementem Koutoubii jest jej kwadratowy minaret. Jego wysokość wynosi około 77 metrów, jeśli uwzględnić zwieńczenie, natomiast sam główny trzon wieży jest niższy. Konstrukcja ma plan zbliżony do kwadratu, a jej monumentalna sylwetka jest widoczna z wielu punktów Marrakeszu.</p><p>W przeciwieństwie do wielu europejskich dzwonnic minaret nie służył umieszczaniu dzwonów. Był miejscem, z którego muezin wzywał wiernych do modlitwy. Jego wysokość miała znaczenie praktyczne, ale również symboliczne – podkreślała rangę meczetu i obecność islamu w przestrzeni miejskiej.</p><p>Elewacje wieży nie są identyczne. Każda z czterech ścian została opracowana z wykorzystaniem geometrycznych kompozycji, ślepych arkad i dekoracyjnych motywów. Można dostrzec między innymi łuki wielolistne, łuki lambrekinowe oraz charakterystyczne przeplatające się wzory geometryczne. W górnej partii znajdują się dekoracje ceramiczne, w tym zielone płytki, które kontrastują z ciepłą barwą kamienia.</p><p>Na szczycie znajduje się niewielka latarnia, a ponad nią charakterystyczne metalowe kule. Zwieńczenie to stało się jednym z rozpoznawalnych elementów marokańskiej architektury religijnej. Z minaretem Koutoubii wiąże się wiele legend, między innymi opowieści o złotych kulach wykonanych z biżuterii żony kalifa Jakuba al-Mansura. Należy jednak traktować je jako tradycję legendarną, a nie potwierdzony fakt historyczny.</p>",
+        "<h4>Koutoubia i architektura Andaluzji</h4><p>Minaret Koutoubii jest jednym z najważniejszych wzorców architektonicznych świata Almohadów. Jego kompozycja i proporcje znalazły odbicie w innych monumentalnych budowlach zachodniego świata islamu. Najbardziej znanym przykładem jest Giralda w Sewilli, której budowę rozpoczęto w okresie panowania Almohadów, a także niedokończona Wieża Hassana w Rabacie.</p><p>Wszystkie trzy obiekty łączy kwadratowy plan, monumentalna skala i bogata dekoracja powierzchni. Nie są jednak identyczne – każdy posiada własne rozwiązania konstrukcyjne i dekoracyjne. Wspólny język architektoniczny pokazuje, że w XII wieku Marrakesz i miasta Andaluzji należały do jednego kręgu kulturowego i politycznego.</p><p>Warto pamiętać, że Almohadzi kontrolowali zarówno Maroko, jak i rozległe obszary Półwyspu Iberyjskiego. Architektura była jednym ze środków budowania wspólnej tożsamości imperium. Podobieństwo minaretów nie jest więc przypadkowe – odzwierciedla przepływ artystów, rzemieślników, idei i wzorców między obiema stronami Cieśniny Gibraltarskiej.</p><h4>Skąd pochodzi nazwa Koutoubia?</h4><p>Nazwa meczetu wywodzi się od arabskiego słowa kutubiyyin, oznaczającego księgarzy lub handlarzy książkami. W średniowieczu okolica świątyni była związana z handlem książkami, rękopisami i działalnością uczonych. Stąd określenie Dżami al-Kutubijja – Meczet Księgarzy.</p><p>To interesujący szczegół, ponieważ przypomina, że średniowieczne miasta muzułmańskie były nie tylko ośrodkami religijnymi i politycznymi, ale również ważnymi centrami edukacji, handlu i kultury pisma. W sąsiedztwie wielkich meczetów często funkcjonowały szkoły, biblioteki, księgarnie i targowiska.</p><p>Marrakesz był jednym z najważniejszych ośrodków intelektualnych Maghrebu. Meczet Koutoubia, jako główna świątynia stolicy, znajdował się w samym centrum tego miejskiego świata.</p><h4>Minbar – arcydzieło sztuki rzemieślniczej</h4><p>Jednym z najcenniejszych historycznych przedmiotów związanych z Koutoubii jest jej minbar, czyli kazalnica wykorzystywana podczas piątkowych modlitw. Dzieło wykonano w Kordobie w XII wieku, około 1137 roku, jeszcze przed ukończeniem meczetu. Jest ono wyjątkowym przykładem kunsztu rzemieślników andaluzyjskich.</p><p>Minbar powstał z drewna i został ozdobiony skomplikowanymi kompozycjami geometrycznymi oraz misterną intarsją. Do jego dekoracji wykorzystywano różne gatunki drewna i kości słoniowej. Powstała w ten sposób konstrukcja jest świadectwem wysokiego poziomu sztuki warsztatowej, która rozwijała się w Al-Andalus.</p><p>Minbar przez stulecia pozostawał związany z meczetem. Z czasem został przeniesiony do pałacu El Badi, gdzie można go oglądać w kontekście historii sztuki marokańskiej. Jego losy pokazują, że Koutoubia była nie tylko monumentalnym dziełem architektury, ale również miejscem przechowywania wyjątkowych przedmiotów o znaczeniu religijnym i artystycznym.</p>"
+      ],
+      "fallback": {
+        "founded": "1147–1199"
+      }
+    }
+  },
+
+  {
+    "place": {
+      "placeId": 4054,
+      "placeType": "MONUMENT",
+      "parentPlaceId": 4114,
+      "wikimediaImages": [
+        {
+          "pageId": 103843880
+        },
+        {
+          "pageId": 184626628
+        },
+        {
+          "pageId": 103843873
+        },
+        {
+          "pageId": 77547802
+        }
+      ],
+      "latitude": 30.994,
+      "longitude": -6.863,
+      "zoom": 12.0
+    },
+    "content": {
+      "id": "noor_ouarzazate",
+      "name": "Elektrownia słoneczna Noor Ouarzazate",
+      "translation": "Noor – światło",
+      "snippet": "2016–2018 – uruchomienie kolejnych części kompleksu",
+      "weather": "Ouarzazate, MA",
+      "openingHours": "Kompleks przemysłowy. Możliwość zwiedzania i dostęp do obiektów należy potwierdzić u operatora.",
+      "descriptions": [
+        "<h4>Energia Sahary – marokański projekt przyszłości</h4><p>Kilkanaście kilometrów na północny wschód od Ouarzazate, na rozległym, pustynnym płaskowyżu, powstał jeden z najbardziej niezwykłych kompleksów energetycznych świata. Noor Ouarzazate to ogromny zespół elektrowni słonecznych, wykorzystujących zarówno technologię koncentracji promieniowania słonecznego CSP (Concentrated Solar Power), jak i klasyczną fotowoltaikę PV (Photovoltaics). W zależności od przyjętej metodologii i parametrów poszczególnych części jego łączną moc podaje się na około 580–582 MW.</p><p>Skala inwestycji jest imponująca. Kompleks zajmuje obszar liczony w tysiącach hektarów, a jego charakterystyczne pola luster widoczne są nawet na zdjęciach satelitarnych. W przeciwieństwie do tradycyjnych elektrowni, które spalają węgiel, gaz lub ropę, Noor wykorzystuje energię promieniowania słonecznego. Nie chodzi jednak wyłącznie o bezpośrednią zamianę światła na prąd. W trzech największych częściach instalacji promieniowanie jest najpierw zamieniane w energię cieplną, która następnie napędza klasyczny obieg parowy i turbiny elektryczne.</p><p>Nazwa Noor pochodzi od arabskiego słowa oznaczającego światło. Jest to również nazwa całego marokańskiego programu rozwoju energetyki słonecznej. Projekt w Ouarzazate stał się jego najbardziej rozpoznawalnym symbolem oraz jednym z najważniejszych przedsięwzięć energetycznych w historii współczesnego Maroka.</p><h4>Dlaczego właśnie Ouarzazate?</h4><p>Lokalizacja kompleksu nie jest przypadkowa. Ouarzazate leży na południe od Atlasu Wysokiego, w suchym basenie pomiędzy pasmami Atlasu Wysokiego i Antyatlasu. Region charakteryzuje się dużą liczbą dni słonecznych w roku, niewielkim zachmurzeniem oraz wysokim poziomem bezpośredniego promieniowania słonecznego. Ten ostatni parametr, określany skrótem DNI (Direct Normal Irradiance), ma szczególne znaczenie dla technologii CSP, ponieważ właśnie bezpośrednie promienie można skutecznie skupiać za pomocą luster.</p><p>Nie bez znaczenia jest również ukształtowanie terenu. Rozległy, stosunkowo równy obszar pozwala na rozmieszczenie tysięcy kolektorów słonecznych i urządzeń technicznych. Jednocześnie położenie niedaleko istniejącej infrastruktury energetycznej umożliwia przesyłanie wyprodukowanej energii do krajowej sieci elektroenergetycznej.</p><p>Kompleks znajduje się około 10 kilometrów na północny wschód od Ouarzazate. Według dokumentacji Afrykańskiego Banku Rozwoju obszar przeznaczony pod inwestycję obejmował około 3043 hektarów. Teren został pozyskany przez marokańską agencję energetyczną MASEN w kilku etapach, począwszy od 2011 roku.</p><p>Wybór tego miejsca pokazuje, jak warunki geograficzne, które przez wieki stanowiły wyzwanie dla osadnictwa i rolnictwa, mogą stać się ważnym zasobem gospodarczym. Pustynne słońce, dawniej przede wszystkim symbol gorąca i suszy, stało się podstawą nowoczesnego przemysłu energetycznego.</p>",
+        "<h4>CSP – jak działa elektrownia słoneczna bez paneli?</h4><p>Najbardziej interesującym elementem kompleksu Noor jest technologia CSP, czyli skoncentrowana energia słoneczna. W odróżnieniu od typowych paneli fotowoltaicznych, które bezpośrednio przekształcają światło w energię elektryczną, elektrownia CSP wykorzystuje lustra do skupiania promieni słonecznych i uzyskiwania bardzo wysokiej temperatury.</p><p>W przypadku kolektorów parabolicznych powierzchnia lustra ma kształt długiego, zakrzywionego koryta. Promienie słoneczne odbijają się od jego powierzchni i skupiają na rurze umieszczonej wzdłuż osi kolektora. Przepływa przez nią specjalny płyn przenoszący ciepło, który osiąga wysoką temperaturę. Następnie energia cieplna trafia do wymiennika, gdzie podgrzewa wodę i wytwarza parę pod wysokim ciśnieniem.</p><p>Para kierowana jest na łopatki turbiny, powodując jej obrót. Turbina napędza generator, który wytwarza energię elektryczną. W tym miejscu zasada działania przypomina klasyczną elektrownię cieplną – różnica polega na źródle energii wykorzystywanej do podgrzewania wody. Zamiast spalania paliwa wykorzystuje się skupione promieniowanie słoneczne.</p><p>Warto zapamiętać tę różnicę: w technologii CSP światło najpierw staje się ciepłem, a dopiero później energią elektryczną. To właśnie możliwość magazynowania ciepła daje tej technologii szczególną przewagę nad tradycyjnymi instalacjami fotowoltaicznymi.</p><h4>Noor I i Noor II – morze parabolicznych luster</h4><p>Pierwsza część kompleksu, Noor I, dysponuje mocą około 160 MW. Jej budowę rozpoczęto w 2013 roku, a oficjalne uruchomienie pierwszego etapu marokańskiego programu Noor nastąpiło w lutym 2016 roku. Instalacja wykorzystuje tysiące kolektorów parabolicznych, których łączna powierzchnia odbijająca wynosi około 1,3 miliona metrów kwadratowych. Pole solarne zajmuje setki hektarów.</p><p>Wzdłuż kolektorów przebiegają rury, w których krąży olej termiczny. Po podgrzaniu przekazuje on energię w wymienniku ciepła, a następnie umożliwia wytwarzanie pary napędzającej turbinę. Nadmiar ciepła może zostać wykorzystany do podgrzewania soli magazynujących energię. Noor I posiada magazyn umożliwiający około trzy godziny dalszej produkcji energii po ustaniu bezpośredniego nasłonecznienia.</p><p>Noor II, o mocy około 200 MW, wykorzystuje podobną technologię kolektorów parabolicznych, lecz jest większą instalacją. Zastosowano w niej między innymi chłodzenie powietrzem, które ogranicza zużycie wody. Jest to szczególnie ważne w regionie, w którym dostęp do wody jest jednym z najpoważniejszych wyzwań środowiskowych i gospodarczych.</p><p>Obie elektrownie pokazują, że koncentracja energii słonecznej może być realizowana na ogromną skalę. Zamiast tysięcy niezależnych paneli mamy rozległe, precyzyjnie ustawione kolektory, które przez cały dzień śledzą położenie Słońca i kierują energię na elementy odbierające ciepło.</p><h4>Noor III – wieża pośród tysięcy luster</h4><p>Najbardziej widowiskową częścią kompleksu jest Noor III, czyli elektrownia z centralną wieżą słoneczną. Jej moc wynosi około 150 MW, a sama wieża ma wysokość około 250 metrów. Wokół niej rozmieszczono około 7400 heliostatów – dużych luster wyposażonych w mechanizmy śledzące ruch Słońca.</p><p>Każdy heliostat jest ustawiany w taki sposób, aby odbijał promienie słoneczne w kierunku odbiornika umieszczonego na szczycie wieży. W efekcie ogromna ilość energii zostaje skoncentrowana na stosunkowo niewielkiej powierzchni. Temperatura w odbiorniku osiąga bardzo wysokie wartości, dzięki czemu możliwe jest ogrzewanie specjalnego nośnika ciepła.</p><p>W Noor III wykorzystuje się stopione sole, które odbierają energię w wieżowym odbiorniku i przekazują ją do systemu magazynowania. Według firmy Sener, jednego z wykonawców projektu, instalacja posiada magazyn pozwalający na około 7,5 godziny produkcji energii. Całkowita powierzchnia odbijająca heliostatów wynosi około 1,3 miliona metrów kwadratowych.</p><p>Efekt wizualny jest niezwykły. W słoneczny dzień szczyt wieży może intensywnie świecić, ponieważ skupia na sobie promieniowanie odbite przez tysiące luster. Z daleka przypomina to jasny punkt zawieszony nad pustynnym krajobrazem. To właśnie ten element sprawił, że Noor III stała się jednym z najbardziej rozpoznawalnych symboli współczesnej energetyki słonecznej.</p>",
+        "<h4>Magazynowanie energii – słońce pracuje także po zachodzie</h4><p>Jednym z największych problemów energetyki słonecznej jest jej zależność od pory dnia i warunków atmosferycznych. Panele fotowoltaiczne produkują najwięcej energii w czasie silnego nasłonecznienia, ale zapotrzebowanie na prąd nie kończy się po zachodzie słońca. Właśnie dlatego w kompleksie Noor zastosowano systemy magazynowania energii cieplnej.</p><p>Wykorzystuje się w nich mieszaniny stopionych soli, przede wszystkim azotanów sodu i potasu. W wysokiej temperaturze sole pozostają płynne i mogą przechowywać znaczne ilości energii cieplnej. Podczas intensywnego nasłonecznienia część energii zostaje przekazana do soli, które trafiają do specjalnego zbiornika. Gdy promieniowanie słoneczne słabnie lub ustaje, gorące sole oddają zgromadzone ciepło do układu wytwarzania pary.</p><p>W ten sposób turbina może nadal pracować przez określony czas, mimo że Słońce już zaszło. Nie oznacza to, że elektrownia produkuje energię przez całą noc bez ograniczeń. Czas pracy zależy od ilości zgromadzonego ciepła, aktualnego obciążenia i warunków eksploatacji. Jednak możliwość przesunięcia części produkcji na godziny wieczorne jest bardzo istotna dla stabilności krajowego systemu energetycznego.</p><p>To jedna z najważniejszych różnic między elektrownią CSP a klasyczną instalacją fotowoltaiczną. W tej pierwszej można magazynować energię w postaci ciepła, zanim zostanie zamieniona na prąd. Dzięki temu magazynowanie jest integralną częścią procesu technologicznego, a nie wyłącznie dodatkowym systemem akumulatorów.</p><h4>Noor IV – tradycyjna fotowoltaika</h4><p>Czwarta część kompleksu, Noor IV, wykorzystuje inną technologię niż trzy poprzednie instalacje. Zamiast skupiać promienie słoneczne za pomocą luster, wykorzystuje moduły fotowoltaiczne, które bezpośrednio przekształcają energię światła w energię elektryczną. Jej moc wynosi około 72 MW.</p><p>W ogniwach fotowoltaicznych światło pada na półprzewodnik, najczęściej wykonany z krzemu, i powoduje powstanie przepływu ładunków elektrycznych. W ten sposób energia promieniowania zostaje zamieniona w prąd stały, który następnie może być przekształcony przez urządzenia energoelektroniczne i przekazany do sieci.</p><p>Fotowoltaika ma prostszą konstrukcję niż elektrownia CSP i nie wymaga obiegu parowego, turbin ani magazynowania ciepła w stopionych solach. Jej wadą jest natomiast zależność bieżącej produkcji od nasłonecznienia, dlatego bez dodatkowego magazynu energii nie może dostarczać prądu w nocy.</p><p>Obecność Noor IV jest interesująca również z innego powodu. W jednym kompleksie można zobaczyć dwa odmienne podejścia do wykorzystania energii słonecznej: koncentrację promieniowania i magazynowanie ciepła oraz bezpośrednią konwersję światła na energię elektryczną. Noor Ouarzazate jest więc nie tylko elektrownią, ale także wielkoskalowym przykładem współistnienia różnych technologii energetycznych.</p><h4>Marokańska strategia energetyczna</h4><p>Budowa Noor Ouarzazate była częścią szerokiej strategii energetycznej Maroka, ogłoszonej w 2009 roku i rozwijanej w kolejnych latach. Kraj, który posiada ograniczone własne zasoby ropy naftowej i gazu ziemnego, przez długi czas był w dużym stopniu uzależniony od importu paliw kopalnych. Rozwój energetyki odnawialnej miał zwiększyć bezpieczeństwo energetyczne, ograniczyć zależność od importu oraz stworzyć nowe możliwości gospodarcze.</p><p>Marokański program Noor zakładał rozwój wielu wielkoskalowych projektów słonecznych w różnych częściach kraju. Ouarzazate stało się jego pierwszym i najbardziej znanym symbolem. W realizację przedsięwzięcia zaangażowano marokańską agencję MASEN, prywatnych inwestorów, instytucje finansowe oraz międzynarodowe organizacje, między innymi Bank Światowy, Afrykański Bank Rozwoju i Europejski Bank Inwestycyjny.</p><p>Łączna moc czterech części kompleksu jest szacowana na około 582 MW. Warto jednak rozróżniać moc trzech elektrowni słoneczno-termicznych CSP, wynoszącą łącznie 510 MW, od mocy całego kompleksu wraz z Noor IV. Właśnie dlatego w różnych opracowaniach można spotkać wartości około 580, 582 lub 580 MW – wynikają one z zaokrągleń i przyjętych parametrów poszczególnych instalacji.</p><p>Projekt miał również znaczenie międzynarodowe. Stał się demonstracją możliwości wykorzystania zasobów słonecznych Afryki Północnej do produkcji energii na dużą skalę. Przez pewien czas był przedstawiany jako potencjalny element szerszej współpracy energetycznej między Afryką i Europą. Jego znaczenie należy jednak oceniać w kontekście rzeczywistej infrastruktury przesyłowej, kosztów produkcji i krajowego zapotrzebowania na energię.</p><h4>Woda, środowisko i ograniczenia technologii</h4><p>Wielka elektrownia słoneczna na pustynnym obszarze może wydawać się rozwiązaniem idealnym, ale jej funkcjonowanie wiąże się również z wyzwaniami środowiskowymi. Jednym z najważniejszych jest zużycie wody. Woda jest potrzebna między innymi do chłodzenia układów parowych, przygotowania instalacji oraz utrzymania czystości powierzchni luster i paneli. W regionie Ouarzazate, gdzie zasoby wodne są ograniczone, ma to szczególne znaczenie.</p><p>Dlatego w kolejnych częściach kompleksu zastosowano chłodzenie suche, wykorzystujące powietrze zamiast dużych ilości wody. Rozwiązanie to ogranicza zużycie wody, choć może wiązać się z pewnymi kompromisami w sprawności pracy instalacji, zwłaszcza podczas bardzo wysokich temperatur otoczenia.</p><p>NASA zwracała uwagę na presję na zasoby wodne w basenie Ouarzazate, gdzie o wodę konkurują elektrownia, rolnictwo, okoliczne kopalnie oraz mieszkańcy miasta i sąsiednich miejscowości. W czasie suszy szczególnie ważne staje się racjonalne gospodarowanie wodą i uwzględnianie potrzeb lokalnych społeczności.</p><p>Warto również pamiętać, że technologia CSP jest kosztowna i bardziej skomplikowana niż klasyczna fotowoltaika. Wymaga precyzyjnej mechaniki, instalacji cieplnych, zbiorników magazynujących i regularnej konserwacji. Współczesny rozwój tańszych paneli PV i akumulatorów zmienił ekonomiczne warunki rozwoju energetyki słonecznej. Noor Ouarzazate jest zatem nie tylko przykładem sukcesu technologicznego, ale również ważnym studium wyzwań związanych z wielkoskalowymi inwestycjami energetycznymi.</p><h4>Znaczenie kompleksu i jego miejsce w historii Maroka</h4><p>Noor Ouarzazate jest jednym z najbardziej charakterystycznych przedsięwzięć współczesnego Maroka. W kraju kojarzonym przez turystów przede wszystkim z medynami, karawanami, kazbami i pustynnymi krajobrazami powstała infrastruktura, która pokazuje zupełnie inne oblicze państwa – nowoczesne, technologiczne i poszukujące nowych źródeł rozwoju.</p><p>Kompleks jest także częścią przemiany samego Ouarzazate. Miasto, znane z produkcji filmowej i położenia na szlaku prowadzącym ku Saharze, zyskało kolejny ważny element swojej tożsamości gospodarczej. W regionie, który przez wieki pełnił rolę przystanku na szlakach handlowych między północą a południem Afryki, energia słoneczna stała się nowym zasobem strategicznym.</p><p>Warto jednak unikać uproszczenia, że Noor rozwiązał wszystkie problemy energetyczne Maroka. Jest to ważny element krajowego miksu energetycznego, ale nie zastępuje pozostałych źródeł energii, sieci przesyłowych i magazynów. Jego rzeczywista rola zależy od niezawodności poszczególnych instalacji, warunków pogodowych, kosztów utrzymania oraz zapotrzebowania na energię.</p><p>Podczas wizyty w okolicach Ouarzazate warto spojrzeć na Noor nie tylko jak na ciekawostkę techniczną. To opowieść o kraju, który próbuje wykorzystać jeden ze swoich największych naturalnych zasobów – słońce – do budowania bezpieczeństwa energetycznego i nowego modelu rozwoju. Na pustynnym płaskowyżu, gdzie przez większą część roku dominuje intensywne światło, powstała infrastruktura, która zamienia to światło w energię dla milionów ludzi.</p>"
+      ],
+      "fallback": {
+        "founded": "2016 – uruchomienie Noor I; 2018 – uruchomienie kolejnych części"
+      }
+    }
+  },
+  {
+    "place": {
+      "placeId": 4055,
+      "placeType": "MONUMENT",
+      "parentPlaceId": 4114,
+      "wikimediaImages": [
+        {
+          "pageId": 97901470
+        },
+        {
+          "pageId": 49951014
+        },
+        {
+          "pageId": 104858223
+        },
+        {
+          "pageId": 73393279
+        }
+      ],
+      "latitude": 30.920317810135543,
+      "longitude": -6.89981194937722,
+      "zoom": 16.0
+    },
+    "content": {
+      "id": "kasbah_taourirt",
+      "name": "Kasbah Taourirt",
+      "translation": "Ufortyfikowana rezydencja",
+      "snippet": "XVII–XX wiek – historia rodu Glaoui",
+      "weather": "Ouarzazate, MA",
+      "openingHours": "Udostępniona zwiedzającym część zabytku. Dostępność poszczególnych pomieszczeń i godziny otwarcia należy potwierdzić na miejscu.",
+      "descriptions": [
+        "<h4>Twierdza, pałac i centrum władzy południowego Maroka</h4><p>W samym sercu Ouarzazate, na niewielkim wzniesieniu górującym nad historyczną częścią miasta, wznosi się Kasbah Taourirt – jedna z najbardziej charakterystycznych budowli południowego Maroka. Jej monumentalne, gliniane mury, wysokie wieże i nieregularna sylwetka przypominają bardziej warowną osadę niż typowy pałac. I rzeczywiście, Taourirt nie była jedynie rezydencją możnego rodu. Stanowiła centrum administracyjne, gospodarcze i militarne, z którego kontrolowano okoliczne tereny oraz ważne szlaki komunikacyjne prowadzące w kierunku Sahary.</p><p>Kasbah jest przykładem tradycyjnej architektury ziemnej regionu przedsa­haryjskiego. Jej budowniczowie wykorzystywali materiały dostępne na miejscu – ziemię, glinę, wodę, słomę, drewno i kamień. Z tych pozornie prostych surowców powstał wielopoziomowy kompleks, w którym znajdowały się pomieszczenia mieszkalne, reprezentacyjne, gospodarcze i obronne. W okresie największego rozwoju obiekt miał według popularnych przekazów obejmować nawet około 300 pomieszczeń, choć liczba ta jest raczej tradycyjnym szacunkiem niż precyzyjnym wynikiem inwentaryzacji.</p><p>Taourirt jest szczególnie interesująca, ponieważ pozwala zrozumieć, jak wyglądała władza lokalnych elit w południowym Maroku przed uzyskaniem niepodległości. Nie była to władza oparta wyłącznie na formalnych urzędach. Jej podstawą były ziemia, rodzina, sieć zależności, kontrola handlu, siła militarna oraz osobiste relacje z sułtanem i później z administracją francuskiego protektoratu.</p><h4>Początki – zanim pojawili się Glaoui</h4><p>Historia Taourirt jest starsza niż potęga rodziny Glaoui. Według tradycji ustnej początki zabudowy w tym miejscu sięgają XVII wieku, a pierwsze założenie miało być związane z lokalnym rodem Imzwarn. Trzeba jednak zaznaczyć, że z najwcześniejszego okresu zachowało się niewiele materialnych śladów. Badania architektoniczne przeprowadzone na potrzeby planu konserwacji Getty Conservation Institute wskazują, że zdecydowana większość obecnej substancji budowlanej pochodzi z końca XIX i początku XX wieku.</p><p>Położenie Taourirt miało ogromne znaczenie. Ouarzazate leży na południe od Atlasu Wysokiego, w strefie przejściowej między górami, dolinami oazowymi i obszarami pustynnymi. W pobliżu krzyżowały się drogi prowadzące w kierunku dolin Dadès i Drâa, a dalej ku Saharze. Szlaki te łączyły Marrakesz i północne obszary Maroka z południowymi oazami oraz terenami dzisiejszej Mauretanii i Afryki Zachodniej.</p><p>Handel karawanowy obejmował między innymi sól, daktyle, tkaniny, wyroby rzemieślnicze i inne towary przewożone przez Saharę. Kontrola nad przejściami, oazami, punktami poboru opłat i bezpieczeństwem podróżnych oznaczała realną władzę i dochody. W takich warunkach kasba nie była tylko domem lokalnego przywódcy. Stanowiła punkt kontroli terytorium, miejsce przyjmowania gości, rozstrzygania sporów i organizowania administracji.</p><h4>Rodzina Glaoui – władcy południa</h4><p>Najważniejszy rozdział historii Taourirt rozpoczął się w XIX wieku, kiedy coraz większe znaczenie zdobywała rodzina Glaoui, wywodząca się z regionu Telouet w Atlasie Wysokim. Był to jeden z najpotężniejszych rodów południowego Maroka. Jego wpływy opierały się na kontroli strategicznych przełęczy, dolin, szlaków handlowych i lokalnych struktur administracyjnych.</p><p>Ważną postacią dla historii samej Taourirt był Si Hammadi el-Glaoui. W końcu XIX wieku przejął on kasbę i przekształcił wcześniejszy zespół zabudowań w rozległą, ufortyfikowaną rezydencję. Według dokumentacji konserwatorskiej zasadnicza część rezydencji kaida powstała w latach osiemdziesiątych XIX wieku. Hammadi był przedstawicielem rodziny Glaoui w Taourirt i odgrywał istotną rolę w zarządzaniu południowymi terenami.</p><p>Nie należy mylić go z jego bratem Thamim el-Glaoui, znanym jako Pasza Marrakeszu. Thami stał się jedną z najbardziej wpływowych postaci marokańskiej polityki pierwszej połowy XX wieku. Sprawował urząd paszy Marrakeszu od 1912 roku aż do śmierci w 1956 roku i utrzymywał bliskie relacje z francuskimi władzami protektoratu. Podczas gdy Thami był symbolem potęgi rodu w Marrakeszu, Taourirt pozostawała jednym z ważnych ośrodków jego południowych wpływów.</p><p>Glaoui nie byli zwykłymi właścicielami ziemskimi. Ich pozycja przypominała regionalną dynastię, której członkowie zarządzali rozległymi obszarami poprzez system lokalnych namiestników, sojuszy rodzinnych i zależności plemiennych. Ich potęga opierała się zarówno na tradycyjnym autorytecie, jak i na zdolności do prowadzenia politycznej gry między sułtanem, lokalnymi społecznościami i Francuzami.</p><h4>Si Hammadi i rozbudowa kasby</h4><p>Rozbudowa Taourirt za czasów Si Hammadi el-Glaoui nadała kompleksowi jego dzisiejszy charakter. Dawne, mniejsze budynki połączono w rozległy zespół, otoczony murami obronnymi i wyposażony w wysokie wieże. Powstało miejsce, które mogło jednocześnie pełnić funkcje reprezentacyjne, mieszkalne, gospodarcze i militarne.</p><p>Wewnątrz znajdowały się pomieszczenia dla rodziny, apartamenty kobiet, przestrzenie dla dzieci, sale przyjęć, kuchnie, magazyny, warsztaty i pomieszczenia dla służby. Funkcjonowały tu także stajnie, studnie i łaźnie. Była to niemal samowystarczalna jednostka organizacyjna, w której życie prywatne rodziny przeplatało się z działalnością administracyjną i gospodarczą.</p><p>Dokumentacja konserwatorska opisuje rozbudowany układ rezydencji oraz liczne zmiany wprowadzane w kolejnych etapach użytkowania. Nie był to budynek zaprojektowany i wzniesiony jednorazowo według jednego planu. Taourirt rozwijała się stopniowo, poprzez dobudowywanie kolejnych części i dostosowywanie istniejących pomieszczeń do potrzeb mieszkańców. Dlatego jej plan jest nieregularny, a przejścia, korytarze i dziedzińce tworzą złożony układ przestrzenny.</p><p>Warto wyobrazić sobie codzienne życie takiego miejsca. Przyjeżdżali tu goście, przedstawiciele lokalnych wspólnot, kupcy i urzędnicy. W innych częściach kompleksu pracowali rzemieślnicy, służba i opiekunowie zwierząt. W obrębie murów znajdowały się zarówno pomieszczenia reprezentacyjne, jak i zwyczajne przestrzenie codziennego życia. Kasba była małym miastem skupionym wokół jednej potężnej rodziny.</p>",
+        "<h4>Architektura ziemna – budowanie z tego, co daje pustynia</h4><p>Jedną z największych wartości Taourirt jest jej konstrukcja. Głównym materiałem budowlanym jest pisé, czyli ubijana ziemia. Technika ta polega na umieszczaniu wilgotnej mieszanki ziemi w drewnianym lub metalowym szalunku, a następnie ubijaniu jej warstwami aż do uzyskania zwartej, masywnej ściany. Po usunięciu szalunku powstaje monolityczny fragment muru, który może być łączony z kolejnymi odcinkami.</p><p>Według badań Getty Conservation Institute ściany nośne w Taourirt mają zwykle około 60–80 centymetrów grubości. Ich masa zapewnia dużą bezwładność cieplną: w ciągu dnia grube przegrody powoli nagrzewają się od zewnątrz, a nocą stopniowo oddają zgromadzone ciepło. Dzięki temu wnętrza tradycyjnych budowli mogą zachowywać bardziej stabilną temperaturę niż otoczenie, w którym występują duże dobowe amplitudy temperatur.</p><p>W wyższych partiach wież, przy attykach i w elementach dekoracyjnych stosowano także cegłę suszoną na słońcu, czyli adobe. Pozwalała ona na łatwiejsze kształtowanie otworów, łuków, nisz i geometrycznych wzorów. W konstrukcji wykorzystywano również drewno, między innymi do wzmacniania narożników i wykonywania stropów. Fundamenty opierano na kamieniu.</p><p>Ta technologia nie była przypadkowym rozwiązaniem dla ubogich społeczności. Była efektem wielowiekowego doświadczenia budowniczych, którzy doskonale znali właściwości lokalnej ziemi, klimat oraz sposoby ochrony budynków przed słońcem i wiatrem. Ziemia była dostępna, stosunkowo łatwa w obróbce i nie wymagała transportu ciężkich materiałów na duże odległości. Jednocześnie wymagała regularnej konserwacji, szczególnie w miejscach narażonych na deszcz i spływającą wodę.</p><h4>Wieże, mury i symbolika władzy</h4><p>Charakterystyczna sylwetka Taourirt składa się z wysokich, czworobocznych wież, murów o zróżnicowanej wysokości oraz nieregularnych brył zabudowy. Wieże miały znaczenie obronne i obserwacyjne, ale jednocześnie podkreślały prestiż właściciela. W tradycyjnej architekturze południowego Maroka monumentalne wieże były znakiem pozycji społecznej i siły rodu.</p><p>Warto zwrócić uwagę na ich zwieńczenia. Górne partie wież zdobią geometryczne wzory wykonywane z cegły suszonej na słońcu i pokrywane tynkiem ziemnym. Dekoracja nie jest jedynie dodatkiem. Wynika bezpośrednio z konstrukcji budynku: cegły pozwalały na formowanie wypukłych i zagłębionych elementów, które tworzą rytmiczne kompozycje na elewacjach.</p><p>Na fasadach można dostrzec motywy geometryczne związane z tradycją artystyczną Amazigh. Występują tu układy rombów, trójkątów, linii i powtarzalnych wzorów. W kulturach berberyjskich geometria miała szerokie zastosowanie w tkactwie, ceramice, zdobnictwie i architekturze. W Taourirt te same zasady kompozycji zostały przeniesione na wielką skalę, na powierzchnię glinianych wież.</p><p>W przeciwieństwie do wielu kamiennych pałaców północnego Maroka, Taourirt nie potrzebowała kosztownego marmuru czy monumentalnych kamiennych kolumn, by wywoływać wrażenie potęgi. Jej siła tkwiła w skali, proporcjach, rytmie wież i mistrzowskim wykorzystaniu materiału ziemnego.</p><h4>Wnętrza – bogactwo ukryte za surowymi murami</h4><p>Jednym z najbardziej zaskakujących doświadczeń podczas zwiedzania Taourirt jest kontrast między zewnętrzną prostotą budowli a dekoracyjnością wybranych wnętrz. Z zewnątrz kasba wygląda jak monumentalna forteca z gliny. W części reprezentacyjnej można natomiast zobaczyć zdobione sufity, dekoracyjne tynki, malowane powierzchnie i precyzyjnie wykonane detale stolarskie.</p><p>Szczególnie interesujące są pomieszczenia dawnej rezydencji kaida. Badacze Getty Conservation Institute opisują tam drewniane sufity pokryte malowidłami, ozdobne fryzy w górnych partiach ścian oraz dekoracyjne obramienia drzwi. Wykorzystane techniki i materiały nawiązują do stylu Marrakeszu, w tym do tradycji malowanego drewna oraz rzeźbionego i malowanego tynku.</p><p>W dekoracjach można odnaleźć geometryczne kompozycje, ornamenty roślinne i rytmiczne obramienia. Ich wykonanie wymagało dużej precyzji i doświadczenia rzemieślników. Drewno, często cedrowe lub inne lokalnie dostępne gatunki, służyło do wykonywania stropów, drzwi i elementów wyposażenia. Tynki dekoracyjne pozwalały na uzyskanie reliefowych wzorów, które zmieniały wygląd ścian w zależności od kąta padania światła.</p><p>Wnętrza odzwierciedlały hierarchię społeczną. Najbardziej reprezentacyjne pomieszczenia były przeznaczone do przyjmowania gości i prowadzenia spraw administracyjnych. Inne części kompleksu służyły życiu rodzinnemu, a jeszcze inne pracy i obsłudze gospodarstwa. Architektura organizowała więc nie tylko przestrzeń, lecz także relacje społeczne i codzienny porządek rezydencji.</p><h4>Życie kobiet i organizacja rodzinnej rezydencji</h4><p>W dokumentacji Taourirt znajdują się informacje o rozbudowanej części mieszkalnej przeznaczonej dla rodziny kaida. Si Hammadi el-Glaoui miał liczne potomstwo i kilka żon, a w kompleksie znajdowały się oddzielne pomieszczenia oraz wieże związane z poszczególnymi członkami rodziny. Badacze opisali między innymi czterokondygnacyjną wieżę Borj Lalla Ftoum, która była dawną rezydencją jednej z żon kaida.</p><p>Nie należy jednak wyobrażać sobie tych przestrzeni wyłącznie jako stereotypowego haremu z europejskich opowieści orientalistycznych. Były to części dużego gospodarstwa domowego, w którym funkcjonowały kobiety, dzieci, służba, opiekunki i liczne osoby odpowiedzialne za codzienną organizację życia. Przestrzeń mieszkalna musiała zapewniać prywatność, bezpieczeństwo i możliwość prowadzenia codziennych zajęć.</p><p>Podział na pomieszczenia reprezentacyjne, prywatne i gospodarcze był wyrazem hierarchii rodzinnej oraz społecznej. Gość przyjmowany przez kaida nie miał dostępu do wszystkich części rezydencji. Droga prowadząca do najważniejszych pomieszczeń była kontrolowana, a układ przejść pozwalał oddzielać życie publiczne od prywatnego.</p><h4>Francuski protektorat i polityczny zmierzch Glaoui</h4><p>W 1912 roku Maroko znalazło się pod protektoratem francuskim, choć formalnie zachowało monarchię i sułtana. W nowym układzie politycznym rodzina Glaoui zyskała jeszcze większe znaczenie. Jej przedstawiciele utrzymywali bliskie relacje z administracją francuską i pomagali sprawować kontrolę nad obszarami południowego Maroka.</p><p>Najbardziej znanym przedstawicielem rodu był Thami el-Glaoui, Pasza Marrakeszu, który stał się jednym z najpotężniejszych marokańskich notabli pierwszej połowy XX wieku. Jego polityczna kariera była ściśle związana z francuską obecnością w Maroku. Współpraca z protektoratem przynosiła rodowi wpływy i przywileje, ale jednocześnie budziła sprzeciw części środowisk nacjonalistycznych oraz zwolenników pełnej niezależności kraju.</p><p>W miarę rozwoju ruchu niepodległościowego pozycja Glaoui stawała się coraz bardziej kontrowersyjna. Thami el-Glaoui początkowo sprzeciwiał się powrotowi sułtana Mohammeda V z wygnania i popierał rozwiązania zgodne z interesami Francji. W 1955 roku, wobec rosnącej presji politycznej, zmienił stanowisko i zaakceptował powrót sułtana. Zmarł w 1956 roku, w roku uzyskania przez Maroko niepodległości.</p><p>Zmiana ustroju politycznego oznaczała również koniec dawnego systemu władzy regionalnych kaidów. Ród Glaoui utracił znaczną część swoich wpływów, a Taourirt przestała być ważnym ośrodkiem administracyjnym. Dawna rezydencja stopniowo traciła swoje funkcje i zaczęła podupadać.</p>",
+        "<h4>Od opuszczenia do ochrony zabytku</h4><p>W 1954 roku Taourirt została wpisana na marokańską listę dziedzictwa narodowego. W 1956 roku kontrolę nad nieruchomością przejęło państwo. Na początku lat sześćdziesiątych własność wróciła do rodziny Glaoui, a w 1972 roku spadkobiercy rodu sprzedali kompleks gminie Ouarzazate.</p><p>Brak stałego użytkowania i odpowiedniej konserwacji doprowadził do szybkiego pogarszania się stanu budowli. Wiele pomieszczeń uległo zniszczeniu, część dachów i stropów zawaliła się, a woda opadowa zaczęła powodować erozję podstaw ścian. W przypadku architektury ziemnej brak regularnej opieki może doprowadzić do utraty całych fragmentów budynku w stosunkowo krótkim czasie.</p><p>W 1987 roku rozpoczęto działalność CERKAS – ośrodka zajmującego się ochroną i rehabilitacją dziedzictwa architektonicznego regionów Atlasu i obszarów przedsa­haryjskich. Instytucja ta rozpoczęła prace nad dokumentowaniem i ratowaniem tradycyjnych budowli południowego Maroka. Formalne utworzenie CERKAS nastąpiło na mocy dekretu z 1990 roku. Część Taourirt została odrestaurowana i przeznaczona na funkcje kulturalne, muzealne i administracyjne.</p><p>W 2011 roku Getty Conservation Institute rozpoczął współpracę z CERKAS nad kompleksowym planem konserwacji i rehabilitacji kasby. Projekt trwał do 2016 roku i obejmował dokumentację architektoniczną, badania materiałów, analizę dekoracji, historię obiektu oraz opracowanie metod ratowania zagrożonych fragmentów. Było to przedsięwzięcie o znaczeniu międzynarodowym, ponieważ wypracowane rozwiązania miały służyć również ochronie innych zabytków architektury ziemnej w południowym Maroku.</p><h4>Nauka w służbie tradycyjnej architektury</h4><p>Współczesna konserwacja Taourirt jest znacznie bardziej skomplikowana niż zwykły remont budynku. Specjaliści muszą rozumieć zachowanie materiału ziemnego, historię poszczególnych części konstrukcji, rodzaj zastosowanych tynków, techniki dekoracyjne i wpływ warunków atmosferycznych na mury.</p><p>W ramach współpracy Getty Conservation Institute i CERKAS przeprowadzono szczegółową inwentaryzację kompleksu. Wykorzystywano pomiary architektoniczne, fotografie, dokumentację przestrzenną i analizę materiałową. Badacze opracowali także dokumentację dekorowanych powierzchni, w tym malowideł ściennych i sufitów rezydencji kaida.</p><p>Jednym z kluczowych problemów była erozja dolnych partii ścian. Woda spływająca po powierzchni budynku może podmywać podstawę muru, powodując jego osłabienie i przechylenie. Dlatego w pracach ratunkowych ważne były nie tylko naprawy ścian, ale również poprawa odwodnienia i zabezpieczenie dachów.</p><p>Co ciekawe, konserwatorzy starali się wykorzystywać materiały i techniki zbliżone do oryginalnych. W miejscach, gdzie konieczne było odtworzenie fragmentów ścian, stosowano ponownie ubijaną ziemię i cegły adobe. Ziemię do prac pozyskiwano z odpowiednio dobranego stanowiska około 15 kilometrów od Ouarzazate. Jej skład badano, aby uzyskać materiał możliwie zbliżony do historycznego.</p><p>Taourirt stała się dzięki temu laboratorium konserwacji architektury ziemnej. Pokazuje, że ochrona zabytków nie polega wyłącznie na zachowaniu efektownej fasady. Trzeba również zachować wiedzę o tradycyjnych technikach budowlanych, umiejętności lokalnych rzemieślników i relacje pomiędzy budynkiem a otaczającą go społecznością.</p><h4>Taourirt i Aït Ben Haddou – dwie różne historie architektury ziemnej</h4><p>Podczas zwiedzania regionu Ouarzazate często porównuje się Kasbah Taourirt z ksarem Aït Ben Haddou. Oba obiekty powstały z ziemi, wykorzystują podobne techniki budowlane i są związane z historią południowego Maroka. Różni je jednak charakter i sposób funkcjonowania.</p><p>Taourirt jest przede wszystkim rozbudowaną, ufortyfikowaną rezydencją i dawnym ośrodkiem władzy lokalnej rodziny Glaoui. Aït Ben Haddou to natomiast ksar, czyli zbiorowa, ufortyfikowana osada, w której wiele rodzin mieszkało w obrębie wspólnego systemu murów, wież i uliczek. Ksar jest więc całym zespołem osadniczym, natomiast kasba może być rezydencją lokalnego przywódcy lub ważnym, ufortyfikowanym budynkiem w obrębie osady.</p><p>W Taourirt szczególnie wyraźna jest hierarchia przestrzeni związana z osobą kaida. W Aït Ben Haddou bardziej widoczny jest zbiorowy charakter zabudowy i organizacja życia lokalnej wspólnoty. Oba miejsca pozwalają jednak zrozumieć, jak społeczności południowego Maroka dostosowały architekturę do warunków klimatycznych, dostępnych materiałów i potrzeb obronnych.</p><p>Warto również zwrócić uwagę, że tradycyjna architektura ziemna nie była charakterystyczna wyłącznie dla Maroka. Podobne rozwiązania rozwijały się w wielu regionach Afryki Północnej, Sahelu, Bliskiego Wschodu i Azji Środkowej. Taourirt jest częścią szerokiej historii budownictwa z ziemi, którego przykłady można odnaleźć na kilku kontynentach.</p><h4>Taourirt współcześnie – zabytek i żywe dziedzictwo</h4><p>Dzisiaj Kasbah Taourirt jest jednym z najważniejszych symboli Ouarzazate. Jej charakterystyczna sylwetka przypomina o epoce, w której lokalne rody kontrolowały południowe szlaki handlowe i odgrywały istotną rolę w polityce Maroka. Obiekt jest również ważnym miejscem prezentacji tradycyjnej architektury Amazigh oraz technik budowania z ziemi.</p><p>Nie wszystkie części kompleksu są jednak w takim samym stanie. Część została odrestaurowana i udostępniona zwiedzającym, inne fragmenty wymagają dalszych prac konserwatorskich. Niektóre obszary dawnego zespołu mieszkalnego zachowały funkcje związane z życiem lokalnej społeczności i działalnością instytucji zajmujących się ochroną dziedzictwa.</p><p>Trzeba też pamiętać o trzęsieniu ziemi z września 2023 roku, które dotknęło południowe Maroko i spowodowało uszkodzenia wielu zabytkowych budowli regionu. Stan poszczególnych części Taourirt i aktualne zasady zwiedzania mogą się zmieniać w związku z oceną bezpieczeństwa oraz pracami naprawczymi. Przed wizytą warto potwierdzić, które pomieszczenia są dostępne.</p><p>Podczas spaceru po kasbie warto zwrócić uwagę na kontrast pomiędzy surowymi glinianymi murami a dekoracyjnymi wnętrzami, na geometryczne zwieńczenia wież i na nieregularny układ przejść. Każdy z tych elementów opowiada o innym aspekcie dawnego życia – obronie, prestiżu, prywatności i codziennej organizacji dużej rezydencji. Taourirt jest nie tylko zabytkiem architektury. To materialna opowieść o społeczeństwie, które przez stulecia budowało swoją pozycję na skrzyżowaniu gór, oaz i pustynnych szlaków.</p>"
+      ],
+      "fallback": {
+        "founded": "XVII wiek – tradycyjne początki; koniec XIX wieku – główna rozbudowa przez Si Hammadi el-Glaoui"
+      }
+    }
   }
+
 ]

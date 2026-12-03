@@ -1,9 +1,13 @@
 package com.razegon.moroccoapp.ui.screens.placedetails
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.razegon.moroccoapp.MyApp
@@ -15,7 +19,8 @@ import com.razegon.shared.ui.screens.placedetails.PlaceDetailsContent
 
 @Composable
 fun PlaceDetailsScreen(
-    placeId: Int
+    placeId: Int,
+    onOpenMap: (Double, Double, Float) -> Unit
 ) {
     // Access application-wide dependencies through MyApp,
     // including the shared AppContainer and platform-specific image loader.
@@ -49,6 +54,14 @@ fun PlaceDetailsScreen(
     // Contains Wikimedia metadata currently loaded into memory.
     val wikimediaImages by wikimediaViewModel.images.collectAsState()
 
+    var isMapFullscreen by rememberSaveable {
+        mutableStateOf(false)
+    }
+
+    BackHandler(enabled = isMapFullscreen) {
+        isMapFullscreen = false
+    }
+
     // Contains the current state of the selected place.
     val uiState by viewModel.uiState.collectAsState()
 
@@ -69,7 +82,14 @@ fun PlaceDetailsScreen(
         PlaceDetailsContent(
             placeData = placeData,
             wikimediaImages = wikimediaImages,
-            imageLoader = application.wikimediaImageLoader
+            imageLoader = application.wikimediaImageLoader,
+            isMapFullscreen = isMapFullscreen,
+            onOpenFullscreen = {
+                isMapFullscreen = true
+            },
+            onCloseFullscreen = {
+                isMapFullscreen = false
+            }
         )
     }
 }

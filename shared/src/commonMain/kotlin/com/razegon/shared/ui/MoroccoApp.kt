@@ -8,6 +8,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.Modifier
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -18,8 +20,11 @@ import com.razegon.shared.domain.model.QuizDifficulty
 import com.razegon.shared.navigation.Screen
 import com.razegon.shared.ui.screens.arcade.ArcadeInstructionsScreen
 import com.razegon.shared.ui.screens.home.HomeScreen
+import com.razegon.shared.ui.screens.map.FullscreenMapScreen
 import com.razegon.shared.ui.screens.quiz.QuizDifficultyScreen
 import com.razegon.shared.ui.screens.quiz.QuizStartScreen
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 
 // Shared application entry point and navigation graph for the common UI.
 @Composable
@@ -29,9 +34,22 @@ fun MoroccoApp(
     onStartArcade: () -> Unit,
 
     citiesScreen: @Composable ((PlaceData) -> Unit) -> Unit,
-    cityDetailsScreen: @Composable (Int, (PlaceData) -> Unit) -> Unit,
+    cityDetailsScreen: @Composable (
+        Int,
+        Int?,
+        (Int?) -> Unit,
+        (PlaceData) -> Unit,
+        (PlaceData, List<PlaceData>) -> Unit
+    )  -> Unit,
+    cityMapScreen: @Composable (
+        Int,
+        Int?,
+        (Int?) -> Unit,
+        (PlaceData) -> Unit,
+        () -> Unit
+    ) -> Unit,
     placesScreen: @Composable ((PlaceData) -> Unit) -> Unit,
-    placeDetailsScreen: @Composable (Int) -> Unit,
+    placeDetailsScreen: @Composable (Int, (Double, Double, Float) -> Unit) -> Unit,
 
     quizGameScreen: @Composable (() -> Unit, () -> Unit) -> Unit,
     quizSummaryScreen: @Composable (() -> Unit, () -> Unit, () -> Unit) -> Unit,
@@ -41,6 +59,10 @@ fun MoroccoApp(
     arcadeRankingScreen: @Composable (() -> Unit) -> Unit
 ) {
     val navController = rememberNavController()
+
+    var selectedPlaceId by rememberSaveable {
+        mutableStateOf<Int?>(null)
+    }
 
     Scaffold(
         modifier = Modifier.fillMaxSize(),
@@ -52,7 +74,9 @@ fun MoroccoApp(
         NavHost(
             navController = navController,
             startDestination = Screen.Home.route,
-            modifier = Modifier.padding(innerPadding)
+            modifier = Modifier
+                .padding(innerPadding)
+                .fillMaxSize()
         ) {
 
             composable(Screen.Home.route) {
@@ -84,11 +108,23 @@ fun MoroccoApp(
                 }?.toIntOrNull()
 
                 if (cityId != null) {
-                    cityDetailsScreen(cityId) { placeData ->
-                        navController.navigate(
-                            "place_details/${placeData.place.placeId}"
-                        )
-                    }
+                    cityDetailsScreen(
+                        cityId,
+                        selectedPlaceId,
+                        { placeId ->
+                            selectedPlaceId = placeId
+                        },
+                        { placeData ->
+                            navController.navigate(
+                                "place_details/${placeData.place.placeId}"
+                            )
+                        },
+                        { placeData, _ ->
+                            navController.navigate(
+                                "city_map_fullscreen/${placeData.place.placeId}"
+                            )
+                        }
+                    )
                 }
             }
 
@@ -106,7 +142,67 @@ fun MoroccoApp(
                 }?.toIntOrNull()
 
                 if (placeId != null) {
-                    placeDetailsScreen(placeId)
+                    placeDetailsScreen(placeId) { latitude, longitude, zoom ->
+                        navController.navigate(
+                            "place_map/$latitude/$longitude/$zoom/$placeId"
+                        )
+                    }
+                }
+            }
+
+            composable(Screen.PlaceMapFullScreen.route) { backStackEntry ->
+
+                val latitude = backStackEntry.arguments
+                    ?.read { getString("latitude") }
+                    ?.toDoubleOrNull()
+
+                val longitude = backStackEntry.arguments
+                    ?.read { getString("longitude") }
+                    ?.toDoubleOrNull()
+
+                val zoom = backStackEntry.arguments
+                    ?.read { getString("zoom") }
+                    ?.toFloatOrNull()
+
+                val placeId = backStackEntry.arguments
+                    ?.read { getString("placeId") }
+                    ?.toIntOrNull()
+
+                if (latitude != null && longitude != null && placeId != null) {
+                    FullscreenMapScreen(
+                        latitude = latitude,
+                        longitude = longitude,
+                        zoom = zoom ?: 12f,
+                        placeId = placeId,
+                        onBackClick = {
+                            navController.popBackStack()
+                        }
+                    )
+                }
+            }
+
+            composable(Screen.CityMapFullScreen.route) { backStackEntry ->
+
+                val cityId = backStackEntry.arguments?.read {
+                    getString("cityId")
+                }?.toIntOrNull()
+
+                if (cityId != null) {
+                    cityMapScreen(
+                        cityId,
+                        selectedPlaceId,
+                        { placeId ->
+                            selectedPlaceId = placeId
+                        },
+                        { placeData ->
+                            navController.navigate(
+                                "place_details/${placeData.place.placeId}"
+                            )
+                        },
+                        {
+                            navController.popBackStack()
+                        }
+                    )
                 }
             }
 
