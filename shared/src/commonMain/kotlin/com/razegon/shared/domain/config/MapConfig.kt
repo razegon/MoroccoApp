@@ -14,6 +14,7 @@ object MapConfig {
     const val MAX_ZOOM = 20.0
 
     const val GIBRALTAR_STRAIT_ID = 4200
+    const val NOOR_OUARZAZATE_ID = 4054
 
     fun areaAround(
         latitude: Double,
